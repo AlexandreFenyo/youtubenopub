@@ -1,899 +1,2394 @@
 {
   "sourceLanguage": "en",
   "strings": {
-    "Deleted %lld broken item(s) with missing data.": {
-      "comment": "Result of Remove broken items. Argument: number of removed items.",
+    "Backup app data…": {
+      "comment": "Action label ending with an ellipsis because it opens a popup or sheet before acting (same text as “Backup app data”).",
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "تم حذف %lld عنصر تالف ذي بيانات مفقودة."
+            "value": "نسخ احتياطي لبيانات التطبيق…"
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "অনুপস্থিত ডেটাসহ %lld টি ভাঙা আইটেম মোছা হয়েছে।"
+            "value": "অ্যাপ ডেটা ব্যাকআপ করুন…"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "S'han eliminat %lld elements malmesos amb dades que falten."
+            "value": "Còpia de seguretat de l'app…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Smazáno poškozených položek s chybějícími daty: %lld."
+            "value": "Záloha dat aplikace…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Slettede %lld beskadigede emne(r) med manglende data."
+            "value": "Sikkerhedskopier app-data…"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld defekte(s) Element(e) mit fehlenden Daten gelöscht."
+            "value": "App-Daten sichern…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Διαγράφηκαν %lld κατεστραμμένα στοιχεία με δεδομένα που λείπουν."
+            "value": "Αντίγραφο ασφαλείας δεδομένων εφαρμογής…"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deleted %lld broken item(s) with missing data."
+            "value": "Backup app data…"
           }
         },
         "en-AU": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deleted %lld broken item(s) with missing data."
+            "value": "Backup app data…"
           }
         },
         "en-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deleted %lld broken item(s) with missing data."
+            "value": "Backup app data…"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deleted %lld broken item(s) with missing data."
+            "value": "Backup app data…"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se eliminaron %lld elementos dañados con datos que faltan."
+            "value": "Hacer copia de seguridad de la app…"
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se eliminaron %lld elementos dañados con datos que faltan."
+            "value": "Hacer copia de seguridad de la app…"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poistettiin %lld rikkinäistä kohdetta, joista puuttui tietoja."
+            "value": "Varmuuskopioi sovelluksen tiedot…"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld item(s) endommagé(s) aux données manquantes supprimé(s)."
+            "value": "Sauvegarder les données de l'app…"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld item(s) endommagé(s) aux données manquantes supprimé(s)."
+            "value": "Sauvegarder les données de l'app…"
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "ગુમ થયેલા ડેટાવાળી %lld તૂટેલી આઇટમ્સ કાઢી નાખી."
+            "value": "ઍપ ડેટાનો બેકઅપ લો…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "נמחקו %lld פריטים פגומים עם נתונים חסרים."
+            "value": "גיבוי נתוני האפליקציה…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "गायब डेटा वाले %lld टूटे हुए आइटम हटाए गए।"
+            "value": "ऐप डेटा का बैकअप…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Izbrisano oštećenih stavki s nedostajućim podacima: %lld."
+            "value": "Sigurnosno kopiraj podatke aplikacije…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld hiányzó adatú sérült elem törölve."
+            "value": "Alkalmazásadatok mentése…"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld item rusak dengan data hilang telah dihapus."
+            "value": "Cadangkan data aplikasi…"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminati %lld elementi danneggiati con dati mancanti."
+            "value": "Esporta i dati dell'app…"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "データが欠落した破損項目を%lld件削除しました。"
+            "value": "アプリデータをバックアップ…"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "ಕಾಣೆಯಾದ ಡೇಟಾ ಇರುವ %lld ಹಾಳಾದ ಐಟಂಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ."
+            "value": "ಅಪ್ಲಿಕೇಶನ್ ಡೇಟಾ ಬ್ಯಾಕಪ್…"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "데이터가 누락된 손상된 항목 %lld개를 삭제했습니다."
+            "value": "앱 데이터 백업…"
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "ഡാറ്റ നഷ്ടപ്പെട്ട %lld കേടായ ഇനങ്ങൾ ഇല്ലാതാക്കി."
+            "value": "ആപ്പ് ഡാറ്റ ബാക്കപ്പ് എടുക്കുക…"
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "गहाळ डेटा असलेले %lld खराब आयटम हटवले."
+            "value": "अ‍ॅप डेटा बॅकअप घ्या…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld item rosak dengan data hilang telah dipadam."
+            "value": "Sandarkan data aplikasi…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Slettet %lld ødelagte element(er) med manglende data."
+            "value": "Sikkerhetskopier appdata…"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld beschadigde item(s) met ontbrekende gegevens verwijderd."
+            "value": "Reservekopie van app-gegevens…"
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "ଅନୁପସ୍ଥିତ ଡାଟା ଥିବା %lld ଭଙ୍ଗା ଆଇଟମ୍ ଡିଲିଟ୍ ହେଲା।"
+            "value": "ଆପ୍ ଡାଟା ବ୍ୟାକଅପ୍…"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "ਗੁੰਮ ਡਾਟਾ ਵਾਲੀਆਂ %lld ਖਰਾਬ ਆਈਟਮਾਂ ਮਿਟਾਈਆਂ ਗਈਆਂ।"
+            "value": "ਐਪ ਡਾਟਾ ਬੈਕਅੱਪ ਕਰੋ…"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usunięto uszkodzone elementy z brakującymi danymi: %lld."
+            "value": "Utwórz kopię zapasową danych aplikacji…"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld item(ns) danificado(s) com dados em falta apagado(s)."
+            "value": "Salvaguardar dados da app…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Au fost șterse %lld elemente deteriorate cu date lipsă."
+            "value": "Salvează datele aplicației…"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалено повреждённых объектов с отсутствующими данными: %lld."
+            "value": "Создать резервную копию данных…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odstránené poškodené položky s chýbajúcimi údajmi: %lld."
+            "value": "Zálohovať údaje aplikácie…"
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Izbrisanih poškodovanih elementov z manjkajočimi podatki: %lld."
+            "value": "Varnostno kopiraj podatke aplikacije…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raderade %lld trasiga objekt med saknade data."
+            "value": "Säkerhetskopiera appens data…"
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "தரவு இல்லாத %lld சேதமடைந்த உருப்படிகள் நீக்கப்பட்டன."
+            "value": "பயன்பாட்டு தரவை காப்புப்பிரதி எடு…"
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "డేటా లేని %lld పాడైన అంశాలు తొలగించబడ్డాయి."
+            "value": "యాప్ డేటాను బ్యాకప్ చేయండి…"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ลบรายการที่เสียหายซึ่งข้อมูลหายไป %lld รายการ"
+            "value": "สำรองข้อมูลแอป…"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verisi eksik %lld bozuk öğe silindi."
+            "value": "Uygulama verilerini yedekle…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Видалено пошкоджених елементів із відсутніми даними: %lld."
+            "value": "Створити резервну копію даних застосунку…"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "گمشدہ ڈیٹا والے %lld خراب آئٹمز حذف کیے گئے۔"
+            "value": "ایپ ڈیٹا کا بیک اپ لیں…"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Đã xóa %lld mục bị hỏng bị thiếu dữ liệu."
+            "value": "Sao lưu dữ liệu ứng dụng…"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "已删除 %lld 个缺少数据的损坏项目。"
+            "value": "备份应用数据…"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "已刪除 %lld 個缺少資料的損壞項目。"
+            "value": "備份應用程式資料…"
           }
         }
       }
     },
-    "No broken items found. Nothing was deleted.": {
-      "comment": "Result of Remove broken items when there was nothing to remove.",
+    "Delete Folder…": {
+      "comment": "Action label ending with an ellipsis because it opens a popup or sheet before acting (same text as “Delete Folder”).",
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لم يُعثر على عناصر تالفة. لم يُحذف شيء."
+            "value": "حذف المجلد…"
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "কোনো ভাঙা আইটেম পাওয়া যায়নি। কিছুই মোছা হয়নি।"
+            "value": "ফোল্ডার মুছুন…"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "No s'han trobat elements malmesos. No s'ha eliminat res."
+            "value": "Elimina la carpeta…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nebyly nalezeny žádné poškozené položky. Nic nebylo smazáno."
+            "value": "Smazat složku…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingen beskadigede emner fundet. Intet blev slettet."
+            "value": "Slet mappe…"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keine defekten Elemente gefunden. Es wurde nichts gelöscht."
+            "value": "Ordner löschen…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Δεν βρέθηκαν κατεστραμμένα στοιχεία. Δεν διαγράφηκε τίποτα."
+            "value": "Διαγραφή φακέλου…"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "No broken items found. Nothing was deleted."
+            "value": "Delete Folder…"
           }
         },
         "en-AU": {
           "stringUnit": {
             "state": "translated",
-            "value": "No broken items found. Nothing was deleted."
+            "value": "Delete Folder…"
           }
         },
         "en-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "No broken items found. Nothing was deleted."
+            "value": "Delete Folder…"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "No broken items found. Nothing was deleted."
+            "value": "Delete Folder…"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se encontraron elementos dañados. No se eliminó nada."
+            "value": "Eliminar carpeta…"
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "No se encontraron elementos dañados. No se eliminó nada."
+            "value": "Eliminar carpeta…"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rikkinäisiä kohteita ei löytynyt. Mitään ei poistettu."
+            "value": "Poista kansio…"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun item endommagé trouvé. Rien n'a été supprimé."
+            "value": "Supprimer le dossier…"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun item endommagé trouvé. Rien n'a été supprimé."
+            "value": "Supprimer le dossier…"
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "કોઈ તૂટેલી આઇટમ મળી નથી. કંઈ કાઢી નખાયું નથી."
+            "value": "ફોલ્ડર કાઢી નાખો…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "לא נמצאו פריטים פגומים. דבר לא נמחק."
+            "value": "מחק תיקייה…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "कोई टूटा हुआ आइटम नहीं मिला। कुछ भी नहीं हटाया गया।"
+            "value": "फ़ोल्डर हटाएँ…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nisu pronađene oštećene stavke. Ništa nije izbrisano."
+            "value": "Izbriši mapu…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nem található sérült elem. Semmi sem lett törölve."
+            "value": "Mappa törlése…"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tidak ada item rusak yang ditemukan. Tidak ada yang dihapus."
+            "value": "Hapus folder…"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun elemento danneggiato trovato. Non è stato eliminato nulla."
+            "value": "Elimina cartella…"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "破損した項目は見つかりませんでした。何も削除されていません。"
+            "value": "フォルダを削除…"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "ಯಾವುದೇ ಹಾಳಾದ ಐಟಂಗಳು ಕಂಡುಬಂದಿಲ್ಲ. ಏನನ್ನೂ ಅಳಿಸಲಾಗಿಲ್ಲ."
+            "value": "ಫೋಲ್ಡರ್ ಅಳಿಸಿ…"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "손상된 항목이 없습니다. 삭제된 항목이 없습니다."
+            "value": "폴더 삭제…"
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "കേടായ ഇനങ്ങളൊന്നും കണ്ടെത്തിയില്ല. ഒന്നും ഇല്ലാതാക്കിയില്ല."
+            "value": "ഫോൾഡർ ഇല്ലാതാക്കുക…"
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "कोणतेही खराब आयटम आढळले नाहीत. काहीही हटवले नाही."
+            "value": "फोल्डर हटवा…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tiada item rosak ditemui. Tiada apa-apa yang dipadam."
+            "value": "Padam folder…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fant ingen ødelagte elementer. Ingenting ble slettet."
+            "value": "Slett mappe…"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Geen beschadigde items gevonden. Er is niets verwijderd."
+            "value": "Verwijder map…"
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "କୌଣସି ଭଙ୍ଗା ଆଇଟମ୍ ମିଳିଲା ନାହିଁ। କିଛି ଡିଲିଟ୍ ହୋଇନାହିଁ।"
+            "value": "ଫୋଲ୍ଡର୍ ଡିଲିଟ୍ କରନ୍ତୁ…"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "ਕੋਈ ਖਰਾਬ ਆਈਟਮ ਨਹੀਂ ਮਿਲੀ। ਕੁਝ ਵੀ ਨਹੀਂ ਮਿਟਾਇਆ ਗਿਆ।"
+            "value": "ਫੋਲਡਰ ਹਟਾਓ…"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nie znaleziono uszkodzonych elementów. Nic nie zostało usunięte."
+            "value": "Usuń folder…"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não foram encontrados itens danificados. Nada foi apagado."
+            "value": "Apagar pasta…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nu s-au găsit elemente deteriorate. Nu s-a șters nimic."
+            "value": "Șterge dosarul…"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Повреждённые объекты не найдены. Ничего не удалено."
+            "value": "Удалить папку…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nenašli sa žiadne poškodené položky. Nič sa neodstránilo."
+            "value": "Odstrániť priečinok…"
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ni najdenih poškodovanih elementov. Nič ni bilo izbrisano."
+            "value": "Izbriši mapo…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inga trasiga objekt hittades. Inget raderades."
+            "value": "Radera mapp…"
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "சேதமடைந்த உருப்படிகள் எதுவும் இல்லை. எதுவும் நீக்கப்படவில்லை."
+            "value": "கோப்புறையை நீக்கு…"
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "పాడైన అంశాలు ఏవీ కనుగొనబడలేదు. ఏదీ తొలగించబడలేదు."
+            "value": "ఫోల్డర్ తొలగించండి…"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ไม่พบรายการที่เสียหาย ไม่มีสิ่งใดถูกลบ"
+            "value": "ลบโฟลเดอร์…"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bozuk öğe bulunamadı. Hiçbir şey silinmedi."
+            "value": "Klasörü Sil…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Пошкоджених елементів не знайдено. Нічого не видалено."
+            "value": "Видалити папку…"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "کوئی خراب آئٹم نہیں ملا۔ کچھ بھی حذف نہیں کیا گیا۔"
+            "value": "فولڈر حذف کریں…"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Không tìm thấy mục bị hỏng. Không có gì bị xóa."
+            "value": "Xóa thư mục…"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "未找到损坏的项目，未删除任何内容。"
+            "value": "删除文件夹…"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "找不到損壞的項目，未刪除任何內容。"
+            "value": "刪除資料夾…"
           }
         }
       }
     },
-    "Remove broken items": {
-      "comment": "Menu item and alert title: removes items whose local file data is missing.",
+    "Delete only local data…": {
+      "comment": "Action label ending with an ellipsis because it opens a popup or sheet before acting (same text as “Delete only local data”).",
       "localizations": {
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "إزالة العناصر التالفة"
+            "value": "حذف البيانات المحلية فقط…"
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "ভাঙা আইটেম সরান"
+            "value": "শুধুমাত্র স্থানীয় ডেটা মুছুন…"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elimina els elements malmesos"
+            "value": "Eliminar només les dades locals…"
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odstranit poškozené položky"
+            "value": "Smazat pouze místní data…"
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fjern beskadigede emner"
+            "value": "Slet kun lokale data…"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Defekte Elemente entfernen"
+            "value": "Nur lokale Daten löschen…"
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Αφαίρεση κατεστραμμένων στοιχείων"
+            "value": "Διαγραφή μόνο τοπικών δεδομένων…"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove broken items"
+            "value": "Delete only local data…"
           }
         },
         "en-AU": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove broken items"
+            "value": "Delete only local data…"
           }
         },
         "en-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove broken items"
+            "value": "Delete only local data…"
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remove broken items"
+            "value": "Delete only local data…"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar elementos dañados"
+            "value": "Eliminar solo los datos locales…"
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Eliminar elementos dañados"
+            "value": "Eliminar solo los datos locales…"
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Poista rikkinäiset kohteet"
+            "value": "Poista vain paikalliset tiedot…"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supprimer les items endommagés"
+            "value": "Supprimer les données uniquement locales…"
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Supprimer les items endommagés"
+            "value": "Supprimer uniquement les données locales…"
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "તૂટેલી આઇટમ્સ દૂર કરો"
+            "value": "ફક્ત સ્થાનિક ડેટા કાઢી નાખો…"
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "הסרת פריטים פגומים"
+            "value": "מחק רק נתונים מקומיים…"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "टूटे हुए आइटम हटाएँ"
+            "value": "केवल स्थानीय डेटा हटाएँ…"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ukloni oštećene stavke"
+            "value": "Izbriši samo lokalne podatke…"
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sérült elemek eltávolítása"
+            "value": "Csak a helyi adatok törlése…"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hapus item yang rusak"
+            "value": "Hapus hanya data lokal…"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rimuovi elementi danneggiati"
+            "value": "Elimina solo i dati locali…"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "破損した項目を削除"
+            "value": "ローカルデータのみ削除…"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "ಹಾಳಾದ ಐಟಂಗಳನ್ನು ತೆಗೆದುಹಾಕಿ"
+            "value": "ಸ್ಥಳೀಯ ಡೇಟಾ ಮಾತ್ರ ಅಳಿಸಿ…"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "손상된 항목 제거"
+            "value": "로컬 데이터만 삭제…"
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "കേടായ ഇനങ്ങൾ നീക്കം ചെയ്യുക"
+            "value": "ലോക്കൽ ഡാറ്റ മാത്രം ഇല്ലാതാക്കുക…"
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "खराब आयटम काढा"
+            "value": "फक्त स्थानिक डेटा हटवा…"
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Alih keluar item yang rosak"
+            "value": "Padam data setempat sahaja…"
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fjern ødelagte elementer"
+            "value": "Slett kun lokale data…"
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Beschadigde items verwijderen"
+            "value": "Verwijder alleen lokale gegevens…"
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "ଭଙ୍ଗା ଆଇଟମ୍ ହଟାନ୍ତୁ"
+            "value": "କେବଳ ସ୍ଥାନୀୟ ତଥ୍ୟ ବିଲୋପ କରନ୍ତୁ…"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "ਖਰਾਬ ਆਈਟਮਾਂ ਹਟਾਓ"
+            "value": "ਸਿਰਫ਼ ਲੋਕਲ ਡਾਟਾ ਮਿਟਾਓ…"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Usuń uszkodzone elementy"
+            "value": "Usuń tylko dane lokalne…"
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Remover itens danificados"
+            "value": "Apagar apenas dados locais…"
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Elimină elementele deteriorate"
+            "value": "Șterge doar datele locale…"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Удалить повреждённые объекты"
+            "value": "Удалить только локальные данные…"
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odstrániť poškodené položky"
+            "value": "Vymazať len lokálne údaje…"
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Odstrani poškodovane elemente"
+            "value": "Izbriši samo lokalne podatke…"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ta bort trasiga objekt"
+            "value": "Radera endast lokal data…"
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "சேதமடைந்த உருப்படிகளை அகற்று"
+            "value": "உள்ளூர் தரவை மட்டும் நீக்கு…"
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "పాడైన అంశాలను తీసివేయండి"
+            "value": "స్థానిక డేటాను మాత్రమే తొలగించండి…"
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ลบรายการที่เสียหาย"
+            "value": "ลบเฉพาะข้อมูลในเครื่อง…"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bozuk öğeleri kaldır"
+            "value": "Yalnızca yerel verileri sil…"
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Видалити пошкоджені елементи"
+            "value": "Видалити лише локальні дані…"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "خراب آئٹمز ہٹائیں"
+            "value": "صرف مقامی ڈیٹا حذف کریں…"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Xóa mục bị hỏng"
+            "value": "Chỉ xóa dữ liệu cục bộ…"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "移除损坏的项目"
+            "value": "仅删除本地数据…"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "移除損壞的項目"
+            "value": "僅刪除本機資料…"
+          }
+        }
+      }
+    },
+    "Delete these items…": {
+      "comment": "Action label ending with an ellipsis because it opens a popup or sheet before acting (same text as “Delete these items”).",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف هذه العناصر…"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "এই আইটেমগুলো মুছুন…"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar aquests elements…"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smazat tyto položky…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slet disse elementer…"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Objekte löschen…"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαγραφή αυτών των στοιχείων…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete these items…"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete these items…"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete these items…"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete these items…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar estos elementos…"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar estos elementos…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poista nämä kohteet…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer ces objets…"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer ces éléments…"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "આ આઇટમ્સ કાઢી નાખો…"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מחק פריטים אלה…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इन आइटम को हटाएँ…"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izbriši ove stavke…"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elemek törlése…"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hapus item ini…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina questi elementi…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "これらの項目を削除…"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಈ ಐಟಂಗಳನ್ನು ಅಳಿಸಿ…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 항목 삭제…"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ഈ ഇനങ്ങൾ ഇല്ലാതാക്കുക…"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "हे आयटम हटवा…"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Padam item ini…"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slett disse elementene…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deze items verwijderen…"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଏହି ଆଇଟମ୍ ଡିଲିଟ୍…"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਇਹਨਾਂ ਆਈਟਮਾਂ ਨੂੰ ਮਿਟਾਓ…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usuń te elementy…"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apagar estes itens…"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Șterge aceste elemente…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить эти объекты…"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odstrániť tieto položky…"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izbriši te elemente…"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Radera dessa objekt…"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "இந்த உருப்படிகளை நீக்கு…"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ఈ అంశాలను తొలగించు…"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ลบรายการเหล่านี้…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu öğeleri sil…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити ці елементи…"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یہ آئٹمز حذف کریں…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa các mục này…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除这些项目…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刪除這些項目…"
+          }
+        }
+      }
+    },
+    "Edit note…": {
+      "comment": "Action label ending with an ellipsis because it opens a popup or sheet before acting (same text as “Edit note”).",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل الملاحظة…"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "নোট সম্পাদনা…"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar nota…"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upravit poznámku…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rediger note…"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notiz bearbeiten…"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επεξεργασία σημείωσης…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit note…"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit note…"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit note…"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit note…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar nota…"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar nota…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muokkaa muistiinpanoa…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier la note…"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier la note…"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "નોંધ સંપાદિત કરો…"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ערוך הערה…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नोट संपादित करें…"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uredi bilješku…"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jegyzet szerkesztése…"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit catatan…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifica nota…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メモを編集…"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಟಿಪ್ಪಣಿ ಸಂಪಾದಿಸಿ…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "메모 편집…"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "കുറിപ്പ് എഡിറ്റ് ചെയ്യുക…"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नोट संपादित करा…"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit nota…"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rediger notat…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notitie bewerken…"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଟିପ୍ପଣୀ ସଂପାଦନ…"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਨੋਟ ਸੰਪਾਦਨ…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edytuj notatkę…"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar nota…"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editează notă…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Изменить заметку…"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upraviť poznámku…"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uredi opombo…"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redigera anteckning…"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "குறிப்பைத் திருத்து…"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "నోట్ సవరించు…"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แก้ไขโน้ต…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notu düzenle…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Редагувати нотатку…"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نوٹ ترمیم کریں…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sửa ghi chú…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "编辑备注…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯備註…"
+          }
+        }
+      }
+    },
+    "Edit title…": {
+      "comment": "Action label ending with an ellipsis because it opens a popup or sheet before acting (same text as “Edit title”).",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعديل العنوان…"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "শিরোনাম সম্পাদনা করুন…"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edita el títol…"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upravit název…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rediger titel…"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titel bearbeiten…"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επεξεργασία τίτλου…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit title…"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit title…"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit title…"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit title…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar título…"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar título…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Muokkaa otsikkoa…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier le titre…"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier le titre…"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "શીર્ષક સંપાદિત કરો…"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ערוך כותרת…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "शीर्षक संपादित करें…"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uredi naslov…"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cím szerkesztése…"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit judul…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifica titolo…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タイトルを編集…"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಶೀರ್ಷಿಕೆ ಸಂಪಾದಿಸಿ…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "제목 편집…"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "തലക്കെട്ട് എഡിറ്റ് ചെയ്യുക…"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "शीर्षक संपादित करा…"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit tajuk…"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rediger tittel…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titel bewerken…"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଶୀର୍ଷକ ସଂପାଦନ କରନ୍ତୁ…"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਸਿਰਲੇਖ ਸੰਪਾਦਿਤ ਕਰੋ…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edytuj tytuł…"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar título…"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editează titlul…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Изменить название…"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upraviť názov…"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uredi naslov…"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redigera titel…"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தலைப்பைத் திருத்து…"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "శీర్షికను సవరించండి…"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "แก้ไขชื่อ…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başlığı düzenle…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Редагувати назву…"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عنوان میں ترمیم کریں…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sửa tiêu đề…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "编辑标题…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯標題…"
+          }
+        }
+      }
+    },
+    "Restore app data…": {
+      "comment": "Action label ending with an ellipsis because it opens a popup or sheet before acting (same text as “Restore app data”).",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استعادة بيانات التطبيق…"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "অ্যাপ ডেটা পুনরুদ্ধার করুন…"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaura les dades de l'app…"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obnovit data aplikace…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gendan app-data…"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-Daten wiederherstellen…"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επαναφορά δεδομένων εφαρμογής…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore app data…"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore app data…"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore app data…"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore app data…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar datos de la app…"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar datos de la app…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Palauta sovelluksen tiedot…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurer les données de l'app…"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurer les données de l'app…"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ઍપ ડેટા પુનઃસ્થાપિત કરો…"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "שחזר נתוני אפליקציה…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप डेटा पुनर्स्थापित करें…"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vrati podatke aplikacije…"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alkalmazásadatok visszaállítása…"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulihkan data aplikasi…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ripristina i dati dell'app…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリデータを復元…"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಅಪ್ಲಿಕೇಶನ್ ಡೇಟಾ ಮರುಸ್ಥಾಪಿಸಿ…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앱 데이터 복원…"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ആപ്പ് ഡാറ്റ പുനഃസ്ഥാപിക്കുക…"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अ‍ॅप डेटा पुनर्स्थापित करा…"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pulihkan data aplikasi…"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gjenopprett appdata…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App-gegevens herstellen…"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଆପ୍ ଡାଟା ପୁନରୁଦ୍ଧାର କରନ୍ତୁ…"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਐਪ ਡਾਟਾ ਬਹਾਲ ਕਰੋ…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Przywróć dane aplikacji…"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar dados da app…"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurează datele aplicației…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Восстановить данные приложения…"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obnoviť údaje aplikácie…"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obnovi podatke aplikacije…"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Återställ appens data…"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயன்பாட்டு தரவை மீட்டெடு…"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "యాప్ డేటాను పునరుద్ధరించండి…"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "กู้คืนข้อมูลแอป…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uygulama verilerini geri yükle…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Відновити дані застосунку…"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ایپ ڈیٹا بحال کریں…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khôi phục dữ liệu ứng dụng…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复应用数据…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "還原應用程式資料…"
+          }
+        }
+      }
+    },
+    "Resync iCloud…": {
+      "comment": "Action label ending with an ellipsis because it opens a popup or sheet before acting (same text as “Resync iCloud”).",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعادة مزامنة iCloud…"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud পুনঃসিঙ্ক…"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tornar a sincronitzar iCloud…"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Znovu synchronizovat iCloud…"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synkroniser iCloud igen…"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud erneut synchronisieren…"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Επανασυγχρονισμός iCloud…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resync iCloud…"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resync iCloud…"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resync iCloud…"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resync iCloud…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volver a sincronizar iCloud…"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volver a sincronizar iCloud…"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synkronoi iCloud uudelleen…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resynchroniser iCloud…"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resynchroniser iCloud…"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud પુનઃસિંક કરો…"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "סנכרן מחדש את iCloud…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud पुनः सिंक करें…"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ponovno sinkroniziraj iCloud…"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud újraszinkronizálása…"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinkronkan ulang iCloud…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Risincronizza iCloud…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud を再同期…"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud ಮರು-ಸಿಂಕ್ ಮಾಡಿ…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud 다시 동기화…"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud വീണ്ടും സിങ്ക് ചെയ്യുക…"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud पुन्हा सिंक करा…"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segerakkan semula iCloud…"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synkroniser iCloud på nytt…"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud opnieuw synchroniseren…"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud ପୁନଃ ସିଙ୍କ କରନ୍ତୁ…"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud ਮੁੜ-ਸਿੰਕ ਕਰੋ…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ponownie zsynchronizuj iCloud…"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voltar a sincronizar o iCloud…"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resincronizează iCloud…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повторно синхронизировать iCloud…"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Znovu synchronizovať iCloud…"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Znova sinhroniziraj iCloud…"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Synkronisera iCloud igen…"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud-ஐ மீண்டும் ஒத்திசை…"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloudను మళ్లీ సింక్ చేయండి…"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ซิงค์ iCloud อีกครั้ง…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud’u yeniden eşitle…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повторно синхронізувати iCloud…"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud دوبارہ سنک کریں…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đồng bộ lại iCloud…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新同步 iCloud…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新同步 iCloud…"
           }
         }
       }
@@ -14188,6 +15683,306 @@
         }
       }
     },
+    "Deleted %lld broken item(s) with missing data.": {
+      "comment": "Result of Remove broken items. Argument: number of removed items.",
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم حذف %lld عنصر تالف ذي بيانات مفقودة."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "অনুপস্থিত ডেটাসহ %lld টি ভাঙা আইটেম মোছা হয়েছে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'han eliminat %lld elements malmesos amb dades que falten."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smazáno poškozených položek s chybějícími daty: %lld."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slettede %lld beskadigede emne(r) med manglende data."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld defekte(s) Element(e) mit fehlenden Daten gelöscht."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαγράφηκαν %lld κατεστραμμένα στοιχεία με δεδομένα που λείπουν."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted %lld broken item(s) with missing data."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted %lld broken item(s) with missing data."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted %lld broken item(s) with missing data."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted %lld broken item(s) with missing data."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se eliminaron %lld elementos dañados con datos que faltan."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se eliminaron %lld elementos dañados con datos que faltan."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poistettiin %lld rikkinäistä kohdetta, joista puuttui tietoja."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld item(s) endommagé(s) aux données manquantes supprimé(s)."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld item(s) endommagé(s) aux données manquantes supprimé(s)."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ગુમ થયેલા ડેટાવાળી %lld તૂટેલી આઇટમ્સ કાઢી નાખી."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "נמחקו %lld פריטים פגומים עם נתונים חסרים."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "गायब डेटा वाले %lld टूटे हुए आइटम हटाए गए।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izbrisano oštećenih stavki s nedostajućim podacima: %lld."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld hiányzó adatú sérült elem törölve."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld item rusak dengan data hilang telah dihapus."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminati %lld elementi danneggiati con dati mancanti."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "データが欠落した破損項目を%lld件削除しました。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಕಾಣೆಯಾದ ಡೇಟಾ ಇರುವ %lld ಹಾಳಾದ ಐಟಂಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "데이터가 누락된 손상된 항목 %lld개를 삭제했습니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ഡാറ്റ നഷ്ടപ്പെട്ട %lld കേടായ ഇനങ്ങൾ ഇല്ലാതാക്കി."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "गहाळ डेटा असलेले %lld खराब आयटम हटवले."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld item rosak dengan data hilang telah dipadam."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slettet %lld ødelagte element(er) med manglende data."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld beschadigde item(s) met ontbrekende gegevens verwijderd."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଅନୁପସ୍ଥିତ ଡାଟା ଥିବା %lld ଭଙ୍ଗା ଆଇଟମ୍ ଡିଲିଟ୍ ହେଲା।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਗੁੰਮ ਡਾਟਾ ਵਾਲੀਆਂ %lld ਖਰਾਬ ਆਈਟਮਾਂ ਮਿਟਾਈਆਂ ਗਈਆਂ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usunięto uszkodzone elementy z brakującymi danymi: %lld."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld item(ns) danificado(s) com dados em falta apagado(s)."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Au fost șterse %lld elemente deteriorate cu date lipsă."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалено повреждённых объектов с отсутствующими данными: %lld."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odstránené poškodené položky s chýbajúcimi údajmi: %lld."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izbrisanih poškodovanih elementov z manjkajočimi podatki: %lld."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raderade %lld trasiga objekt med saknade data."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தரவு இல்லாத %lld சேதமடைந்த உருப்படிகள் நீக்கப்பட்டன."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "డేటా లేని %lld పాడైన అంశాలు తొలగించబడ్డాయి."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ลบรายการที่เสียหายซึ่งข้อมูลหายไป %lld รายการ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verisi eksik %lld bozuk öğe silindi."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалено пошкоджених елементів із відсутніми даними: %lld."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گمشدہ ڈیٹا والے %lld خراب آئٹمز حذف کیے گئے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã xóa %lld mục bị hỏng bị thiếu dữ liệu."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已删除 %lld 个缺少数据的损坏项目。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已刪除 %lld 個缺少資料的損壞項目。"
+          }
+        }
+      }
+    },
     "Deleted %lld unused file(s), freed %@.": {
       "comment": "Purge result. First argument: number of deleted files. Second: freed size (e.g. 12 MB).",
       "extractionState": "stale",
@@ -25095,6 +26890,306 @@
         }
       }
     },
+    "No broken items found. Nothing was deleted.": {
+      "comment": "Result of Remove broken items when there was nothing to remove.",
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُعثر على عناصر تالفة. لم يُحذف شيء."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "কোনো ভাঙা আইটেম পাওয়া যায়নি। কিছুই মোছা হয়নি।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No s'han trobat elements malmesos. No s'ha eliminat res."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nebyly nalezeny žádné poškozené položky. Nic nebylo smazáno."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen beskadigede emner fundet. Intet blev slettet."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine defekten Elemente gefunden. Es wurde nichts gelöscht."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν βρέθηκαν κατεστραμμένα στοιχεία. Δεν διαγράφηκε τίποτα."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No broken items found. Nothing was deleted."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No broken items found. Nothing was deleted."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No broken items found. Nothing was deleted."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No broken items found. Nothing was deleted."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontraron elementos dañados. No se eliminó nada."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontraron elementos dañados. No se eliminó nada."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rikkinäisiä kohteita ei löytynyt. Mitään ei poistettu."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun item endommagé trouvé. Rien n'a été supprimé."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun item endommagé trouvé. Rien n'a été supprimé."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "કોઈ તૂટેલી આઇટમ મળી નથી. કંઈ કાઢી નખાયું નથી."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לא נמצאו פריטים פגומים. דבר לא נמחק."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कोई टूटा हुआ आइटम नहीं मिला। कुछ भी नहीं हटाया गया।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nisu pronađene oštećene stavke. Ništa nije izbrisano."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nem található sérült elem. Semmi sem lett törölve."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada item rusak yang ditemukan. Tidak ada yang dihapus."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun elemento danneggiato trovato. Non è stato eliminato nulla."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "破損した項目は見つかりませんでした。何も削除されていません。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಯಾವುದೇ ಹಾಳಾದ ಐಟಂಗಳು ಕಂಡುಬಂದಿಲ್ಲ. ಏನನ್ನೂ ಅಳಿಸಲಾಗಿಲ್ಲ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "손상된 항목이 없습니다. 삭제된 항목이 없습니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "കേടായ ഇനങ്ങളൊന്നും കണ്ടെത്തിയില്ല. ഒന്നും ഇല്ലാതാക്കിയില്ല."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कोणतेही खराब आयटम आढळले नाहीत. काहीही हटवले नाही."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiada item rosak ditemui. Tiada apa-apa yang dipadam."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fant ingen ødelagte elementer. Ingenting ble slettet."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen beschadigde items gevonden. Er is niets verwijderd."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "କୌଣସି ଭଙ୍ଗା ଆଇଟମ୍ ମିଳିଲା ନାହିଁ। କିଛି ଡିଲିଟ୍ ହୋଇନାହିଁ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਕੋਈ ਖਰਾਬ ਆਈਟਮ ਨਹੀਂ ਮਿਲੀ। ਕੁਝ ਵੀ ਨਹੀਂ ਮਿਟਾਇਆ ਗਿਆ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie znaleziono uszkodzonych elementów. Nic nie zostało usunięte."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foram encontrados itens danificados. Nada foi apagado."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu s-au găsit elemente deteriorate. Nu s-a șters nimic."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повреждённые объекты не найдены. Ничего не удалено."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenašli sa žiadne poškodené položky. Nič sa neodstránilo."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ni najdenih poškodovanih elementov. Nič ni bilo izbrisano."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inga trasiga objekt hittades. Inget raderades."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சேதமடைந்த உருப்படிகள் எதுவும் இல்லை. எதுவும் நீக்கப்படவில்லை."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "పాడైన అంశాలు ఏవీ కనుగొనబడలేదు. ఏదీ తొలగించబడలేదు."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่พบรายการที่เสียหาย ไม่มีสิ่งใดถูกลบ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bozuk öğe bulunamadı. Hiçbir şey silinmedi."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пошкоджених елементів не знайдено. Нічого не видалено."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کوئی خراب آئٹم نہیں ملا۔ کچھ بھی حذف نہیں کیا گیا۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tìm thấy mục bị hỏng. Không có gì bị xóa."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到损坏的项目，未删除任何内容。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到損壞的項目，未刪除任何內容。"
+          }
+        }
+      }
+    },
     "No debug logs yet.\nShare a URL to see logs appear here.": {
       "localizations": {
         "ar": {
@@ -33383,6 +35478,306 @@
           "stringUnit": {
             "state": "translated",
             "value": "重新產生預覽與日期"
+          }
+        }
+      }
+    },
+    "Remove broken items": {
+      "comment": "Menu item and alert title: removes items whose local file data is missing.",
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إزالة العناصر التالفة"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ভাঙা আইটেম সরান"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina els elements malmesos"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odstranit poškozené položky"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fjern beskadigede emner"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Defekte Elemente entfernen"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αφαίρεση κατεστραμμένων στοιχείων"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove broken items"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove broken items"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove broken items"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove broken items"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar elementos dañados"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar elementos dañados"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poista rikkinäiset kohteet"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer les items endommagés"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer les items endommagés"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "તૂટેલી આઇટમ્સ દૂર કરો"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הסרת פריטים פגומים"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "टूटे हुए आइटम हटाएँ"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukloni oštećene stavke"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sérült elemek eltávolítása"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hapus item yang rusak"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rimuovi elementi danneggiati"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "破損した項目を削除"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಹಾಳಾದ ಐಟಂಗಳನ್ನು ತೆಗೆದುಹಾಕಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "손상된 항목 제거"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "കേടായ ഇനങ്ങൾ നീക്കം ചെയ്യുക"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खराब आयटम काढा"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alih keluar item yang rosak"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fjern ødelagte elementer"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beschadigde items verwijderen"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଭଙ୍ଗା ଆଇଟମ୍ ହଟାନ୍ତୁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਖਰਾਬ ਆਈਟਮਾਂ ਹਟਾਓ"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usuń uszkodzone elementy"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover itens danificados"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimină elementele deteriorate"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить повреждённые объекты"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odstrániť poškodené položky"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odstrani poškodovane elemente"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta bort trasiga objekt"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சேதமடைந்த உருப்படிகளை அகற்று"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "పాడైన అంశాలను తీసివేయండి"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ลบรายการที่เสียหาย"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bozuk öğeleri kaldır"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити пошкоджені елементи"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خراب آئٹمز ہٹائیں"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa mục bị hỏng"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除损坏的项目"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除損壞的項目"
           }
         }
       }

@@ -965,28 +965,30 @@ struct ContentView: View {
         }
         .modifier(PurgeResultAlert(isPresented: $showPurgeResult, message: purgeResultMessage))
         .modifier(BrokenItemsResultAlert(isPresented: $showBrokenResult, message: brokenResultMessage))
-        .confirmationDialog(
+        // Alerte (et non confirmationDialog) : présentée en bulle depuis
+        // le menu, une confirmationDialog masque le bouton Cancel.
+        .alert(
             "Delete local data — confirm",
-            isPresented: $showDeleteLocalConfirm,
-            titleVisibility: .visible
+            isPresented: $showDeleteLocalConfirm
         ) {
-            Button("Delete only local data", role: .destructive) { deleteLocalData() }
             Button("Cancel", role: .cancel) { }
+            Button("Delete only local data", role: .destructive) { deleteLocalData() }
         } message: {
             Text("Delete local data — body")
         }
-        .confirmationDialog(
+        // Alerte (et non confirmationDialog) : présentée en bulle depuis
+        // le menu, une confirmationDialog masque le bouton Cancel.
+        .alert(
             "Paste multiple URLs — confirm",
-            isPresented: $showPasteMultipleConfirm,
-            titleVisibility: .visible
+            isPresented: $showPasteMultipleConfirm
         ) {
+            Button("Cancel", role: .cancel) {
+                pendingPasteURLs = []
+            }
             Button("Paste all") {
                 let urls = pendingPasteURLs
                 pendingPasteURLs = []
                 insertPastedURLs(urls)
-            }
-            Button("Cancel", role: .cancel) {
-                pendingPasteURLs = []
             }
         } message: {
             Text("\(pendingPasteURLs.count) URLs were found in the clipboard.")
@@ -1195,7 +1197,7 @@ struct ContentView: View {
                             Button(role: .destructive) {
                                 folderToDelete = folder.name
                             } label: {
-                                Label("Delete Folder", systemImage: "trash")
+                                Label("Delete Folder…", systemImage: "trash")
                             }
                         }
                     }
@@ -1354,7 +1356,7 @@ struct ContentView: View {
                     Button(role: .destructive) {
                         showClearConfirmation = true
                     } label: {
-                        Label("Delete these items", systemImage: "trash")
+                        Label("Delete these items…", systemImage: "trash")
                     }
                 } label: {
                     Image(systemName: "trash")
@@ -1690,18 +1692,18 @@ struct ContentView: View {
                     }
                 }
             } label: {
-                Label("Backup app data", systemImage: "square.and.arrow.up")
+                Label("Backup app data…", systemImage: "square.and.arrow.up")
             }
             .disabled(isBackingUp)
             Button {
                 showBackupImporter = true
             } label: {
-                Label("Restore app data", systemImage: "square.and.arrow.down")
+                Label("Restore app data…", systemImage: "square.and.arrow.down")
             }
             Button(role: .destructive) {
                 showDeleteLocalConfirm = true
             } label: {
-                Label("Delete only local data", systemImage: "trash")
+                Label("Delete only local data…", systemImage: "trash")
             }
             if !AICounters.providersWithCalls().isEmpty {
                 Divider()
@@ -1772,7 +1774,7 @@ struct ContentView: View {
             Button(role: .destructive) {
                 showResyncConfirm = true
             } label: {
-                Label("Resync iCloud", systemImage: "arrow.triangle.2.circlepath.icloud")
+                Label("Resync iCloud…", systemImage: "arrow.triangle.2.circlepath.icloud")
             }
             .disabled(isResyncing)
             // Reset complet de l'état CloudKit pour repartir
@@ -2099,12 +2101,12 @@ struct ContentView: View {
             Button {
                 editingItem = item
             } label: {
-                Label("Edit title", systemImage: "pencil")
+                Label("Edit title…", systemImage: "pencil")
             }
             Button {
                 editingNoteItem = item
             } label: {
-                Label("Edit note", systemImage: "note.text")
+                Label("Edit note…", systemImage: "note.text")
             }
             if kind == "url" {
                 Button {
@@ -7694,7 +7696,7 @@ struct StatsPanelView: View {
                 Button(role: .destructive) {
                     onDeleteLocalData()
                 } label: {
-                    Label("Delete only local data", systemImage: "trash")
+                    Label("Delete only local data…", systemImage: "trash")
                 }
             }
             // Affichée dès qu'il y a un folder synced localement OU
@@ -7745,7 +7747,7 @@ struct StatsPanelView: View {
                     Button {
                         onResyncICloud()
                     } label: {
-                        Label("Resync iCloud", systemImage: "arrow.triangle.2.circlepath.icloud")
+                        Label("Resync iCloud…", systemImage: "arrow.triangle.2.circlepath.icloud")
                     }
                 }
                 .transition(.asymmetric(
