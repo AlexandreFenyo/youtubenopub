@@ -137,8 +137,15 @@ actor CloudSync {
 
     /// À appeler au lancement de l'app. Met à jour `accountState`
     /// à partir du `CKAccountStatus`.
+    /// La ligne « CloudKit environment » n'est écrite qu'une fois par
+    /// lancement : `refreshAccountStatus` est appelée à chaque pull.
+    private var environmentLogged = false
+
     func refreshAccountStatus() async {
-        log("CloudKit environment = \(Self.environmentInfo.summary), container \(containerID)")
+        if !environmentLogged {
+            environmentLogged = true
+            log("CloudKit environment = \(Self.environmentInfo.summary), container \(containerID)")
+        }
         do {
             let status = try await container.accountStatus()
             switch status {
@@ -2143,21 +2150,98 @@ actor CloudSync {
     }()
 
     private static func appendToDebugFile(_ line: String) {
-        guard let d = UserDefaults(suiteName: "group.net.fenyo.apple.sharemanager"),
-              d.bool(forKey: "debugLogsEnabled"),
-              let container = FileManager.default.containerURL(
-                forSecurityApplicationGroupIdentifier: "group.net.fenyo.apple.sharemanager")
+        guard let d = UserDefaults(suiteName: DebugLogFile.appGroup),
+              d.bool(forKey: "debugLogsEnabled")
         else { return }
-        let logFile = container.appendingPathComponent("extension_debug.log")
-        let data = (line + "\n").data(using: .utf8) ?? Data()
-        if FileManager.default.fileExists(atPath: logFile.path) {
-            if let handle = try? FileHandle(forWritingTo: logFile) {
-                handle.seekToEndOfFile()
-                try? handle.write(contentsOf: data)
-                try? handle.close()
-            }
+        DebugLogFile.append(line + "\n")
+    }
+}
+
+// MARK: - Debug log file
+
+/// Fichier `extension_debug.log` du container App Group, alimenté par
+/// CloudSync (app) et par l'extension de partage (qui a sa propre copie
+/// de la logique de rotation, cf. ShareViewController) quand les Debug
+/// Logs sont activés, et lu par la feuille `DebugLogsView`.
+///
+/// Le fichier n'était jamais tronqué : il pouvait atteindre plusieurs Mo
+/// et figer l'affichage. Il est maintenant plafonné à `maxBytes` : au
+/// delà, on ne garde que les `keepBytesAfterTrim` derniers octets.
+enum DebugLogFile {
+    static let appGroup = "group.net.fenyo.apple.sharemanager"
+    static let maxBytes = 2 * 1024 * 1024
+    static let keepBytesAfterTrim = 1024 * 1024
+    /// Octets affichés au plus dans la feuille Debug Logs.
+    static let displayTailBytes = 256 * 1024
+
+    static var url: URL? {
+        FileManager.default
+            .containerURL(forSecurityApplicationGroupIdentifier: appGroup)?
+            .appendingPathComponent("extension_debug.log")
+    }
+
+    /// Taille du fichier en octets, `nil` s'il n'existe pas.
+    static func size() -> Int? {
+        guard let url,
+              let n = (try? FileManager.default.attributesOfItem(atPath: url.path))?[.size] as? NSNumber
+        else { return nil }
+        return n.intValue
+    }
+
+    static func clear() {
+        guard let url else { return }
+        try? FileManager.default.removeItem(at: url)
+    }
+
+    /// Ajoute du texte en fin de fichier, puis tronque si besoin.
+    static func append(_ text: String) {
+        guard let url else { return }
+        let data = Data(text.utf8)
+        if FileManager.default.fileExists(atPath: url.path),
+           let handle = try? FileHandle(forWritingTo: url) {
+            _ = try? handle.seekToEnd()
+            try? handle.write(contentsOf: data)
+            try? handle.close()
         } else {
-            try? data.write(to: logFile, options: .atomic)
+            try? data.write(to: url, options: .atomic)
         }
+        trimIfNeeded()
+    }
+
+    /// Si le fichier dépasse `maxBytes`, ne garde que la fin (à partir
+    /// d'un début de ligne), précédée d'un marqueur.
+    static func trimIfNeeded() {
+        guard let url, let size = size(), size > maxBytes,
+              let handle = try? FileHandle(forReadingFrom: url) else { return }
+        try? handle.seek(toOffset: UInt64(size - keepBytesAfterTrim))
+        var tail = (try? handle.readToEnd()) ?? Data()
+        try? handle.close()
+        if let nl = tail.firstIndex(of: 0x0A) {
+            tail = tail.subdata(in: tail.index(after: nl)..<tail.endIndex)
+        }
+        let marker = Data("[… older log entries removed …]\n".utf8)
+        try? (marker + tail).write(to: url, options: .atomic)
+    }
+
+    /// Lit les `maxBytes` derniers octets, découpés en lignes. Le début
+    /// est recalé sur une ligne complète. `skippedBytes` = octets de
+    /// tête non lus.
+    static func readTailLines(maxBytes: Int) -> (lines: [String], skippedBytes: Int)? {
+        guard let url, let handle = try? FileHandle(forReadingFrom: url) else { return nil }
+        defer { try? handle.close() }
+        let end = (try? handle.seekToEnd()) ?? 0
+        let start = end > UInt64(maxBytes) ? end - UInt64(maxBytes) : 0
+        try? handle.seek(toOffset: start)
+        var data = (try? handle.readToEnd()) ?? Data()
+        var skipped = Int(start)
+        if start > 0, let nl = data.firstIndex(of: 0x0A) {
+            skipped += data.distance(from: data.startIndex, to: nl) + 1
+            data = data.subdata(in: data.index(after: nl)..<data.endIndex)
+        }
+        var lines = String(decoding: data, as: UTF8.self)
+            .split(separator: "\n", omittingEmptySubsequences: false)
+            .map(String.init)
+        if lines.last == "" { lines.removeLast() }
+        return (lines, skipped)
     }
 }

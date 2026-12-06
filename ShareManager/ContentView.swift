@@ -367,9 +367,10 @@ struct ContentView: View {
     @State private var browsingItemID: String? = nil
     @State private var previewFileURL: URL? = nil
     @State private var textToPreview: TextPreviewPayload? = nil
+    /// Feuille « Debug Logs » : vue autonome `DebugLogsView`, qui lit et
+    /// rafraîchit elle-même le fichier (aucun état de log ici, sinon
+    /// chaque nouvelle ligne re-rendait tout ContentView).
     @State private var showDebugLogs = false
-    @State private var debugLogs = ""
-    @State private var lastLogSize: Int = 0
     /// Bouton « Resync iCloud » : ouvre une confirmation avant de
     /// déclencher `CloudSync.resyncReconcile()`, qui peut écrire et
     /// supprimer dans iCloud.
@@ -404,7 +405,18 @@ struct ContentView: View {
     /// Sous-titre affiché sous « Refreshing » dans l'overlay. Permet de
     /// distinguer un pull-to-refresh de la liste des items (texte par
     /// défaut) d'un pull-to-refresh de la sidebar (texte iCloud resync).
-    @State private var refreshAnnouncementSubtitle: LocalizedStringKey = "Updating missing previews and URL dates"
+    @State private var refreshAnnouncementSubtitle: LocalizedStringKey? = "Updating missing previews and URL dates"
+    /// Titre et icône de l'overlay : « Refreshing » au lancement d'un
+    /// refresh, « Refresh complete » quand tout le travail est terminé.
+    @State private var refreshAnnouncementTitle: LocalizedStringKey = "Refreshing"
+    @State private var refreshAnnouncementIcon: String = "arrow.clockwise"
+    /// Incrémenté à chaque affichage : le masquage différé ne cache
+    /// l'overlay que s'il n'a pas été réaffiché entre-temps.
+    @State private var refreshAnnouncementToken: Int = 0
+    /// Surveille la fin d'un refresh des aperçus / dates URL pour
+    /// réafficher l'overlay avec « Refresh complete » (cf.
+    /// `watchRefreshCompletion`).
+    @State private var refreshCompletionWatch: Task<Void, Never>? = nil
     /// Horodatages des appels IA (OpenAI/Anthropic uniquement, jamais
     /// Apple Intelligence). Volontairement non persisté — repart de zéro
     /// au lancement de l'app.
@@ -711,7 +723,7 @@ struct ContentView: View {
                 updateItemNote(id: item.id, to: newNote)
             }
         }
-        .sheet(isPresented: $showDebugLogs) { debugLogsSheet }
+        .sheet(isPresented: $showDebugLogs) { DebugLogsView() }
         .fullScreenCover(isPresented: $showPreviewsSheet) {
             PreviewsSheet(items: currentItems) { selected in
                 showPreviewsSheet = false
@@ -834,7 +846,11 @@ struct ContentView: View {
             // loadFolders fait déjà `if loaded != folders` donc pas de
             // mutation @State inutile à chaque tick.
             loadFolders()
-            if debugLogsEnabled { loadDebugLogs() }
+            // (Plus de lecture du fichier de logs ici : elle relisait le
+            // fichier entier 10×/s sur le main thread dès que les Debug
+            // Logs étaient activés, et figeait l'app. La feuille
+            // `DebugLogsView` se rafraîchit elle-même quand elle est
+            // ouverte.)
             checkAIEnabledTransition()
             checkShareCountForReview()
         }
@@ -935,13 +951,15 @@ struct ContentView: View {
         } message: { msg in
             Text(msg)
         }
-        .confirmationDialog(
+        // Alerte (et non confirmationDialog) : présentée en bulle depuis
+        // le menu, une confirmationDialog masque le bouton Cancel ; une
+        // alerte affiche Cancel et Resync iCloud côte à côte.
+        .alert(
             "Resync iCloud — confirm",
-            isPresented: $showResyncConfirm,
-            titleVisibility: .visible
+            isPresented: $showResyncConfirm
         ) {
-            Button("Resync iCloud") { runResyncReconcile() }
             Button("Cancel", role: .cancel) { }
+            Button("Resync iCloud") { runResyncReconcile() }
         } message: {
             Text("Resync iCloud — body")
         }
@@ -1080,6 +1098,21 @@ struct ContentView: View {
                     showNewFolderAlert = true
                 } label: {
                     Image(systemName: "folder.badge.plus")
+                }
+            }
+            // Sur iPhone (largeur compacte), la sidebar est un écran à
+            // part : sans ça, le menu « … » (Preview gallery, Refresh,
+            // Backup…) n'est accessible que depuis la liste d'un dossier.
+            // En largeur régulière (iPad, grands iPhone en paysage) les
+            // deux colonnes sont visibles et le menu de la colonne de
+            // détail suffit : on ne le duplique pas. Les sheets/alertes
+            // qu'il déclenche sont attachées à la vue racine, donc
+            // fonctionnent aussi depuis cet écran.
+            ToolbarItem(placement: .navigationBarTrailing) {
+                if hSizeClass == .compact {
+                    settingsMenu
+                } else {
+                    EmptyView()
                 }
             }
         }
@@ -1710,15 +1743,15 @@ struct ContentView: View {
                 }
             }
             Divider()
-            // Base CloudKit lue par ce binaire : Development quand l'app
-            // est lancée depuis Xcode, Production pour TestFlight / App
-            // Store (cf. `CloudSync.environmentInfo`). Toujours affichée
-            // en Development pour qu'une build de test soit reconnaissable
-            // au premier coup d'œil ; en Production, seulement quand les
-            // Debug Logs sont activés (sans intérêt pour l'utilisateur).
+            // Base CloudKit lue par ce binaire (cf.
+            // `CloudSync.environmentInfo`). Toujours affichée en
+            // Development, pour qu'une build de test soit reconnaissable
+            // au premier coup d'œil ; en Production seulement quand les
+            // Debug Logs sont activés (donc invisible pour les
+            // utilisateurs ordinaires).
             if CloudSync.environmentInfo.environment == .development || debugLogsEnabled {
                 Label {
-                    Text(verbatim: "iCloud: \(CloudSync.environmentInfo.summary)")
+                    Text(verbatim: "iCloud: \(CloudSync.environmentInfo.environment.rawValue)")
                 } icon: {
                     Image(systemName: CloudSync.environmentInfo.environment == .development
                           ? "hammer" : "icloud")
@@ -1731,21 +1764,55 @@ struct ContentView: View {
             // folder. Si aucun folder n'est synchronisé, la resync
             // se contente de nettoyer d'éventuels orphelins cloud
             // et de réimporter ce que le cloud contient.
-            // Contrairement à « Reset iCloud sync state » (réservé
+            // Contrairement à « Disable iCloud sync » (réservé
             // au debug), cette opération ne détruit pas le contenu :
-            // elle réconcilie en gardant le maximum.
-            Button {
+            // elle réconcilie en gardant le maximum. Affichée en rouge
+            // (rôle destructif) car elle réécrit l'état cloud ; une
+            // confirmation est demandée.
+            Button(role: .destructive) {
                 showResyncConfirm = true
             } label: {
                 Label("Resync iCloud", systemImage: "arrow.triangle.2.circlepath.icloud")
             }
             .disabled(isResyncing)
+            // Reset complet de l'état CloudKit pour repartir
+            // from-scratch : supprime la zone côté serveur
+            // (cascade-delete des records) + efface tokens et
+            // drapeaux locaux. Met aussi tous les folders locaux en
+            // local-only (drapeau `iCloudSynced = false`). Réservé au
+            // debug (visible seulement avec les Debug Logs), placé
+            // juste sous « Resync iCloud ».
+            if debugLogsEnabled {
+                Button(role: .destructive) {
+                    resetICloudSyncState()
+                } label: {
+                    Label("Disable iCloud sync", systemImage: "icloud.slash.fill")
+                }
+            }
+            // Nettoyage des fichiers locaux (binaires + previews) qui ne
+            // sont plus référencés par aucun item des métadonnées locales.
+            // Affiche un popup avec le résultat. Visible même sans Debug
+            // Logs : opération de maintenance non destructive pour les
+            // données référencées.
+            Button {
+                purgeUnusedLocalFiles()
+            } label: {
+                Label("Purge unused local files", systemImage: "trash.slash")
+            }
+            // Supprime les objets dont le binaire local a disparu
+            // (données définitivement perdues). Nettoyage : retire
+            // l'objet + sa preview, propage la suppression à iCloud.
+            // Visible même sans Debug Logs.
+            Button {
+                removeBrokenItems()
+            } label: {
+                Label("Remove broken items", systemImage: "trash.slash.fill")
+            }
             Toggle(isOn: $debugLogsEnabled) {
                 Label("Enable Debug Logs", systemImage: "ladybug")
             }
             if debugLogsEnabled {
                 Button {
-                    loadDebugLogs()
                     showDebugLogs = true
                 } label: {
                     Label("View Logs", systemImage: "doc.text.magnifyingglass")
@@ -1759,35 +1826,9 @@ struct ContentView: View {
                 Button {
                     runInventoryCloud()
                 } label: {
-                    Label("Inventory iCloud (debug)", systemImage: "list.bullet.indent")
+                    Label("Inventory iCloud", systemImage: "list.bullet.indent")
                 }
                 .disabled(isInventoryingCloud)
-                // Nettoyage des fichiers locaux (binaires + previews) qui
-                // ne sont plus référencés par aucun item des métadonnées
-                // locales. Affiche un popup avec le résultat.
-                Button {
-                    purgeUnusedLocalFiles()
-                } label: {
-                    Label("Purge unused local files", systemImage: "trash.slash")
-                }
-                // Supprime les objets dont le binaire local a disparu
-                // (données définitivement perdues). Nettoyage : retire
-                // l'objet + sa preview, propage la suppression à iCloud.
-                Button(role: .destructive) {
-                    removeBrokenItems()
-                } label: {
-                    Label("Remove broken items", systemImage: "trash.slash.fill")
-                }
-                // Reset complet de l'état CloudKit pour repartir
-                // from-scratch en debug : supprime la zone côté serveur
-                // (cascade-delete des records) + efface tokens et
-                // drapeaux locaux. Met aussi tous les folders locaux en
-                // local-only (drapeau `iCloudSynced = false`).
-                Button(role: .destructive) {
-                    resetICloudSyncState()
-                } label: {
-                    Label("Reset iCloud sync state", systemImage: "icloud.slash.fill")
-                }
                 Divider()
             }
             Button {
@@ -2284,16 +2325,47 @@ struct ContentView: View {
     /// `subtitleKey` permet de différencier le pull-to-refresh items
     /// (texte par défaut) du pull-to-refresh sidebar (texte iCloud).
     private func showRefreshAnnouncement(
-        subtitleKey: LocalizedStringKey = "Updating missing previews and URL dates"
+        titleKey: LocalizedStringKey = "Refreshing",
+        subtitleKey: LocalizedStringKey? = "Updating missing previews and URL dates",
+        systemImage: String = "arrow.clockwise"
     ) {
+        refreshAnnouncementTitle = titleKey
         refreshAnnouncementSubtitle = subtitleKey
+        refreshAnnouncementIcon = systemImage
+        refreshAnnouncementToken += 1
+        let token = refreshAnnouncementToken
         withAnimation(.spring(duration: 0.25)) {
             refreshAnnouncement = true
         }
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.6) {
+            // Ne masque pas une annonce plus récente.
+            guard token == refreshAnnouncementToken else { return }
             withAnimation(.easeInOut(duration: 0.3)) {
                 refreshAnnouncement = false
             }
+        }
+    }
+
+    /// Après le lancement d'un refresh des aperçus / dates URL (menu ou
+    /// pull-to-refresh), attend que tout le travail déclenché soit fini
+    /// (`hasAnyActiveRefresh` faux : batch des dates, aperçus, titres,
+    /// géocodage, OCR, IA…) puis réaffiche l'overlay « Refresh
+    /// complete ». Rien n'est affiché si l'utilisateur a arrêté le
+    /// refresh (« Stop refreshing » annule la surveillance).
+    private func watchRefreshCompletion() {
+        refreshCompletionWatch?.cancel()
+        refreshCompletionWatch = Task { @MainActor in
+            // Laisse l'annonce de départ s'afficher puis disparaître
+            // (1,6 s + fondu), et les retry* enregistrer leurs tâches.
+            try? await Task.sleep(for: .seconds(2))
+            while !Task.isCancelled && hasAnyActiveRefresh {
+                try? await Task.sleep(for: .milliseconds(500))
+            }
+            guard !Task.isCancelled else { return }
+            showRefreshAnnouncement(titleKey: "Refresh complete",
+                                    subtitleKey: nil,
+                                    systemImage: "checkmark.circle")
+            refreshCompletionWatch = nil
         }
     }
 
@@ -2302,14 +2374,16 @@ struct ContentView: View {
         if refreshAnnouncement {
             VStack(spacing: 4) {
                 HStack(spacing: 8) {
-                    Image(systemName: "arrow.clockwise")
-                    Text("Refreshing")
+                    Image(systemName: refreshAnnouncementIcon)
+                    Text(refreshAnnouncementTitle)
                         .fontWeight(.semibold)
                 }
-                Text(refreshAnnouncementSubtitle)
-                    .font(.subheadline)
-                    .foregroundColor(.secondary)
-                    .multilineTextAlignment(.center)
+                if let subtitle = refreshAnnouncementSubtitle {
+                    Text(subtitle)
+                        .font(.subheadline)
+                        .foregroundColor(.secondary)
+                        .multilineTextAlignment(.center)
+                }
             }
             .font(.headline)
             .padding(.horizontal, 20)
@@ -2359,61 +2433,6 @@ struct ContentView: View {
     }
 
     // MARK: - Debug logs sheet
-
-    private var debugLogsSheet: some View {
-        NavigationView {
-            ScrollView {
-                VStack(spacing: 16) {
-                    if debugLogsEnabled {
-                        HStack(spacing: 8) {
-                            Button("Clear Logs") {
-                                clearDebugLogs()
-                                loadDebugLogs()
-                            }
-                            .buttonStyle(.bordered)
-                            Button {
-                                UIPasteboard.general.string = debugLogs
-                            } label: {
-                                Label("Copy", systemImage: "doc.on.doc")
-                            }
-                            .buttonStyle(.bordered)
-                            .disabled(debugLogs.isEmpty)
-                        }
-                    }
-                    Divider()
-                    Group {
-                        if debugLogs.isEmpty {
-                            if debugLogsEnabled {
-                                Text("No debug logs yet.\nShare a URL to see logs appear here.")
-                            } else {
-                                Text("Debug logs are disabled.")
-                            }
-                        } else {
-                            // `TextEditor` (lecture seule via .disabled
-                            // sur le binding) permet la sélection
-                            // native iOS + le menu Copy. Hauteur calée
-                            // sur le contenu via .scrollDisabled pour
-                            // garder le scroll global de la ScrollView
-                            // englobante.
-                            TextEditor(text: .constant(debugLogs))
-                                .scrollDisabled(true)
-                                .scrollContentBackground(.hidden)
-                                .frame(minHeight: 200)
-                        }
-                    }
-                    .font(.system(.caption, design: .monospaced))
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                }
-                .padding()
-            }
-            .navigationTitle("Debug Logs")
-            .toolbar {
-                ToolbarItem(placement: .navigationBarTrailing) {
-                    Button("Done") { showDebugLogs = false }
-                }
-            }
-        }
-    }
 
     // MARK: - Persistence
 
@@ -2837,18 +2856,20 @@ struct ContentView: View {
 
     /// Lance `CloudSync.inventoryCloud()` — diagnostic seul, n'altère
     /// rien. Le résultat (liste des Folder + Item présents sur le
-    /// serveur) part dans le fichier de logs ; on recharge ensuite
-    /// la vue Logs si elle est ouverte, et on s'assure que les Debug
-    /// Logs sont activés (sans quoi le rapport n'aurait nulle part
-    /// où être écrit).
+    /// serveur) part dans le fichier de logs. On ouvre tout de suite la
+    /// fenêtre Logs, qui affiche le rapport au fur et à mesure, et on
+    /// s'assure que les Debug Logs sont activés (sans quoi le rapport
+    /// n'aurait nulle part où être écrit).
     private func runInventoryCloud() {
         guard !isInventoryingCloud else { return }
         if !debugLogsEnabled { debugLogsEnabled = true }
         isInventoryingCloud = true
+        showDebugLogs = true
         Task {
             await CloudSync.shared.inventoryCloud()
             await MainActor.run {
-                loadDebugLogs()
+                // La feuille Logs, si ouverte, verra le fichier grossir
+                // et se rafraîchira d'elle-même.
                 isInventoryingCloud = false
             }
         }
@@ -2862,7 +2883,7 @@ struct ContentView: View {
     private func purgeUnusedLocalFiles() {
         guard let container = FileManager.default.containerURL(
             forSecurityApplicationGroupIdentifier: appGroup) else {
-            purgeResultMessage = "Unable to access the app container."
+            purgeResultMessage = String(localized: "Unable to access the app container.")
             showPurgeResult = true
             return
         }
@@ -2898,12 +2919,13 @@ struct ContentView: View {
         }
 
         if deletedCount == 0 {
-            purgeResultMessage = "No unused files found. Nothing was deleted."
+            purgeResultMessage = String(localized: "No unused files found. Nothing was deleted.")
         } else {
             let bf = ByteCountFormatter()
             bf.allowedUnits = [.useKB, .useMB, .useGB]
             bf.countStyle = .file
-            purgeResultMessage = "Deleted \(deletedCount) unused file(s), freed \(bf.string(fromByteCount: freedBytes))."
+            let freed = bf.string(fromByteCount: freedBytes)
+            purgeResultMessage = String(localized: "Deleted \(deletedCount) unused file(s), freed \(freed).")
         }
         showPurgeResult = true
     }
@@ -2930,7 +2952,7 @@ struct ContentView: View {
 
         let broken = items.filter(isBroken)
         guard !broken.isEmpty else {
-            brokenResultMessage = "No broken items found. Nothing was deleted."
+            brokenResultMessage = String(localized: "No broken items found. Nothing was deleted.")
             showBrokenResult = true
             return
         }
@@ -2944,7 +2966,7 @@ struct ContentView: View {
         Spotlight.deindex(Array(brokenIDs))
         saveItems()   // persiste + propage la suppression à iCloud (dossiers synced)
 
-        brokenResultMessage = "Deleted \(broken.count) broken item(s) with missing data."
+        brokenResultMessage = String(localized: "Deleted \(broken.count) broken item(s) with missing data.")
         showBrokenResult = true
     }
 
@@ -5417,6 +5439,9 @@ struct ContentView: View {
     private func pullToRefreshDates() async {
         autoTriggersPaused = false
         showRefreshAnnouncement()
+        // Réaffiche l'overlay avec « Refresh complete » quand tout le
+        // travail lancé ci-dessous sera terminé.
+        defer { watchRefreshCompletion() }
         // Aussi : on retente la génération des aperçus pour lesquels
         // une tentative précédente a échoué (previewPath == ""). On
         // remet leur path à nil et triggerPendingPreviews relancera la
@@ -5522,6 +5547,9 @@ struct ContentView: View {
 
     private func toggleRefreshAllDates() {
         if hasAnyActiveRefresh {
+            // Arrêt volontaire : pas d'annonce « Refresh complete ».
+            refreshCompletionWatch?.cancel()
+            refreshCompletionWatch = nil
             refreshTask?.cancel()
             refreshTask = nil
             // Stop refreshing → annule TOUTES les tâches en vol, peu
@@ -5549,6 +5577,7 @@ struct ContentView: View {
                 updateBackgroundTasksCount()
             }
             updateBackgroundTasksCount()
+            watchRefreshCompletion()
         }
     }
 
@@ -5780,46 +5809,148 @@ struct ContentView: View {
         items[idx].title = title
         saveItems()
     }
+}
 
-    // MARK: - Debug logs
+// MARK: - Debug logs
 
-    private func loadDebugLogs() {
-        guard let containerURL = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: appGroup) else {
-            debugLogs = "❌ Cannot access app group container"
-            return
-        }
-        let logFileURL = containerURL.appendingPathComponent("extension_debug.log")
+/// Feuille « Debug Logs ». Vue autonome (son propre état) pour que les
+/// rafraîchissements ne re-rendent pas ContentView.
+///
+/// N'affiche que la fin du fichier (`DebugLogFile.displayTailBytes`) dans
+/// une pile paresseuse (une ligne = une vue, seules les lignes visibles
+/// sont mises en page). L'ancienne version mettait tout le fichier dans
+/// un TextEditor de hauteur illimitée : avec plusieurs Mo, l'app se
+/// figeait. Lecture hors du main thread, rafraîchie chaque seconde tant
+/// que la feuille est ouverte, seulement si la taille du fichier change.
+struct DebugLogsView: View {
+    @Environment(\.dismiss) private var dismiss
+    @AppStorage("debugLogsEnabled", store: UserDefaults(suiteName: DebugLogFile.appGroup))
+    private var debugLogsEnabled = false
 
-        guard let data = try? Data(contentsOf: logFileURL) else {
-            debugLogs = debugLogsEnabled
-                ? String(localized: "No logs found yet.\nShare a URL from YouTube to generate logs.")
-                : String(localized: "Debug logs are disabled.")
-            lastLogSize = 0
-            return
-        }
+    @State private var lines: [String] = []
+    @State private var skippedBytes = 0
+    @State private var fileSize: Int? = nil
+    @State private var loaded = false
+    @State private var isCopying = false
+    /// Vrai quand la dernière ligne est visible : les nouvelles lignes
+    /// font alors défiler la vue (suivi du bas du fichier).
+    @State private var atBottom = true
 
-        if data.count > lastLogSize {
-            let newBytes = data.subdata(in: lastLogSize..<data.count)
-            if let newString = String(data: newBytes, encoding: .utf8) {
-                print(newString, terminator: "")
+    var body: some View {
+        NavigationStack {
+            VStack(spacing: 0) {
+                if debugLogsEnabled {
+                    HStack(spacing: 8) {
+                        Button("Clear Logs") {
+                            DebugLogFile.clear()
+                            lines = []
+                            skippedBytes = 0
+                            fileSize = nil
+                        }
+                        .buttonStyle(.bordered)
+                        Button {
+                            copyWholeFile()
+                        } label: {
+                            Label("Copy", systemImage: "doc.on.doc")
+                        }
+                        .buttonStyle(.bordered)
+                        .disabled(lines.isEmpty || isCopying)
+                    }
+                    .padding()
+                    Divider()
+                }
+                content
             }
-        } else if data.count < lastLogSize {
-            if let allString = String(data: data, encoding: .utf8) {
-                print(allString, terminator: "")
+            .navigationTitle("Debug Logs")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .navigationBarTrailing) {
+                    Button("Done") { dismiss() }
+                }
             }
         }
-        lastLogSize = data.count
+        .task { await refreshLoop() }
+    }
 
-        if let allString = String(data: data, encoding: .utf8) {
-            debugLogs = allString
+    @ViewBuilder
+    private var content: some View {
+        if !loaded {
+            ProgressView()
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+        } else if lines.isEmpty {
+            Group {
+                if debugLogsEnabled {
+                    Text("No debug logs yet.\nShare a URL to see logs appear here.")
+                } else {
+                    Text("Debug logs are disabled.")
+                }
+            }
+            .font(.system(.caption, design: .monospaced))
+            .foregroundStyle(.secondary)
+            .multilineTextAlignment(.center)
+            .padding()
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+        } else {
+            ScrollViewReader { proxy in
+                ScrollView {
+                    LazyVStack(alignment: .leading, spacing: 2) {
+                        if skippedBytes > 0 {
+                            Text(verbatim: "… \(ByteCountFormatter.string(fromByteCount: Int64(skippedBytes), countStyle: .file)) …")
+                                .foregroundStyle(.secondary)
+                        }
+                        ForEach(Array(lines.enumerated()), id: \.offset) { index, line in
+                            Text(verbatim: line)
+                                .id(index)
+                                // Suivi du bas de liste : vrai tant que la
+                                // dernière ligne est à l'écran.
+                                .onAppear { if index == lines.count - 1 { atBottom = true } }
+                                .onDisappear { if index == lines.count - 1 { atBottom = false } }
+                        }
+                    }
+                    .font(.system(.caption, design: .monospaced))
+                    .textSelection(.enabled)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding()
+                }
+                // Les lignes les plus récentes sont en bas : on s'y place
+                // à l'ouverture, puis on suit les nouvelles lignes (ex.
+                // rapport « Inventory iCloud ») seulement si l'utilisateur
+                // était déjà en bas — on n'arrache pas une lecture en cours.
+                .onAppear { proxy.scrollTo(lines.count - 1, anchor: .bottom) }
+                .onChange(of: lines.count) { _, newCount in
+                    if atBottom { proxy.scrollTo(newCount - 1, anchor: .bottom) }
+                }
+            }
         }
     }
 
-    private func clearDebugLogs() {
-        guard let containerURL = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: appGroup) else { return }
-        let logFileURL = containerURL.appendingPathComponent("extension_debug.log")
-        try? FileManager.default.removeItem(at: logFileURL)
-        lastLogSize = 0
+    private func refreshLoop() async {
+        while !Task.isCancelled {
+            let size = DebugLogFile.size()
+            if !loaded || size != fileSize {
+                let tail = await Task.detached(priority: .userInitiated) {
+                    DebugLogFile.readTailLines(maxBytes: DebugLogFile.displayTailBytes)
+                }.value
+                fileSize = size
+                lines = tail?.lines ?? []
+                skippedBytes = tail?.skippedBytes ?? 0
+                loaded = true
+            }
+            try? await Task.sleep(for: .seconds(1))
+        }
+    }
+
+    /// Copie le fichier entier (borné à `DebugLogFile.maxBytes` par la
+    /// rotation), lu hors du main thread.
+    private func copyWholeFile() {
+        isCopying = true
+        Task {
+            let text = await Task.detached(priority: .userInitiated) {
+                DebugLogFile.url.flatMap { try? String(contentsOf: $0, encoding: .utf8) }
+            }.value
+            if let text { UIPasteboard.general.string = text }
+            isCopying = false
+        }
     }
 }
 

@@ -44,6 +44,27 @@ class ShareViewController: UIViewController {
                 try? data.write(to: logFileURL, options: .atomic)
             }
         }
+        trimLogFileIfNeeded(logFileURL)
+    }
+
+    /// Plafonne le fichier de logs partagé à 2 Mo en ne gardant que le
+    /// dernier Mo (même règle que `DebugLogFile.trimIfNeeded` côté app,
+    /// dupliquée car l'extension est une cible séparée). Sans plafond, le
+    /// fichier grossissait indéfiniment et la feuille Debug Logs de l'app
+    /// finissait par figer.
+    private func trimLogFileIfNeeded(_ url: URL) {
+        let maxBytes = 2 * 1024 * 1024
+        let keepBytes = 1024 * 1024
+        guard let size = (try? FileManager.default.attributesOfItem(atPath: url.path))?[.size] as? NSNumber,
+              size.intValue > maxBytes,
+              let handle = try? FileHandle(forReadingFrom: url) else { return }
+        try? handle.seek(toOffset: UInt64(size.intValue - keepBytes))
+        var tail = (try? handle.readToEnd()) ?? Data()
+        try? handle.close()
+        if let nl = tail.firstIndex(of: 0x0A) {
+            tail = tail.subdata(in: tail.index(after: nl)..<tail.endIndex)
+        }
+        try? (Data("[… older log entries removed …]\n".utf8) + tail).write(to: url, options: .atomic)
     }
 
     override func viewDidLoad() {

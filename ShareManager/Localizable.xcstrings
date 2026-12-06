@@ -1,6 +1,903 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "Deleted %lld broken item(s) with missing data.": {
+      "comment": "Result of Remove broken items. Argument: number of removed items.",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم حذف %lld عنصر تالف ذي بيانات مفقودة."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "অনুপস্থিত ডেটাসহ %lld টি ভাঙা আইটেম মোছা হয়েছে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'han eliminat %lld elements malmesos amb dades que falten."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smazáno poškozených položek s chybějícími daty: %lld."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slettede %lld beskadigede emne(r) med manglende data."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld defekte(s) Element(e) mit fehlenden Daten gelöscht."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαγράφηκαν %lld κατεστραμμένα στοιχεία με δεδομένα που λείπουν."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted %lld broken item(s) with missing data."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted %lld broken item(s) with missing data."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted %lld broken item(s) with missing data."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted %lld broken item(s) with missing data."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se eliminaron %lld elementos dañados con datos que faltan."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se eliminaron %lld elementos dañados con datos que faltan."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poistettiin %lld rikkinäistä kohdetta, joista puuttui tietoja."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld item(s) endommagé(s) aux données manquantes supprimé(s)."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld item(s) endommagé(s) aux données manquantes supprimé(s)."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ગુમ થયેલા ડેટાવાળી %lld તૂટેલી આઇટમ્સ કાઢી નાખી."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "נמחקו %lld פריטים פגומים עם נתונים חסרים."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "गायब डेटा वाले %lld टूटे हुए आइटम हटाए गए।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izbrisano oštećenih stavki s nedostajućim podacima: %lld."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld hiányzó adatú sérült elem törölve."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld item rusak dengan data hilang telah dihapus."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminati %lld elementi danneggiati con dati mancanti."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "データが欠落した破損項目を%lld件削除しました。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಕಾಣೆಯಾದ ಡೇಟಾ ಇರುವ %lld ಹಾಳಾದ ಐಟಂಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "데이터가 누락된 손상된 항목 %lld개를 삭제했습니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ഡാറ്റ നഷ്ടപ്പെട്ട %lld കേടായ ഇനങ്ങൾ ഇല്ലാതാക്കി."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "गहाळ डेटा असलेले %lld खराब आयटम हटवले."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld item rosak dengan data hilang telah dipadam."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slettet %lld ødelagte element(er) med manglende data."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld beschadigde item(s) met ontbrekende gegevens verwijderd."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଅନୁପସ୍ଥିତ ଡାଟା ଥିବା %lld ଭଙ୍ଗା ଆଇଟମ୍ ଡିଲିଟ୍ ହେଲା।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਗੁੰਮ ਡਾਟਾ ਵਾਲੀਆਂ %lld ਖਰਾਬ ਆਈਟਮਾਂ ਮਿਟਾਈਆਂ ਗਈਆਂ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usunięto uszkodzone elementy z brakującymi danymi: %lld."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld item(ns) danificado(s) com dados em falta apagado(s)."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Au fost șterse %lld elemente deteriorate cu date lipsă."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалено повреждённых объектов с отсутствующими данными: %lld."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odstránené poškodené položky s chýbajúcimi údajmi: %lld."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izbrisanih poškodovanih elementov z manjkajočimi podatki: %lld."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raderade %lld trasiga objekt med saknade data."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "தரவு இல்லாத %lld சேதமடைந்த உருப்படிகள் நீக்கப்பட்டன."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "డేటా లేని %lld పాడైన అంశాలు తొలగించబడ్డాయి."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ลบรายการที่เสียหายซึ่งข้อมูลหายไป %lld รายการ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verisi eksik %lld bozuk öğe silindi."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалено пошкоджених елементів із відсутніми даними: %lld."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گمشدہ ڈیٹا والے %lld خراب آئٹمز حذف کیے گئے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã xóa %lld mục bị hỏng bị thiếu dữ liệu."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已删除 %lld 个缺少数据的损坏项目。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已刪除 %lld 個缺少資料的損壞項目。"
+          }
+        }
+      }
+    },
+    "No broken items found. Nothing was deleted.": {
+      "comment": "Result of Remove broken items when there was nothing to remove.",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُعثر على عناصر تالفة. لم يُحذف شيء."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "কোনো ভাঙা আইটেম পাওয়া যায়নি। কিছুই মোছা হয়নি।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No s'han trobat elements malmesos. No s'ha eliminat res."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nebyly nalezeny žádné poškozené položky. Nic nebylo smazáno."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen beskadigede emner fundet. Intet blev slettet."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine defekten Elemente gefunden. Es wurde nichts gelöscht."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν βρέθηκαν κατεστραμμένα στοιχεία. Δεν διαγράφηκε τίποτα."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No broken items found. Nothing was deleted."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No broken items found. Nothing was deleted."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No broken items found. Nothing was deleted."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No broken items found. Nothing was deleted."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontraron elementos dañados. No se eliminó nada."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontraron elementos dañados. No se eliminó nada."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rikkinäisiä kohteita ei löytynyt. Mitään ei poistettu."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun item endommagé trouvé. Rien n'a été supprimé."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun item endommagé trouvé. Rien n'a été supprimé."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "કોઈ તૂટેલી આઇટમ મળી નથી. કંઈ કાઢી નખાયું નથી."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לא נמצאו פריטים פגומים. דבר לא נמחק."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कोई टूटा हुआ आइटम नहीं मिला। कुछ भी नहीं हटाया गया।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nisu pronađene oštećene stavke. Ništa nije izbrisano."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nem található sérült elem. Semmi sem lett törölve."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada item rusak yang ditemukan. Tidak ada yang dihapus."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun elemento danneggiato trovato. Non è stato eliminato nulla."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "破損した項目は見つかりませんでした。何も削除されていません。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಯಾವುದೇ ಹಾಳಾದ ಐಟಂಗಳು ಕಂಡುಬಂದಿಲ್ಲ. ಏನನ್ನೂ ಅಳಿಸಲಾಗಿಲ್ಲ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "손상된 항목이 없습니다. 삭제된 항목이 없습니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "കേടായ ഇനങ്ങളൊന്നും കണ്ടെത്തിയില്ല. ഒന്നും ഇല്ലാതാക്കിയില്ല."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कोणतेही खराब आयटम आढळले नाहीत. काहीही हटवले नाही."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiada item rosak ditemui. Tiada apa-apa yang dipadam."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fant ingen ødelagte elementer. Ingenting ble slettet."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen beschadigde items gevonden. Er is niets verwijderd."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "କୌଣସି ଭଙ୍ଗା ଆଇଟମ୍ ମିଳିଲା ନାହିଁ। କିଛି ଡିଲିଟ୍ ହୋଇନାହିଁ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਕੋਈ ਖਰਾਬ ਆਈਟਮ ਨਹੀਂ ਮਿਲੀ। ਕੁਝ ਵੀ ਨਹੀਂ ਮਿਟਾਇਆ ਗਿਆ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie znaleziono uszkodzonych elementów. Nic nie zostało usunięte."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foram encontrados itens danificados. Nada foi apagado."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu s-au găsit elemente deteriorate. Nu s-a șters nimic."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Повреждённые объекты не найдены. Ничего не удалено."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenašli sa žiadne poškodené položky. Nič sa neodstránilo."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ni najdenih poškodovanih elementov. Nič ni bilo izbrisano."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inga trasiga objekt hittades. Inget raderades."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சேதமடைந்த உருப்படிகள் எதுவும் இல்லை. எதுவும் நீக்கப்படவில்லை."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "పాడైన అంశాలు ఏవీ కనుగొనబడలేదు. ఏదీ తొలగించబడలేదు."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่พบรายการที่เสียหาย ไม่มีสิ่งใดถูกลบ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bozuk öğe bulunamadı. Hiçbir şey silinmedi."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пошкоджених елементів не знайдено. Нічого не видалено."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کوئی خراب آئٹم نہیں ملا۔ کچھ بھی حذف نہیں کیا گیا۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tìm thấy mục bị hỏng. Không có gì bị xóa."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到损坏的项目，未删除任何内容。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到損壞的項目，未刪除任何內容。"
+          }
+        }
+      }
+    },
+    "Remove broken items": {
+      "comment": "Menu item and alert title: removes items whose local file data is missing.",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إزالة العناصر التالفة"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ভাঙা আইটেম সরান"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina els elements malmesos"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odstranit poškozené položky"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fjern beskadigede emner"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Defekte Elemente entfernen"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Αφαίρεση κατεστραμμένων στοιχείων"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove broken items"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove broken items"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove broken items"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove broken items"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar elementos dañados"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminar elementos dañados"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poista rikkinäiset kohteet"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer les items endommagés"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer les items endommagés"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "તૂટેલી આઇટમ્સ દૂર કરો"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הסרת פריטים פגומים"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "टूटे हुए आइटम हटाएँ"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukloni oštećene stavke"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sérült elemek eltávolítása"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hapus item yang rusak"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rimuovi elementi danneggiati"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "破損した項目を削除"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಹಾಳಾದ ಐಟಂಗಳನ್ನು ತೆಗೆದುಹಾಕಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "손상된 항목 제거"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "കേടായ ഇനങ്ങൾ നീക്കം ചെയ്യുക"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "खराब आयटम काढा"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alih keluar item yang rosak"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fjern ødelagte elementer"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beschadigde items verwijderen"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଭଙ୍ଗା ଆଇଟମ୍ ହଟାନ୍ତୁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਖਰਾਬ ਆਈਟਮਾਂ ਹਟਾਓ"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usuń uszkodzone elementy"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remover itens danificados"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimină elementele deteriorate"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить повреждённые объекты"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odstrániť poškodené položky"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odstrani poškodovane elemente"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta bort trasiga objekt"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "சேதமடைந்த உருப்படிகளை அகற்று"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "పాడైన అంశాలను తీసివేయండి"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ลบรายการที่เสียหาย"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bozuk öğeleri kaldır"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити пошкоджені елементи"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خراب آئٹمز ہٹائیں"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa mục bị hỏng"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除损坏的项目"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除損壞的項目"
+          }
+        }
+      }
+    },
     "· %@": {
       "comment": "A label displaying the size of a file in a list of items. The argument is the size of the file.",
       "isCommentAutoGenerated": true,
@@ -42,6 +939,24 @@
           }
         },
         "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· %@"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· %@"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "· %@"
+          }
+        },
+        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "· %@"
@@ -270,24 +1185,6 @@
           }
         },
         "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "· %@"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "· %@"
-          }
-        },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "· %@"
-          }
-        },
-        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "· %@"
@@ -927,6 +1824,24 @@
             "value": "Βρέθηκαν %@ διευθύνσεις URL στο πρόχειρο."
           }
         },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ URLs were found in the clipboard."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ URLs were found in the clipboard."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ URLs were found in the clipboard."
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -1153,24 +2068,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "在剪貼板中發現了 %@ 個連結。"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ URLs were found in the clipboard."
-          }
-        },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ URLs were found in the clipboard."
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ URLs were found in the clipboard."
           }
         }
       }
@@ -2112,6 +3009,24 @@
             "value": "×2"
           }
         },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "×2"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "×2"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "×2"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -2335,24 +3250,6 @@
           }
         },
         "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "×2"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "×2"
-          }
-        },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "×2"
-          }
-        },
-        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "×2"
@@ -13291,6 +14188,306 @@
         }
       }
     },
+    "Deleted %lld unused file(s), freed %@.": {
+      "comment": "Purge result. First argument: number of deleted files. Second: freed size (e.g. 12 MB).",
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تم حذف %lld ملف غير مستخدم، وتحرير %@."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld টি অব্যবহৃত ফাইল মোছা হয়েছে, %@ খালি হয়েছে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S'han eliminat %lld fitxers no utilitzats i s'han alliberat %@."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Smazáno nepoužívaných souborů: %lld, uvolněno %@."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slettede %lld ubrugte fil(er) og frigjorde %@."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld nicht verwendete Datei(en) gelöscht, %@ freigegeben."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Διαγράφηκαν %lld αχρησιμοποίητα αρχεία, ελευθερώθηκαν %@."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted %lld unused file(s), freed %@."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted %lld unused file(s), freed %@."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted %lld unused file(s), freed %@."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deleted %lld unused file(s), freed %@."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se eliminaron %lld archivos no usados y se liberaron %@."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se eliminaron %lld archivos no usados y se liberaron %@."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poistettiin %lld käyttämätöntä tiedostoa, vapautettiin %@."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld fichier(s) inutilisé(s) supprimé(s), %@ libéré(s)."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld fichier(s) inutilisé(s) supprimé(s), %@ libéré(s)."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ન વપરાયેલી ફાઇલો કાઢી નાખી, %@ ખાલી થયું."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "נמחקו %lld קבצים שאינם בשימוש, שוחררו %@."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld अप्रयुक्त फ़ाइलें हटाई गईं, %@ खाली हुआ।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izbrisano nekorištenih datoteka: %lld, oslobođeno %@."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld nem használt fájl törölve, %@ felszabadítva."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld file yang tidak digunakan dihapus, %@ dikosongkan."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eliminati %lld file inutilizzati, liberati %@."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未使用のファイルを%lld件削除し、%@を解放しました。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ಬಳಕೆಯಾಗದ ಫೈಲ್‌ಗಳನ್ನು ಅಳಿಸಲಾಗಿದೆ, %@ ಮುಕ್ತಗೊಳಿಸಲಾಗಿದೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사용하지 않는 파일 %lld개를 삭제하여 %@를 확보했습니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ഉപയോഗിക്കാത്ത %lld ഫയലുകൾ ഇല്ലാതാക്കി, %@ സ്വതന്ത്രമാക്കി."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld न वापरलेल्या फायली हटवल्या, %@ मोकळे झाले."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld fail yang tidak digunakan dipadam, %@ dikosongkan."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slettet %lld ubrukte fil(er) og frigjorde %@."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ongebruikte bestand(en) verwijderd, %@ vrijgemaakt."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ବ୍ୟବହୃତ ହେଉନଥିବା ଫାଇଲ୍ ଡିଲିଟ୍ ହେଲା, %@ ଖାଲି ହେଲା।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ਨਾ ਵਰਤੀਆਂ ਫ਼ਾਈਲਾਂ ਮਿਟਾਈਆਂ, %@ ਖਾਲੀ ਹੋਇਆ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usunięto nieużywane pliki: %lld, zwolniono %@."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld ficheiro(s) não utilizado(s) apagado(s), %@ libertado(s)."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Au fost șterse %lld fișiere neutilizate, s-au eliberat %@."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалено неиспользуемых файлов: %lld, освобождено %@."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odstránené nepoužívané súbory: %lld, uvoľnené %@."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izbrisanih neuporabljenih datotek: %lld, sproščeno %@."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raderade %lld oanvända fil(er) och frigjorde %@."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயன்படுத்தப்படாத %lld கோப்புகள் நீக்கப்பட்டன, %@ விடுவிக்கப்பட்டது."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ఉపయోగించని %lld ఫైల్‌లు తొలగించబడ్డాయి, %@ ఖాళీ అయింది."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ลบไฟล์ที่ไม่ได้ใช้ %lld ไฟล์ และเพิ่มพื้นที่ %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld kullanılmayan dosya silindi, %@ yer açıldı."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалено невикористовуваних файлів: %lld, звільнено %@."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld غیر استعمال شدہ فائلیں حذف کی گئیں، %@ خالی ہوا۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã xóa %lld tệp không dùng, giải phóng %@."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已删除 %lld 个未使用的文件，释放了 %@。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已刪除 %lld 個未使用的檔案，釋放了 %@。"
+          }
+        }
+      }
+    },
     "Deleting this folder also deletes every item it contains.": {
       "localizations": {
         "ar": {
@@ -14170,6 +15367,306 @@
           "stringUnit": {
             "state": "translated",
             "value": "正在描述影片…"
+          }
+        }
+      }
+    },
+    "Disable iCloud sync": {
+      "comment": "Debug menu item: deletes the iCloud zone and turns iCloud sync off for every folder.",
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إيقاف مزامنة iCloud"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud সিঙ্ক বন্ধ করুন"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desactiva la sincronització amb l'iCloud"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vypnout synchronizaci s iCloudem"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slå iCloud-synkronisering fra"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud-Synchronisierung deaktivieren"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Απενεργοποίηση συγχρονισμού iCloud"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disable iCloud sync"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disable iCloud sync"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disable iCloud sync"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disable iCloud sync"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desactivar la sincronización con iCloud"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desactivar la sincronización con iCloud"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poista iCloud-synkronointi käytöstä"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Désactiver la synchronisation iCloud"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Désactiver la synchronisation iCloud"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud સિંક બંધ કરો"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "השבתת סנכרון iCloud"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud सिंक बंद करें"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Isključi sinkronizaciju s iCloudom"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud-szinkronizálás kikapcsolása"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nonaktifkan sinkronisasi iCloud"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disattiva sincronizzazione iCloud"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud同期をオフにする"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud ಸಿಂಕ್ ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud 동기화 끄기"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud സിങ്ക് പ്രവർത്തനരഹിതമാക്കുക"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud सिंक बंद करा"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nyahdayakan penyegerakan iCloud"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slå av iCloud-synkronisering"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud-synchronisatie uitschakelen"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud ସିଙ୍କ ବନ୍ଦ କରନ୍ତୁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud ਸਿੰਕ ਬੰਦ ਕਰੋ"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wyłącz synchronizację iCloud"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desativar a sincronização com o iCloud"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dezactivează sincronizarea iCloud"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Отключить синхронизацию с iCloud"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vypnúť synchronizáciu s iCloudom"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Izklopi sinhronizacijo z iCloudom"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stäng av iCloud-synkronisering"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud ஒத்திசைவை முடக்கு"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud సింక్‌ను నిలిపివేయండి"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ปิดการซิงค์ iCloud"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud eşzamanlamasını kapat"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вимкнути синхронізацію з iCloud"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud مطابقت پذیری بند کریں"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tắt đồng bộ iCloud"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停用 iCloud 同步"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停用 iCloud 同步"
           }
         }
       }
@@ -18323,6 +19820,24 @@
             "value": "iCloud"
           }
         },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -18546,24 +20061,6 @@
           }
         },
         "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iCloud"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iCloud"
-          }
-        },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "iCloud"
-          }
-        },
-        "en-GB": {
           "stringUnit": {
             "state": "translated",
             "value": "iCloud"
@@ -19163,6 +20660,306 @@
           "stringUnit": {
             "state": "translated",
             "value": "圖示儲存成功！"
+          }
+        }
+      }
+    },
+    "Inventory iCloud": {
+      "comment": "Debug menu item: lists every record stored on the iCloud server into the debug log.",
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جرد iCloud"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud তালিকা"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventari d'iCloud"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventura iCloudu"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opgørelse af iCloud"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud-Inventar"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Απογραφή iCloud"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventory iCloud"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventory iCloud"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventory iCloud"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventory iCloud"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventario de iCloud"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventario de iCloud"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud-inventaario"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventaire iCloud"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventaire iCloud"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud ઇન્વેન્ટરી"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "מלאי iCloud"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud इन्वेंटरी"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventar iClouda"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud-leltár"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventaris iCloud"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventario iCloud"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloudのインベントリ"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud ಇನ್ವೆಂಟರಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud 목록 조사"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud ഇൻവെന്ററി"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud यादी"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventori iCloud"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud-oversikt"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud-inventaris"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud ତାଲିକା"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud ਸੂਚੀ"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inwentaryzacja iCloud"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventário do iCloud"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventar iCloud"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Инвентаризация iCloud"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inventúra iCloudu"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Popis iClouda"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud-inventering"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud பட்டியல்"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud జాబితా"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "สำรวจ iCloud"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud envanteri"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Інвентаризація iCloud"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud فہرست"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kiểm kê iCloud"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud 清单"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "iCloud 清單"
           }
         }
       }
@@ -24467,6 +26264,306 @@
         }
       }
     },
+    "No unused files found. Nothing was deleted.": {
+      "comment": "Purge result when there was nothing to delete.",
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُعثر على ملفات غير مستخدمة. لم يُحذف شيء."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "কোনো অব্যবহৃত ফাইল পাওয়া যায়নি। কিছুই মোছা হয়নি।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No s'han trobat fitxers no utilitzats. No s'ha eliminat res."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nebyly nalezeny žádné nepoužívané soubory. Nic nebylo smazáno."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ingen ubrugte filer fundet. Intet blev slettet."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine nicht verwendeten Dateien gefunden. Es wurde nichts gelöscht."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν βρέθηκαν αχρησιμοποίητα αρχεία. Δεν διαγράφηκε τίποτα."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No unused files found. Nothing was deleted."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No unused files found. Nothing was deleted."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No unused files found. Nothing was deleted."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No unused files found. Nothing was deleted."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontraron archivos no usados. No se eliminó nada."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se encontraron archivos no usados. No se eliminó nada."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käyttämättömiä tiedostoja ei löytynyt. Mitään ei poistettu."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun fichier inutilisé trouvé. Rien n'a été supprimé."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun fichier inutilisé trouvé. Rien n'a été supprimé."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "કોઈ ન વપરાયેલી ફાઇલો મળી નથી. કંઈ કાઢી નખાયું નથી."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לא נמצאו קבצים שאינם בשימוש. דבר לא נמחק."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कोई अप्रयुक्त फ़ाइल नहीं मिली। कुछ भी नहीं हटाया गया।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nisu pronađene nekorištene datoteke. Ništa nije izbrisano."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nem található nem használt fájl. Semmi sem lett törölve."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada file yang tidak digunakan. Tidak ada yang dihapus."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun file inutilizzato trovato. Non è stato eliminato nulla."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未使用のファイルは見つかりませんでした。何も削除されていません。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಬಳಕೆಯಾಗದ ಯಾವುದೇ ಫೈಲ್‌ಗಳು ಕಂಡುಬಂದಿಲ್ಲ. ಏನನ್ನೂ ಅಳಿಸಲಾಗಿಲ್ಲ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사용하지 않는 파일이 없습니다. 삭제된 항목이 없습니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ഉപയോഗിക്കാത്ത ഫയലുകളൊന്നും കണ്ടെത്തിയില്ല. ഒന്നും ഇല്ലാതാക്കിയില്ല."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "न वापरलेल्या फायली आढळल्या नाहीत. काहीही हटवले नाही."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tiada fail yang tidak digunakan ditemui. Tiada apa-apa yang dipadam."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fant ingen ubrukte filer. Ingenting ble slettet."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen ongebruikte bestanden gevonden. Er is niets verwijderd."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "କୌଣସି ବ୍ୟବହୃତ ହେଉନଥିବା ଫାଇଲ୍ ମିଳିଲା ନାହିଁ। କିଛି ଡିଲିଟ୍ ହୋଇନାହିଁ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਕੋਈ ਨਾ ਵਰਤੀ ਫ਼ਾਈਲ ਨਹੀਂ ਮਿਲੀ। ਕੁਝ ਵੀ ਨਹੀਂ ਮਿਟਾਇਆ ਗਿਆ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nie znaleziono nieużywanych plików. Nic nie zostało usunięte."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foram encontrados ficheiros não utilizados. Nada foi apagado."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu s-au găsit fișiere neutilizate. Nu s-a șters nimic."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неиспользуемые файлы не найдены. Ничего не удалено."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenašli sa žiadne nepoužívané súbory. Nič sa neodstránilo."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ni najdenih neuporabljenih datotek. Nič ni bilo izbrisano."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inga oanvända filer hittades. Inget raderades."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயன்படுத்தப்படாத கோப்புகள் எதுவும் இல்லை. எதுவும் நீக்கப்படவில்லை."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ఉపయోగించని ఫైల్‌లు ఏవీ కనుగొనబడలేదు. ఏదీ తొలగించబడలేదు."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่พบไฟล์ที่ไม่ได้ใช้ ไม่มีสิ่งใดถูกลบ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kullanılmayan dosya bulunamadı. Hiçbir şey silinmedi."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Невикористовуваних файлів не знайдено. Нічого не видалено."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کوئی غیر استعمال شدہ فائل نہیں ملی۔ کچھ بھی حذف نہیں کیا گیا۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không tìm thấy tệp không dùng. Không có gì bị xóa."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未找到未使用的文件，未删除任何内容。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到未使用的檔案，未刪除任何內容。"
+          }
+        }
+      }
+    },
     "Note": {
       "extractionState": "stale",
       "localizations": {
@@ -28310,6 +30407,306 @@
         }
       }
     },
+    "Purge unused local files": {
+      "comment": "Menu item and alert title: deletes local files no longer referenced by any item.",
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف الملفات المحلية غير المستخدمة"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "অব্যবহৃত স্থানীয় ফাইল মুছুন"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purga els fitxers locals no utilitzats"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odstranit nepoužívané místní soubory"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ryd ubrugte lokale filer"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht verwendete lokale Dateien löschen"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Εκκαθάριση αχρησιμοποίητων τοπικών αρχείων"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purge unused local files"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purge unused local files"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purge unused local files"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purge unused local files"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purgar archivos locales no usados"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purgar archivos locales no usados"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Poista käyttämättömät paikalliset tiedostot"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purger les fichiers locaux inutilisés"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purger les fichiers locaux inutilisés"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ન વપરાયેલી સ્થાનિક ફાઇલો દૂર કરો"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ניקוי קבצים מקומיים שאינם בשימוש"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अप्रयुक्त स्थानीय फ़ाइलें हटाएँ"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Očisti nekorištene lokalne datoteke"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nem használt helyi fájlok törlése"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hapus file lokal yang tidak digunakan"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elimina i file locali inutilizzati"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未使用のローカルファイルを削除"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಬಳಕೆಯಾಗದ ಸ್ಥಳೀಯ ಫೈಲ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಿ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사용하지 않는 로컬 파일 정리"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ഉപയോഗിക്കാത്ത ലോക്കൽ ഫയലുകൾ നീക്കം ചെയ്യുക"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "न वापरलेल्या स्थानिक फायली काढा"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buang fail setempat yang tidak digunakan"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fjern ubrukte lokale filer"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ongebruikte lokale bestanden opschonen"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ବ୍ୟବହୃତ ହେଉନଥିବା ସ୍ଥାନୀୟ ଫାଇଲ୍ ହଟାନ୍ତୁ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਨਾ ਵਰਤੀਆਂ ਸਥਾਨਕ ਫ਼ਾਈਲਾਂ ਹਟਾਓ"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usuń nieużywane pliki lokalne"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limpar ficheiros locais não utilizados"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Șterge fișierele locale neutilizate"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удалить неиспользуемые локальные файлы"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odstrániť nepoužívané lokálne súbory"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Počisti neuporabljene lokalne datoteke"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rensa oanvända lokala filer"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "பயன்படுத்தப்படாத உள்ளூர் கோப்புகளை அகற்று"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ఉపయోగించని స్థానిక ఫైల్‌లను తొలగించండి"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ล้างไฟล์ในเครื่องที่ไม่ได้ใช้"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kullanılmayan yerel dosyaları temizle"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Видалити невикористовувані локальні файли"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غیر استعمال شدہ مقامی فائلیں حذف کریں"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xóa tệp cục bộ không dùng"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除未使用的本地文件"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "清除未使用的本機檔案"
+          }
+        }
+      }
+    },
     "Recent (7 days)": {
       "extractionState": "stale",
       "localizations": {
@@ -28898,6 +31295,306 @@
           "stringUnit": {
             "state": "translated",
             "value": "重新整理 AI 文字"
+          }
+        }
+      }
+    },
+    "Refresh complete": {
+      "comment": "Overlay title shown when a refresh of previews and URL dates has finished.",
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اكتمل التحديث"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "রিফ্রেশ সম্পন্ন"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualització completada"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obnovení dokončeno"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opdatering fuldført"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualisierung abgeschlossen"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η ανανέωση ολοκληρώθηκε"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh complete"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh complete"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh complete"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refresh complete"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualización completada"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualización completada"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Päivitys valmis"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualisation terminée"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actualisation terminée"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "રિફ્રેશ પૂર્ણ"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "הרענון הושלם"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "रिफ़्रेश पूरा हुआ"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Osvježavanje dovršeno"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frissítés kész"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penyegaran selesai"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiornamento completato"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新完了"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ರಿಫ್ರೆಶ್ ಪೂರ್ಣಗೊಂಡಿದೆ"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "새로고침 완료"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "പുതുക്കൽ പൂർത്തിയായി"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "रिफ्रेश पूर्ण झाले"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penyegaran selesai"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oppdatering fullført"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vernieuwen voltooid"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ରିଫ୍ରେସ୍ ସମ୍ପୂର୍ଣ୍ଣ"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਰਿਫ੍ਰੈਸ਼ ਪੂਰਾ ਹੋਇਆ"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odświeżanie zakończone"
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualização concluída"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reîmprospătare finalizată"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обновление завершено"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obnovenie dokončené"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Osvežitev končana"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uppdatering klar"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "புதுப்பிப்பு முடிந்தது"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "రిఫ్రెష్ పూర్తయింది"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "รีเฟรชเสร็จสิ้น"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yenileme tamamlandı"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оновлення завершено"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تازہ کاری مکمل"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã làm mới xong"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刷新完成"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新整理完成"
           }
         }
       }
@@ -32517,6 +35214,24 @@
             "value": "Επαναφορά URL στο αρχικό"
           }
         },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset URL to original"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset URL to original"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset URL to original"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -32743,24 +35458,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "將連結重置為原始"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Reset URL to original"
-          }
-        },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Reset URL to original"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Reset URL to original"
           }
         }
       }
@@ -33954,295 +36651,295 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "ستوفّق هذه العملية بين حالتك المحلية وiCloud. ستُحذف العناصر اليتيمة، وستُستورد المجلدات والعناصر المفقودة، وسيُعاد رفع كل المحتوى المتزامن. قد يستغرق ذلك بضع ثوانٍ حسب حجم المحتوى."
+            "value": "ستوفّق هذه العملية بين حالتك المحلية وiCloud. ستُحذف العناصر اليتيمة، وستُستورد المجلدات والعناصر المفقودة، وسيُعاد رفع كل المحتوى المتزامن. قد يستغرق ذلك بضع ثوانٍ حسب حجم المحتوى.\n\nتبقى المجلدات المحلية غير المتزامنة محلية ولا تُرفع، إلا إذا كان iCloud يحتوي مسبقًا على مجلد بالاسم نفسه: عندها تُدمج معه."
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "এই অপারেশন আপনার লোকাল অবস্থা iCloud-এর সঙ্গে মিলিয়ে নেবে। অনাথ আইটেম মুছে যাবে, অনুপস্থিত ফোল্ডার ও আইটেম আমদানি হবে, এবং সমস্ত সিঙ্ক করা কনটেন্ট পুনরায় আপলোড হবে। কনটেন্টের আকার অনুযায়ী এতে কয়েক সেকেন্ড লাগতে পারে।"
+            "value": "এই অপারেশন আপনার লোকাল অবস্থা iCloud-এর সঙ্গে মিলিয়ে নেবে। অনাথ আইটেম মুছে যাবে, অনুপস্থিত ফোল্ডার ও আইটেম আমদানি হবে, এবং সমস্ত সিঙ্ক করা কনটেন্ট পুনরায় আপলোড হবে। কনটেন্টের আকার অনুযায়ী এতে কয়েক সেকেন্ড লাগতে পারে।\n\nসিঙ্ক না করা স্থানীয় ফোল্ডারগুলো স্থানীয়ই থাকে এবং আপলোড হয় না, যদি না iCloud-এ একই নামের কোনো ফোল্ডার আগে থেকেই থাকে: সেক্ষেত্রে সেগুলো তার সঙ্গে একীভূত হয়।"
           }
         },
         "ca": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aquesta operació reconciliarà el teu estat local amb iCloud. Es netejaran els elements orfes, s'importaran les carpetes i elements que falten, i tot el contingut sincronitzat es tornarà a pujar. Pot trigar uns segons segons la mida del teu contingut."
+            "value": "Aquesta operació reconciliarà el teu estat local amb iCloud. Es netejaran els elements orfes, s'importaran les carpetes i elements que falten, i tot el contingut sincronitzat es tornarà a pujar. Pot trigar uns segons segons la mida del teu contingut.\n\nLes carpetes locals no sincronitzades es queden en local i no es pugen, tret que l'iCloud ja contingui una carpeta amb el mateix nom: en aquest cas, s'hi fusionen."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tato operace sjednotí váš místní stav s iCloudem. Osamělé položky budou odstraněny, chybějící složky a položky budou importovány a veškerý synchronizovaný obsah bude znovu nahrán. Může to trvat několik sekund podle velikosti obsahu."
+            "value": "Tato operace sjednotí váš místní stav s iCloudem. Osamělé položky budou odstraněny, chybějící složky a položky budou importovány a veškerý synchronizovaný obsah bude znovu nahrán. Může to trvat několik sekund podle velikosti obsahu.\n\nMístní složky, které nejsou synchronizované, zůstanou místní a nenahrají se, pokud už iCloud neobsahuje složku se stejným názvem: v takovém případě se s ní sloučí."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Denne handling vil afstemme din lokale tilstand med iCloud. Forældreløse elementer vil blive ryddet, manglende mapper og elementer vil blive importeret, og alt synkroniseret indhold vil blive uploadet igen. Dette kan tage et par sekunder afhængigt af indholdets størrelse."
+            "value": "Denne handling vil afstemme din lokale tilstand med iCloud. Forældreløse elementer vil blive ryddet, manglende mapper og elementer vil blive importeret, og alt synkroniseret indhold vil blive uploadet igen. Dette kan tage et par sekunder afhængigt af indholdets størrelse.\n\nLokale mapper, der ikke synkroniseres, forbliver lokale og uploades ikke, medmindre iCloud allerede indeholder en mappe med samme navn: så flettes de med den."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dieser Vorgang gleicht deinen lokalen Zustand mit iCloud ab. Verwaiste Elemente werden bereinigt, fehlende Ordner und Elemente importiert und alle synchronisierten Inhalte erneut hochgeladen. Je nach Größe deiner Inhalte kann dies einige Sekunden dauern."
+            "value": "Dieser Vorgang gleicht deinen lokalen Zustand mit iCloud ab. Verwaiste Elemente werden bereinigt, fehlende Ordner und Elemente importiert und alle synchronisierten Inhalte erneut hochgeladen. Je nach Größe deiner Inhalte kann dies einige Sekunden dauern.\n\nNicht synchronisierte lokale Ordner bleiben lokal und werden nicht hochgeladen – außer iCloud enthält bereits einen Ordner mit demselben Namen: Dann werden sie mit diesem zusammengeführt."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Αυτή η ενέργεια θα συμφιλιώσει την τοπική σας κατάσταση με το iCloud. Τα ορφανά στοιχεία θα διαγραφούν, οι φάκελοι και τα στοιχεία που λείπουν θα εισαχθούν και όλο το συγχρονισμένο περιεχόμενο θα ανανεωθεί. Αυτό μπορεί να διαρκέσει μερικά δευτερόλεπτα ανάλογα με το μέγεθος του περιεχομένου σας."
+            "value": "Αυτή η ενέργεια θα συμφιλιώσει την τοπική σας κατάσταση με το iCloud. Τα ορφανά στοιχεία θα διαγραφούν, οι φάκελοι και τα στοιχεία που λείπουν θα εισαχθούν και όλο το συγχρονισμένο περιεχόμενο θα ανανεωθεί. Αυτό μπορεί να διαρκέσει μερικά δευτερόλεπτα ανάλογα με το μέγεθος του περιεχομένου σας.\n\nΟι τοπικοί φάκελοι που δεν συγχρονίζονται παραμένουν τοπικοί και δεν μεταφορτώνονται, εκτός αν το iCloud περιέχει ήδη φάκελο με το ίδιο όνομα: τότε συγχωνεύονται με αυτόν."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "This will reconcile your local state with iCloud. Orphan items will be cleaned up, missing folders and items will be imported, and all synced content will be re-uploaded. This may take a few seconds depending on the size of your content."
+            "value": "This will reconcile your local state with iCloud. Orphan items will be cleaned up, missing folders and items will be imported, and all synced content will be re-uploaded. This may take a few seconds depending on the size of your content.\n\nLocal folders that are not synced stay local and are not uploaded, unless iCloud already contains a folder with the same name: they are then merged with it."
           }
         },
         "en-AU": {
           "stringUnit": {
             "state": "translated",
-            "value": "This will reconcile your local state with iCloud. Orphan items will be cleaned up, missing folders and items will be imported, and all synced content will be re-uploaded. This may take a few seconds depending on the size of your content."
+            "value": "This will reconcile your local state with iCloud. Orphan items will be cleaned up, missing folders and items will be imported, and all synced content will be re-uploaded. This may take a few seconds depending on the size of your content.\n\nLocal folders that are not synced stay local and are not uploaded, unless iCloud already contains a folder with the same name: they are then merged with it."
           }
         },
         "en-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "This will reconcile your local state with iCloud. Orphan items will be cleaned up, missing folders and items will be imported, and all synced content will be re-uploaded. This may take a few seconds depending on the size of your content."
+            "value": "This will reconcile your local state with iCloud. Orphan items will be cleaned up, missing folders and items will be imported, and all synced content will be re-uploaded. This may take a few seconds depending on the size of your content.\n\nLocal folders that are not synced stay local and are not uploaded, unless iCloud already contains a folder with the same name: they are then merged with it."
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "This will reconcile your local state with iCloud. Orphan items will be cleaned up, missing folders and items will be imported, and all synced content will be re-uploaded. This may take a few seconds depending on the size of your content."
+            "value": "This will reconcile your local state with iCloud. Orphan items will be cleaned up, missing folders and items will be imported, and all synced content will be re-uploaded. This may take a few seconds depending on the size of your content.\n\nLocal folders that are not synced stay local and are not uploaded, unless iCloud already contains a folder with the same name: they are then merged with it."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta operación reconciliará tu estado local con iCloud. Los elementos huérfanos se eliminarán, las carpetas e elementos que falten se importarán, y todo el contenido sincronizado se volverá a subir. Esto puede tardar unos segundos según el tamaño de tu contenido."
+            "value": "Esta operación reconciliará tu estado local con iCloud. Los elementos huérfanos se eliminarán, las carpetas e elementos que falten se importarán, y todo el contenido sincronizado se volverá a subir. Esto puede tardar unos segundos según el tamaño de tu contenido.\n\nLas carpetas locales no sincronizadas se quedan en local y no se suben, salvo que iCloud ya contenga una carpeta con el mismo nombre: en ese caso, se fusionan con ella."
           }
         },
         "es-MX": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta operación reconciliará tu estado local con iCloud. Los elementos huérfanos se eliminarán, las carpetas e elementos faltantes se importarán, y todo el contenido sincronizado se volverá a subir. Esto puede tardar unos segundos según el tamaño de tu contenido."
+            "value": "Esta operación reconciliará tu estado local con iCloud. Los elementos huérfanos se eliminarán, las carpetas e elementos faltantes se importarán, y todo el contenido sincronizado se volverá a subir. Esto puede tardar unos segundos según el tamaño de tu contenido.\n\nLas carpetas locales no sincronizadas se quedan en local y no se suben, salvo que iCloud ya contenga una carpeta con el mismo nombre: en ese caso, se fusionan con ella."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tämä toiminto sovittaa paikallisen tilan yhteen iCloudin kanssa. Orpojen kohteet poistetaan, puuttuvat kansiot ja kohteet tuodaan, ja kaikki synkronoitu sisältö ladataan uudelleen. Tämä voi kestää muutamia sekunteja sisällön koosta riippuen."
+            "value": "Tämä toiminto sovittaa paikallisen tilan yhteen iCloudin kanssa. Orpojen kohteet poistetaan, puuttuvat kansiot ja kohteet tuodaan, ja kaikki synkronoitu sisältö ladataan uudelleen. Tämä voi kestää muutamia sekunteja sisällön koosta riippuen.\n\nSynkronoimattomat paikalliset kansiot pysyvät paikallisina eikä niitä ladata, ellei iCloudissa ole jo samannimistä kansiota: silloin ne yhdistetään siihen."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cette opération va réconcilier votre état local avec iCloud. Les items orphelins seront supprimés, les folders et items manquants seront importés, et tout le contenu synchronisé sera ré-envoyé. Cela peut prendre quelques secondes selon la taille de votre contenu."
+            "value": "Cette opération va réconcilier votre état local avec iCloud. Les items orphelins seront supprimés, les folders et items manquants seront importés, et tout le contenu synchronisé sera ré-envoyé. Cela peut prendre quelques secondes selon la taille de votre contenu.\n\nLes folders locaux non synchronisés restent locaux et ne sont pas envoyés, sauf si iCloud contient déjà un folder du même nom : ils sont alors fusionnés avec lui."
           }
         },
         "fr-CA": {
           "stringUnit": {
             "state": "translated",
-            "value": "Cette opération va réconcilier votre état local avec iCloud. Les éléments orphelins seront supprimés, les dossiers et éléments manquants seront importés, et tout le contenu synchronisé sera renvoyé. Cela peut prendre quelques secondes selon la taille de votre contenu."
+            "value": "Cette opération va réconcilier votre état local avec iCloud. Les éléments orphelins seront supprimés, les dossiers et éléments manquants seront importés, et tout le contenu synchronisé sera renvoyé. Cela peut prendre quelques secondes selon la taille de votre contenu.\n\nLes folders locaux non synchronisés restent locaux et ne sont pas envoyés, sauf si iCloud contient déjà un folder du même nom : ils sont alors fusionnés avec lui."
           }
         },
         "gu": {
           "stringUnit": {
             "state": "translated",
-            "value": "આ ક્રિયા તમારી લોકલ સ્થિતિને iCloud સાથે મેળવશે. અનાથ આઇટમ્સ સાફ થશે, ગુમ થયેલા ફોલ્ડર્સ અને આઇટમ્સ આયાત થશે, અને બધી સિન્ક કરેલી સામગ્રી ફરી અપલોડ થશે. તમારી સામગ્રીના કદ આધારે આ કેટલીક સેકન્ડ લાગી શકે છે."
+            "value": "આ ક્રિયા તમારી લોકલ સ્થિતિને iCloud સાથે મેળવશે. અનાથ આઇટમ્સ સાફ થશે, ગુમ થયેલા ફોલ્ડર્સ અને આઇટમ્સ આયાત થશે, અને બધી સિન્ક કરેલી સામગ્રી ફરી અપલોડ થશે. તમારી સામગ્રીના કદ આધારે આ કેટલીક સેકન્ડ લાગી શકે છે.\n\nસિંક ન થયેલા સ્થાનિક ફોલ્ડર્સ સ્થાનિક જ રહે છે અને અપલોડ થતા નથી, સિવાય કે iCloud માં પહેલેથી સમાન નામનું ફોલ્ડર હોય: ત્યારે તે તેની સાથે મર્જ થાય છે."
           }
         },
         "he": {
           "stringUnit": {
             "state": "translated",
-            "value": "פעולה זו תיישב את המצב המקומי שלך עם iCloud. פריטים יתומים יימחקו, תיקיות ופריטים חסרים ייובאו, וכל התוכן המסונכרן יועלה מחדש. הדבר עשוי לקחת מספר שניות בהתאם לגודל התוכן שלך."
+            "value": "פעולה זו תיישב את המצב המקומי שלך עם iCloud. פריטים יתומים יימחקו, תיקיות ופריטים חסרים ייובאו, וכל התוכן המסונכרן יועלה מחדש. הדבר עשוי לקחת מספר שניות בהתאם לגודל התוכן שלך.\n\nתיקיות מקומיות שאינן מסונכרנות נשארות מקומיות ואינן מועלות, אלא אם iCloud כבר מכיל תיקייה באותו שם: במקרה כזה הן ימוזגו איתה."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "यह आपकी स्थानीय स्थिति को iCloud के साथ मिलाएगा। अनाथ आइटम साफ हो जाएंगे, गुम फ़ोल्डर और आइटम आयात किए जाएंगे, और सभी सिंक की गई सामग्री फिर से अपलोड होगी। यह आपकी सामग्री के आकार के अनुसार कुछ सेकंड ले सकता है।"
+            "value": "यह आपकी स्थानीय स्थिति को iCloud के साथ मिलाएगा। अनाथ आइटम साफ हो जाएंगे, गुम फ़ोल्डर और आइटम आयात किए जाएंगे, और सभी सिंक की गई सामग्री फिर से अपलोड होगी। यह आपकी सामग्री के आकार के अनुसार कुछ सेकंड ले सकता है।\n\nसिंक न किए गए स्थानीय फ़ोल्डर स्थानीय ही रहते हैं और अपलोड नहीं होते, जब तक कि iCloud में पहले से उसी नाम का फ़ोल्डर न हो: तब वे उसके साथ मिला दिए जाते हैं।"
           }
         },
         "hr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ova radnja uskladit će vaše lokalno stanje s iCloudom. Osamljene stavke bit će uklonjene, mape i stavke koje nedostaju bit će uvezene, a svi sinkronizirani sadržaji bit će ponovno učitani. Ovo može potrajati nekoliko sekundi ovisno o veličini vašeg sadržaja."
+            "value": "Ova radnja uskladit će vaše lokalno stanje s iCloudom. Osamljene stavke bit će uklonjene, mape i stavke koje nedostaju bit će uvezene, a svi sinkronizirani sadržaji bit će ponovno učitani. Ovo može potrajati nekoliko sekundi ovisno o veličini vašeg sadržaja.\n\nLokalne mape koje nisu sinkronizirane ostaju lokalne i ne prenose se, osim ako iCloud već sadrži mapu istog naziva: tada se spajaju s njom."
           }
         },
         "hu": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ez a művelet összehangolja a helyi állapotot az iClouddal. Az árva elemek törlődnek, a hiányzó mappák és elemek importálódnak, és az összes szinkronizált tartalom újra feltöltődik. Ez néhány másodpercig tarthat a tartalom méretétől függően."
+            "value": "Ez a művelet összehangolja a helyi állapotot az iClouddal. Az árva elemek törlődnek, a hiányzó mappák és elemek importálódnak, és az összes szinkronizált tartalom újra feltöltődik. Ez néhány másodpercig tarthat a tartalom méretétől függően.\n\nA nem szinkronizált helyi mappák helyiek maradnak, és nem töltődnek fel, kivéve, ha az iCloudban már van azonos nevű mappa: ekkor egyesülnek vele."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tindakan ini akan merekonsiliasi status lokal Anda dengan iCloud. Item yatim akan dibersihkan, folder dan item yang hilang akan diimpor, dan semua konten yang disinkronkan akan diunggah ulang. Ini mungkin memakan beberapa detik tergantung ukuran konten Anda."
+            "value": "Tindakan ini akan merekonsiliasi status lokal Anda dengan iCloud. Item yatim akan dibersihkan, folder dan item yang hilang akan diimpor, dan semua konten yang disinkronkan akan diunggah ulang. Ini mungkin memakan beberapa detik tergantung ukuran konten Anda.\n\nFolder lokal yang tidak disinkronkan tetap lokal dan tidak diunggah, kecuali iCloud sudah berisi folder dengan nama yang sama: folder tersebut lalu digabungkan dengannya."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Questa operazione riconcilierà lo stato locale con iCloud. Gli elementi orfani verranno rimossi, le cartelle e gli elementi mancanti verranno importati e tutto il contenuto sincronizzato verrà ricaricato. Potrebbero volerci alcuni secondi a seconda della dimensione dei contenuti."
+            "value": "Questa operazione riconcilierà lo stato locale con iCloud. Gli elementi orfani verranno rimossi, le cartelle e gli elementi mancanti verranno importati e tutto il contenuto sincronizzato verrà ricaricato. Potrebbero volerci alcuni secondi a seconda della dimensione dei contenuti.\n\nLe cartelle locali non sincronizzate restano locali e non vengono caricate, a meno che iCloud non contenga già una cartella con lo stesso nome: in tal caso vengono unite a essa."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "この操作はローカル状態と iCloud を整合させます。孤立した項目は削除され、不足しているフォルダや項目はインポートされ、同期されたすべてのコンテンツが再アップロードされます。コンテンツのサイズによって数秒かかる場合があります。"
+            "value": "この操作はローカル状態と iCloud を整合させます。孤立した項目は削除され、不足しているフォルダや項目はインポートされ、同期されたすべてのコンテンツが再アップロードされます。コンテンツのサイズによって数秒かかる場合があります。\n\n同期していないローカルフォルダはローカルのままで、アップロードされません。ただし、同じ名前のフォルダがすでに iCloud にある場合は、そのフォルダと統合されます。"
           }
         },
         "kn": {
           "stringUnit": {
             "state": "translated",
-            "value": "ಈ ಕ್ರಿಯೆ ನಿಮ್ಮ ಸ್ಥಳೀಯ ಸ್ಥಿತಿಯನ್ನು iCloud ಜೊತೆ ಸಮನ್ವಯಗೊಳಿಸುತ್ತದೆ. ಅನಾಥ ಐಟಂಗಳು ತೆಗೆದು ಹಾಕಲ್ಪಡುತ್ತವೆ, ಕಾಣದಿರುವ ಫೋಲ್ಡರ್‌ಗಳು ಮತ್ತು ಐಟಂಗಳು ಆಮದು ಮಾಡಲಾಗುತ್ತವೆ, ಮತ್ತು ಎಲ್ಲಾ ಸಿಂಕ್ ಮಾಡಿದ ವಿಷಯವನ್ನು ಮರು ಅಪ್‌ಲೋಡ್ ಮಾಡಲಾಗುತ್ತದೆ. ನಿಮ್ಮ ವಿಷಯದ ಗಾತ್ರವನ್ನು ಆಧರಿಸಿ ಕೆಲವು ಸೆಕೆಂಡುಗಳಷ್ಟು ಸಮಯ ತೆಗೆದುಕೊಳ್ಳಬಹುದು."
+            "value": "ಈ ಕ್ರಿಯೆ ನಿಮ್ಮ ಸ್ಥಳೀಯ ಸ್ಥಿತಿಯನ್ನು iCloud ಜೊತೆ ಸಮನ್ವಯಗೊಳಿಸುತ್ತದೆ. ಅನಾಥ ಐಟಂಗಳು ತೆಗೆದು ಹಾಕಲ್ಪಡುತ್ತವೆ, ಕಾಣದಿರುವ ಫೋಲ್ಡರ್‌ಗಳು ಮತ್ತು ಐಟಂಗಳು ಆಮದು ಮಾಡಲಾಗುತ್ತವೆ, ಮತ್ತು ಎಲ್ಲಾ ಸಿಂಕ್ ಮಾಡಿದ ವಿಷಯವನ್ನು ಮರು ಅಪ್‌ಲೋಡ್ ಮಾಡಲಾಗುತ್ತದೆ. ನಿಮ್ಮ ವಿಷಯದ ಗಾತ್ರವನ್ನು ಆಧರಿಸಿ ಕೆಲವು ಸೆಕೆಂಡುಗಳಷ್ಟು ಸಮಯ ತೆಗೆದುಕೊಳ್ಳಬಹುದು.\n\nಸಿಂಕ್ ಆಗದ ಸ್ಥಳೀಯ ಫೋಲ್ಡರ್‌ಗಳು ಸ್ಥಳೀಯವಾಗಿಯೇ ಉಳಿಯುತ್ತವೆ ಮತ್ತು ಅಪ್‌ಲೋಡ್ ಆಗುವುದಿಲ್ಲ, iCloud ನಲ್ಲಿ ಈಗಾಗಲೇ ಅದೇ ಹೆಸರಿನ ಫೋಲ್ಡರ್ ಇದ್ದರೆ ಹೊರತು: ಆಗ ಅವು ಅದರೊಂದಿಗೆ ವಿಲೀನಗೊಳ್ಳುತ್ತವೆ."
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 작업은 로컬 상태를 iCloud와 일치시킵니다. 고아 항목은 정리되고, 누락된 폴더와 항목은 가져오며, 모든 동기화된 콘텐츠가 다시 업로드됩니다. 콘텐츠 크기에 따라 몇 초가 걸릴 수 있습니다."
+            "value": "이 작업은 로컬 상태를 iCloud와 일치시킵니다. 고아 항목은 정리되고, 누락된 폴더와 항목은 가져오며, 모든 동기화된 콘텐츠가 다시 업로드됩니다. 콘텐츠 크기에 따라 몇 초가 걸릴 수 있습니다.\n\n동기화되지 않은 로컬 폴더는 로컬에 그대로 남고 업로드되지 않습니다. 단, iCloud에 같은 이름의 폴더가 이미 있으면 해당 폴더와 병합됩니다."
           }
         },
         "ml": {
           "stringUnit": {
             "state": "translated",
-            "value": "ഈ പ്രവർത്തനം നിങ്ങളുടെ ലോക്കൽ അവസ്ഥയെ iCloud-മായി പൊരുത്തപ്പെടുത്തും. അനാഥ ഇനങ്ങൾ നീക്കം ചെയ്യപ്പെടും, നഷ്ടപ്പെട്ട ഫോൾഡറുകളും ഇനങ്ങളും ഇറക്കുമതി ചെയ്യപ്പെടും, എല്ലാ സിങ്ക് ചെയ്ത ഉള്ളടക്കവും വീണ്ടും അപ്‌ലോഡ് ചെയ്യപ്പെടും. ഇത് നിങ്ങളുടെ ഉള്ളടക്കത്തിന്റെ വലുപ്പത്തെ ആശ്രയിച്ച് കുറച്ച് സെക്കൻഡുകൾ എടുക്കാം."
+            "value": "ഈ പ്രവർത്തനം നിങ്ങളുടെ ലോക്കൽ അവസ്ഥയെ iCloud-മായി പൊരുത്തപ്പെടുത്തും. അനാഥ ഇനങ്ങൾ നീക്കം ചെയ്യപ്പെടും, നഷ്ടപ്പെട്ട ഫോൾഡറുകളും ഇനങ്ങളും ഇറക്കുമതി ചെയ്യപ്പെടും, എല്ലാ സിങ്ക് ചെയ്ത ഉള്ളടക്കവും വീണ്ടും അപ്‌ലോഡ് ചെയ്യപ്പെടും. ഇത് നിങ്ങളുടെ ഉള്ളടക്കത്തിന്റെ വലുപ്പത്തെ ആശ്രയിച്ച് കുറച്ച് സെക്കൻഡുകൾ എടുക്കാം.\n\nസിങ്ക് ചെയ്യാത്ത ലോക്കൽ ഫോൾഡറുകൾ ലോക്കലായി തുടരും, അപ്‌ലോഡ് ചെയ്യില്ല; എന്നാൽ അതേ പേരുള്ള ഫോൾഡർ iCloud-ൽ ഇതിനകം ഉണ്ടെങ്കിൽ അവ അതുമായി ലയിപ്പിക്കും."
           }
         },
         "mr": {
           "stringUnit": {
             "state": "translated",
-            "value": "ही क्रिया तुमची स्थानिक स्थिती iCloud सोबत समेट करेल. अनाथ आयटम साफ केले जातील, गहाळ फोल्डर आणि आयटम आयात केले जातील, आणि सर्व सिंक केलेली सामग्री पुन्हा अपलोड केली जाईल. तुमच्या सामग्रीच्या आकारानुसार यास काही सेकंद लागू शकतात."
+            "value": "ही क्रिया तुमची स्थानिक स्थिती iCloud सोबत समेट करेल. अनाथ आयटम साफ केले जातील, गहाळ फोल्डर आणि आयटम आयात केले जातील, आणि सर्व सिंक केलेली सामग्री पुन्हा अपलोड केली जाईल. तुमच्या सामग्रीच्या आकारानुसार यास काही सेकंद लागू शकतात.\n\nसिंक न केलेले स्थानिक फोल्डर स्थानिकच राहतात आणि अपलोड होत नाहीत, जोपर्यंत iCloud मध्ये आधीच त्याच नावाचे फोल्डर नसेल: तसे असल्यास ते त्यात विलीन केले जातात."
           }
         },
         "ms": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tindakan ini akan menyelaraskan keadaan tempatan anda dengan iCloud. Item yatim akan dibersihkan, folder dan item yang hilang akan diimport, dan semua kandungan disegerakkan akan dimuat naik semula. Ini mungkin mengambil beberapa saat bergantung pada saiz kandungan anda."
+            "value": "Tindakan ini akan menyelaraskan keadaan tempatan anda dengan iCloud. Item yatim akan dibersihkan, folder dan item yang hilang akan diimport, dan semua kandungan disegerakkan akan dimuat naik semula. Ini mungkin mengambil beberapa saat bergantung pada saiz kandungan anda.\n\nFolder setempat yang tidak disegerakkan kekal setempat dan tidak dimuat naik, melainkan iCloud sudah mengandungi folder dengan nama yang sama: folder itu kemudian digabungkan dengannya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Denne handlingen vil avstemme din lokale tilstand med iCloud. Foreldreløse elementer vil bli ryddet opp, manglende mapper og elementer vil bli importert, og alt synkronisert innhold vil bli lastet opp på nytt. Dette kan ta noen sekunder avhengig av størrelsen på innholdet ditt."
+            "value": "Denne handlingen vil avstemme din lokale tilstand med iCloud. Foreldreløse elementer vil bli ryddet opp, manglende mapper og elementer vil bli importert, og alt synkronisert innhold vil bli lastet opp på nytt. Dette kan ta noen sekunder avhengig av størrelsen på innholdet ditt.\n\nLokale mapper som ikke synkroniseres, forblir lokale og lastes ikke opp, med mindre iCloud allerede inneholder en mappe med samme navn: da slås de sammen med den."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deze actie zal je lokale toestand afstemmen met iCloud. Verweesde items worden opgeruimd, ontbrekende mappen en items worden geïmporteerd, en alle gesynchroniseerde inhoud wordt opnieuw geüpload. Dit kan enkele seconden duren afhankelijk van de grootte van je inhoud."
+            "value": "Deze actie zal je lokale toestand afstemmen met iCloud. Verweesde items worden opgeruimd, ontbrekende mappen en items worden geïmporteerd, en alle gesynchroniseerde inhoud wordt opnieuw geüpload. Dit kan enkele seconden duren afhankelijk van de grootte van je inhoud.\n\nNiet-gesynchroniseerde lokale mappen blijven lokaal en worden niet geüpload, tenzij iCloud al een map met dezelfde naam bevat: dan worden ze daarmee samengevoegd."
           }
         },
         "or": {
           "stringUnit": {
             "state": "translated",
-            "value": "ଏହି କ୍ରିୟା ଆପଣଙ୍କ ସ୍ଥାନୀୟ ସ୍ଥିତିକୁ iCloud ସହିତ ମିଳାଇବ। ଅନାଥ ଆଇଟମ୍ ସଫା ହେବ, ଅନୁପସ୍ଥିତ ଫୋଲ୍ଡର ଏବଂ ଆଇଟମ୍ ଆମଦାନୀ ହେବ, ଏବଂ ସମସ୍ତ ସିଙ୍କ ହୋଇଥିବା ସାମଗ୍ରୀ ପୁନଃ ଅପଲୋଡ୍ ହେବ। ଆପଣଙ୍କ ସାମଗ୍ରୀ ର ଆକାର ଉପରେ ନିର୍ଭର କରି ଏହା କିଛି ସେକେଣ୍ଡ ନେଇପାରେ।"
+            "value": "ଏହି କ୍ରିୟା ଆପଣଙ୍କ ସ୍ଥାନୀୟ ସ୍ଥିତିକୁ iCloud ସହିତ ମିଳାଇବ। ଅନାଥ ଆଇଟମ୍ ସଫା ହେବ, ଅନୁପସ୍ଥିତ ଫୋଲ୍ଡର ଏବଂ ଆଇଟମ୍ ଆମଦାନୀ ହେବ, ଏବଂ ସମସ୍ତ ସିଙ୍କ ହୋଇଥିବା ସାମଗ୍ରୀ ପୁନଃ ଅପଲୋଡ୍ ହେବ। ଆପଣଙ୍କ ସାମଗ୍ରୀ ର ଆକାର ଉପରେ ନିର୍ଭର କରି ଏହା କିଛି ସେକେଣ୍ଡ ନେଇପାରେ।\n\nସିଙ୍କ ହୋଇନଥିବା ସ୍ଥାନୀୟ ଫୋଲ୍ଡର୍‌ଗୁଡ଼ିକ ସ୍ଥାନୀୟ ହିଁ ରହେ ଏବଂ ଅପଲୋଡ୍ ହୁଏ ନାହିଁ, ଯଦି iCloud ରେ ପୂର୍ବରୁ ସମାନ ନାମର ଫୋଲ୍ଡର୍ ନଥାଏ: ସେହି କ୍ଷେତ୍ରରେ ସେଗୁଡ଼ିକ ତା ସହିତ ମିଶିଯାଏ।"
           }
         },
         "pa": {
           "stringUnit": {
             "state": "translated",
-            "value": "ਇਹ ਕਾਰਵਾਈ ਤੁਹਾਡੀ ਲੋਕਲ ਸਥਿਤੀ ਨੂੰ iCloud ਨਾਲ ਮੇਲ ਖਾਵੇਗੀ। ਅਨਾਥ ਆਈਟਮਾਂ ਸਾਫ਼ ਕੀਤੀਆਂ ਜਾਣਗੀਆਂ, ਗੁੰਮਸ਼ੁਦਾ ਫੋਲਡਰ ਅਤੇ ਆਈਟਮਾਂ ਆਯਾਤ ਕੀਤੀਆਂ ਜਾਣਗੀਆਂ, ਅਤੇ ਸਾਰੀ ਸਿੰਕ ਕੀਤੀ ਸਮੱਗਰੀ ਮੁੜ-ਅਪਲੋਡ ਕੀਤੀ ਜਾਵੇਗੀ। ਤੁਹਾਡੀ ਸਮੱਗਰੀ ਦੇ ਆਕਾਰ ਅਨੁਸਾਰ ਇਹ ਕੁਝ ਸਕਿੰਟ ਲੈ ਸਕਦੀ ਹੈ।"
+            "value": "ਇਹ ਕਾਰਵਾਈ ਤੁਹਾਡੀ ਲੋਕਲ ਸਥਿਤੀ ਨੂੰ iCloud ਨਾਲ ਮੇਲ ਖਾਵੇਗੀ। ਅਨਾਥ ਆਈਟਮਾਂ ਸਾਫ਼ ਕੀਤੀਆਂ ਜਾਣਗੀਆਂ, ਗੁੰਮਸ਼ੁਦਾ ਫੋਲਡਰ ਅਤੇ ਆਈਟਮਾਂ ਆਯਾਤ ਕੀਤੀਆਂ ਜਾਣਗੀਆਂ, ਅਤੇ ਸਾਰੀ ਸਿੰਕ ਕੀਤੀ ਸਮੱਗਰੀ ਮੁੜ-ਅਪਲੋਡ ਕੀਤੀ ਜਾਵੇਗੀ। ਤੁਹਾਡੀ ਸਮੱਗਰੀ ਦੇ ਆਕਾਰ ਅਨੁਸਾਰ ਇਹ ਕੁਝ ਸਕਿੰਟ ਲੈ ਸਕਦੀ ਹੈ।\n\nਸਿੰਕ ਨਾ ਕੀਤੇ ਸਥਾਨਕ ਫੋਲਡਰ ਸਥਾਨਕ ਹੀ ਰਹਿੰਦੇ ਹਨ ਅਤੇ ਅੱਪਲੋਡ ਨਹੀਂ ਹੁੰਦੇ, ਜਦੋਂ ਤੱਕ iCloud ਵਿੱਚ ਪਹਿਲਾਂ ਤੋਂ ਉਸੇ ਨਾਂ ਦਾ ਫੋਲਡਰ ਨਾ ਹੋਵੇ: ਤਦ ਉਹ ਉਸ ਨਾਲ ਮਿਲਾ ਦਿੱਤੇ ਜਾਂਦੇ ਹਨ।"
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ta operacja uzgodni Twój stan lokalny z iCloud. Osierocone elementy zostaną usunięte, brakujące foldery i elementy zostaną zaimportowane, a cała zsynchronizowana zawartość zostanie ponownie przesłana. Może to potrwać kilka sekund w zależności od rozmiaru zawartości."
+            "value": "Ta operacja uzgodni Twój stan lokalny z iCloud. Osierocone elementy zostaną usunięte, brakujące foldery i elementy zostaną zaimportowane, a cała zsynchronizowana zawartość zostanie ponownie przesłana. Może to potrwać kilka sekund w zależności od rozmiaru zawartości.\n\nLokalne foldery, które nie są synchronizowane, pozostają lokalne i nie są wysyłane, chyba że w iCloud jest już folder o tej samej nazwie: wtedy zostaną z nim scalone."
           }
         },
         "pt": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta operação reconcilia o estado local com o iCloud. Itens órfãos serão removidos, pastas e itens em falta serão importados, e todo o conteúdo sincronizado será reenviado. Pode demorar alguns segundos consoante o tamanho do seu conteúdo."
+            "value": "Esta operação reconcilia o estado local com o iCloud. Itens órfãos serão removidos, pastas e itens em falta serão importados, e todo o conteúdo sincronizado será reenviado. Pode demorar alguns segundos consoante o tamanho do seu conteúdo.\n\nAs pastas locais não sincronizadas permanecem locais e não são enviadas, exceto se o iCloud já contiver uma pasta com o mesmo nome: nesse caso, são fundidas com ela."
           }
         },
         "ro": {
           "stringUnit": {
             "state": "translated",
-            "value": "Această operațiune va reconcilia starea locală cu iCloud. Elementele orfane vor fi curățate, folderele și elementele lipsă vor fi importate, iar tot conținutul sincronizat va fi reîncărcat. Aceasta poate dura câteva secunde, în funcție de dimensiunea conținutului."
+            "value": "Această operațiune va reconcilia starea locală cu iCloud. Elementele orfane vor fi curățate, folderele și elementele lipsă vor fi importate, iar tot conținutul sincronizat va fi reîncărcat. Aceasta poate dura câteva secunde, în funcție de dimensiunea conținutului.\n\nDosarele locale nesincronizate rămân locale și nu sunt încărcate, cu excepția cazului în care iCloud conține deja un dosar cu același nume: atunci sunt îmbinate cu acesta."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Эта операция согласует ваше локальное состояние с iCloud. Осиротевшие элементы будут удалены, отсутствующие папки и элементы будут импортированы, а весь синхронизированный контент будет загружен повторно. Это может занять несколько секунд в зависимости от размера контента."
+            "value": "Эта операция согласует ваше локальное состояние с iCloud. Осиротевшие элементы будут удалены, отсутствующие папки и элементы будут импортированы, а весь синхронизированный контент будет загружен повторно. Это может занять несколько секунд в зависимости от размера контента.\n\nНесинхронизированные локальные папки остаются локальными и не выгружаются, если только в iCloud уже нет папки с таким же именем: в этом случае они объединяются с ней."
           }
         },
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Táto operácia zosúladí váš lokálny stav s iCloudom. Osirotené položky budú odstránené, chýbajúce priečinky a položky budú importované a všetok synchronizovaný obsah bude znovu nahraný. Môže to trvať niekoľko sekúnd v závislosti od veľkosti obsahu."
+            "value": "Táto operácia zosúladí váš lokálny stav s iCloudom. Osirotené položky budú odstránené, chýbajúce priečinky a položky budú importované a všetok synchronizovaný obsah bude znovu nahraný. Môže to trvať niekoľko sekúnd v závislosti od veľkosti obsahu.\n\nLokálne priečinky, ktoré nie sú synchronizované, zostanú lokálne a nenahrajú sa, pokiaľ iCloud už neobsahuje priečinok s rovnakým názvom: vtedy sa s ním zlúčia."
           }
         },
         "sl": {
           "stringUnit": {
             "state": "translated",
-            "value": "To dejanje bo uskladilo vaše lokalno stanje z iCloudom. Osamljeni elementi bodo počiščeni, manjkajoče mape in elementi bodo uvoženi, vsa sinhronizirana vsebina pa bo ponovno naložena. To lahko traja nekaj sekund, odvisno od velikosti vsebine."
+            "value": "To dejanje bo uskladilo vaše lokalno stanje z iCloudom. Osamljeni elementi bodo počiščeni, manjkajoče mape in elementi bodo uvoženi, vsa sinhronizirana vsebina pa bo ponovno naložena. To lahko traja nekaj sekund, odvisno od velikosti vsebine.\n\nLokalne mape, ki niso sinhronizirane, ostanejo lokalne in se ne naložijo, razen če iCloud že vsebuje mapo z enakim imenom: takrat se združijo z njo."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Denna åtgärd kommer att stämma av ditt lokala tillstånd med iCloud. Föräldralösa objekt rensas, saknade mappar och objekt importeras, och allt synkroniserat innehåll laddas upp på nytt. Detta kan ta några sekunder beroende på storleken på ditt innehåll."
+            "value": "Denna åtgärd kommer att stämma av ditt lokala tillstånd med iCloud. Föräldralösa objekt rensas, saknade mappar och objekt importeras, och allt synkroniserat innehåll laddas upp på nytt. Detta kan ta några sekunder beroende på storleken på ditt innehåll.\n\nLokala mappar som inte synkroniseras förblir lokala och laddas inte upp, såvida inte iCloud redan innehåller en mapp med samma namn: då slås de ihop med den."
           }
         },
         "ta": {
           "stringUnit": {
             "state": "translated",
-            "value": "இந்தச் செயல்பாடு உங்கள் உள்ளூர் நிலையை iCloud உடன் சரிசெய்யும். அநாதை உருப்படிகள் சுத்தம் செய்யப்படும், காணாமல் போன கோப்புறைகளும் உருப்படிகளும் இறக்குமதி செய்யப்படும், மேலும் ஒத்திசைக்கப்பட்ட எல்லா உள்ளடக்கமும் மீண்டும் பதிவேற்றப்படும். உள்ளடக்கத்தின் அளவைப் பொறுத்து இது சில வினாடிகள் ஆகலாம்."
+            "value": "இந்தச் செயல்பாடு உங்கள் உள்ளூர் நிலையை iCloud உடன் சரிசெய்யும். அநாதை உருப்படிகள் சுத்தம் செய்யப்படும், காணாமல் போன கோப்புறைகளும் உருப்படிகளும் இறக்குமதி செய்யப்படும், மேலும் ஒத்திசைக்கப்பட்ட எல்லா உள்ளடக்கமும் மீண்டும் பதிவேற்றப்படும். உள்ளடக்கத்தின் அளவைப் பொறுத்து இது சில வினாடிகள் ஆகலாம்.\n\nஒத்திசைக்கப்படாத உள்ளூர் கோப்புறைகள் உள்ளூரிலேயே இருக்கும், பதிவேற்றப்படாது; ஆனால் அதே பெயரில் ஒரு கோப்புறை iCloud இல் ஏற்கனவே இருந்தால், அவை அதனுடன் இணைக்கப்படும்."
           }
         },
         "te": {
           "stringUnit": {
             "state": "translated",
-            "value": "ఈ ఆపరేషన్ మీ స్థానిక స్థితిని iCloud తో సమతుల్యం చేస్తుంది. అనాథ అంశాలు తొలగించబడతాయి, లేని ఫోల్డర్‌లు మరియు అంశాలు దిగుమతి చేయబడతాయి, మరియు సింక్ చేసిన మొత్తం కంటెంట్ తిరిగి అప్‌లోడ్ చేయబడుతుంది. మీ కంటెంట్ పరిమాణం ఆధారంగా ఇది కొన్ని సెకన్లు పట్టవచ్చు."
+            "value": "ఈ ఆపరేషన్ మీ స్థానిక స్థితిని iCloud తో సమతుల్యం చేస్తుంది. అనాథ అంశాలు తొలగించబడతాయి, లేని ఫోల్డర్‌లు మరియు అంశాలు దిగుమతి చేయబడతాయి, మరియు సింక్ చేసిన మొత్తం కంటెంట్ తిరిగి అప్‌లోడ్ చేయబడుతుంది. మీ కంటెంట్ పరిమాణం ఆధారంగా ఇది కొన్ని సెకన్లు పట్టవచ్చు.\n\nసింక్ చేయని స్థానిక ఫోల్డర్‌లు స్థానికంగానే ఉంటాయి, అప్‌లోడ్ కావు; అయితే అదే పేరుతో ఉన్న ఫోల్డర్ iCloudలో ఇప్పటికే ఉంటే, అవి దానితో విలీనం అవుతాయి."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "การดำเนินการนี้จะปรับสถานะในเครื่องของคุณให้ตรงกับ iCloud รายการกำพร้าจะถูกล้าง โฟลเดอร์และรายการที่ขาดหายไปจะถูกนำเข้า และเนื้อหาที่ซิงค์ทั้งหมดจะถูกอัปโหลดใหม่ อาจใช้เวลาไม่กี่วินาทีขึ้นอยู่กับขนาดของเนื้อหา"
+            "value": "การดำเนินการนี้จะปรับสถานะในเครื่องของคุณให้ตรงกับ iCloud รายการกำพร้าจะถูกล้าง โฟลเดอร์และรายการที่ขาดหายไปจะถูกนำเข้า และเนื้อหาที่ซิงค์ทั้งหมดจะถูกอัปโหลดใหม่ อาจใช้เวลาไม่กี่วินาทีขึ้นอยู่กับขนาดของเนื้อหา\n\nโฟลเดอร์ในเครื่องที่ไม่ได้ซิงค์จะยังคงอยู่ในเครื่องและไม่ถูกอัปโหลด เว้นแต่ใน iCloud มีโฟลเดอร์ชื่อเดียวกันอยู่แล้ว ซึ่งในกรณีนั้นจะถูกรวมเข้ากับโฟลเดอร์ดังกล่าว"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bu işlem yerel durumunuzu iCloud ile uzlaştırır. Yetim öğeler temizlenir, eksik klasörler ve öğeler içe aktarılır ve tüm eşitlenmiş içerik yeniden yüklenir. İçeriğinizin boyutuna bağlı olarak birkaç saniye sürebilir."
+            "value": "Bu işlem yerel durumunuzu iCloud ile uzlaştırır. Yetim öğeler temizlenir, eksik klasörler ve öğeler içe aktarılır ve tüm eşitlenmiş içerik yeniden yüklenir. İçeriğinizin boyutuna bağlı olarak birkaç saniye sürebilir.\n\nEşzamanlanmayan yerel klasörler yerel kalır ve yüklenmez; ancak iCloud'da aynı adlı bir klasör zaten varsa, onunla birleştirilir."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ця операція узгодить ваш локальний стан з iCloud. Сиротливі елементи будуть очищені, відсутні теки та елементи будуть імпортовані, а весь синхронізований вміст буде завантажений повторно. Це може зайняти кілька секунд залежно від розміру вмісту."
+            "value": "Ця операція узгодить ваш локальний стан з iCloud. Сиротливі елементи будуть очищені, відсутні теки та елементи будуть імпортовані, а весь синхронізований вміст буде завантажений повторно. Це може зайняти кілька секунд залежно від розміру вмісту.\n\nНесинхронізовані локальні папки залишаються локальними й не вивантажуються, якщо тільки в iCloud уже немає папки з такою самою назвою: тоді вони об'єднуються з нею."
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "یہ کارروائی آپ کی مقامی حالت کو iCloud کے ساتھ ہم آہنگ کرے گی۔ یتیم آئٹمز صاف ہو جائیں گے، غیر موجود فولڈرز اور آئٹمز درآمد کیے جائیں گے، اور تمام مطابقت پذیر مواد دوبارہ اپ لوڈ کیا جائے گا۔ آپ کے مواد کے حجم پر منحصر اس میں چند سیکنڈ لگ سکتے ہیں۔"
+            "value": "یہ کارروائی آپ کی مقامی حالت کو iCloud کے ساتھ ہم آہنگ کرے گی۔ یتیم آئٹمز صاف ہو جائیں گے، غیر موجود فولڈرز اور آئٹمز درآمد کیے جائیں گے، اور تمام مطابقت پذیر مواد دوبارہ اپ لوڈ کیا جائے گا۔ آپ کے مواد کے حجم پر منحصر اس میں چند سیکنڈ لگ سکتے ہیں۔\n\nغیر مطابقت پذیر مقامی فولڈرز مقامی ہی رہتے ہیں اور اپ لوڈ نہیں ہوتے، الا یہ کہ iCloud میں پہلے سے اسی نام کا فولڈر موجود ہو: اس صورت میں وہ اس کے ساتھ ضم ہو جاتے ہیں۔"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thao tác này sẽ điều hòa trạng thái cục bộ của bạn với iCloud. Các mục mồ côi sẽ được dọn dẹp, các thư mục và mục còn thiếu sẽ được nhập, và tất cả nội dung đã đồng bộ sẽ được tải lên lại. Quá trình này có thể mất vài giây tùy theo kích thước nội dung của bạn."
+            "value": "Thao tác này sẽ điều hòa trạng thái cục bộ của bạn với iCloud. Các mục mồ côi sẽ được dọn dẹp, các thư mục và mục còn thiếu sẽ được nhập, và tất cả nội dung đã đồng bộ sẽ được tải lên lại. Quá trình này có thể mất vài giây tùy theo kích thước nội dung của bạn.\n\nCác thư mục cục bộ chưa đồng bộ vẫn ở cục bộ và không được tải lên, trừ khi iCloud đã có thư mục cùng tên: khi đó chúng sẽ được hợp nhất với thư mục đó."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "此操作会将你的本地状态与 iCloud 进行协调。孤立项目将被清除,缺失的文件夹和项目将被导入,所有已同步的内容将被重新上传。根据内容大小,此操作可能需要几秒钟。"
+            "value": "此操作会将你的本地状态与 iCloud 进行协调。孤立项目将被清除,缺失的文件夹和项目将被导入,所有已同步的内容将被重新上传。根据内容大小,此操作可能需要几秒钟。\n\n未同步的本地文件夹将保留在本地，不会上传；除非 iCloud 中已存在同名文件夹，此时它们会与之合并。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "此操作會將你的本機狀態與 iCloud 協調。孤立項目將被清除,缺少的檔案夾與項目將會匯入,所有已同步的內容將會重新上傳。視你的內容大小而定,可能需要數秒。"
+            "value": "此操作會將你的本機狀態與 iCloud 協調。孤立項目將被清除,缺少的檔案夾與項目將會匯入,所有已同步的內容將會重新上傳。視你的內容大小而定,可能需要數秒。\n\n未同步的本機檔案夾會保留在本機，不會上傳；除非 iCloud 中已有同名檔案夾，此時會與之合併。"
           }
         }
       }
@@ -40165,6 +42862,306 @@
         }
       }
     },
+    "Unable to access the app container.": {
+      "comment": "Purge result: the App Group container could not be opened.",
+      "extractionState": "stale",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر الوصول إلى حاوية التطبيق."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "অ্যাপের কন্টেইনারে প্রবেশ করা যায়নি।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No s'ha pogut accedir al contenidor de l'app."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nelze získat přístup ke kontejneru aplikace."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kan ikke få adgang til appens container."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf den App-Container kann nicht zugegriffen werden."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Δεν είναι δυνατή η πρόσβαση στον χώρο της εφαρμογής."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to access the app container."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to access the app container."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to access the app container."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to access the app container."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede acceder al contenedor de la app."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede acceder al contenedor de la app."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sovelluksen säilöä ei voi käyttää."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d'accéder au conteneur de l'app."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d'accéder au conteneur de l'app."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ઍપના કન્ટેનરને ઍક્સેસ કરી શકાતું નથી."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "לא ניתן לגשת למאגר של האפליקציה."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप कंटेनर तक पहुँच नहीं हो सकी।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nije moguće pristupiti spremniku aplikacije."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nem érhető el az app tárolója."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat mengakses kontainer app."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile accedere al contenitore dell'app."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリのコンテナにアクセスできません。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ಆ್ಯಪ್ ಕಂಟೇನರ್ ಅನ್ನು ಪ್ರವೇಶಿಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앱 컨테이너에 접근할 수 없습니다."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ആപ്പ് കണ്ടെയ്‌നർ ആക്‌സസ് ചെയ്യാനാകുന്നില്ല."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ॲप कंटेनरमध्ये प्रवेश करता आला नाही."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat mengakses bekas apl."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Får ikke tilgang til appens beholder."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geen toegang tot de container van de app."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଆପ୍ କଣ୍ଟେନର୍‌କୁ ପ୍ରବେଶ କରିହେଲା ନାହିଁ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਐਪ ਕੰਟੇਨਰ ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਹੋ ਸਕੀ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brak dostępu do kontenera aplikacji."
+          }
+        },
+        "pt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não é possível aceder ao contentor da app."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nu se poate accesa containerul aplicației."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удаётся получить доступ к контейнеру приложения."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nedá sa získať prístup ku kontajneru aplikácie."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Do vsebnika aplikacije ni mogoče dostopati."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Det går inte att komma åt appens behållare."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ஆப் கொள்கலனை அணுக முடியவில்லை."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "యాప్ కంటైనర్‌ను యాక్సెస్ చేయడం సాధ్యం కాలేదు."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ไม่สามารถเข้าถึงคอนเทนเนอร์ของแอปได้"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uygulama kapsayıcısına erişilemiyor."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не вдається отримати доступ до контейнера програми."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ایپ کنٹینر تک رسائی نہیں ہو سکی۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể truy cập vùng chứa của ứng dụng."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法访问应用容器。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法存取 App 容器。"
+          }
+        }
+      }
+    },
     "Unlock preview": {
       "extractionState": "stale",
       "localizations": {
@@ -41999,6 +44996,24 @@
             "value": "Ενημέρωση αποθηκευμένης URL στην τρέχουσα σελίδα"
           }
         },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update saved URL to current page"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update saved URL to current page"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update saved URL to current page"
+          }
+        },
         "es": {
           "stringUnit": {
             "state": "translated",
@@ -42225,24 +45240,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "將儲存的連結更新為目前頁面"
-          }
-        },
-        "en-AU": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Update saved URL to current page"
-          }
-        },
-        "en-CA": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Update saved URL to current page"
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Update saved URL to current page"
           }
         }
       }
