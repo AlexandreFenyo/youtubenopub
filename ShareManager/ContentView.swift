@@ -3036,7 +3036,10 @@ struct ContentView: View {
             ? announceActionStart("Resync iCloud", systemImage: "arrow.triangle.2.circlepath.icloud")
             : nil
         Task {
-            await CloudSync.shared.resyncReconcile()
+            // Une resync sans annonce suit une restauration : elle ne
+            // lève pas la pause de réception posée par « Disable iCloud
+            // sync » (ce n'est pas une action iCloud de l'utilisateur).
+            await CloudSync.shared.resyncReconcile(userInitiated: announce)
             await MainActor.run {
                 reloadFoldersAndItemsFromAppGroup()
                 isResyncing = false

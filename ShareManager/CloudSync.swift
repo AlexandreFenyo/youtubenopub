@@ -182,6 +182,7 @@ actor CloudSync {
     func startSync(folder: Folder, items: [SharedItem]) async {
         activePushCount += 1
         defer { activePushCount -= 1 }
+        resumeReceptionIfPaused(reason: "startSync(\(folder.name))")
         log("startSync(\(folder.name)) called, accountState=\(accountState)")
         await refreshAccountStatus()
         guard accountState == .available else {
@@ -386,6 +387,9 @@ actor CloudSync {
     /// Après ce reset, au prochain `startSync` la zone est recréée
     /// et un push complet repart de zéro.
     func resetState() async {
+        // Met la réception en pause AVANT tout : un pull concurrent ne
+        // doit pas ramener des dossiers qu'un autre appareil renverrait.
+        pauseReceptionAfterDisable()
         await refreshAccountStatus()
         if accountState == .available {
             do {
@@ -436,7 +440,17 @@ actor CloudSync {
     /// le menu `...`. Pas de garantie de durée ; pour 100 items
     /// + assets, compter quelques secondes ; au-delà, plusieurs
     /// dizaines de secondes.
-    func resyncReconcile() async {
+    /// `userInitiated` : faux pour la resync qui suit une restauration
+    /// de sauvegarde — elle ne lève pas la pause de réception posée par
+    /// « Disable iCloud sync » (et ne s'exécute pas pendant la pause).
+    func resyncReconcile(userInitiated: Bool = true) async {
+        if isReceptionPaused {
+            guard userInitiated else {
+                log("resyncReconcile skipped: reception paused after \"Disable iCloud sync\"")
+                return
+            }
+            resumeReceptionIfPaused(reason: "resyncReconcile")
+        }
         activePushCount += 1
         defer { activePushCount -= 1 }
         log("resyncReconcile: starting")
@@ -809,6 +823,17 @@ actor CloudSync {
     /// Tire le delta côté serveur et applique localement (UserDefaults
     /// App Group + fichiers SharedFiles/, previews/).
     func pullChanges() async {
+        // Réception en pause après « Disable iCloud sync » : rien n'est
+        // récupéré (ni nouveaux dossiers, ni rattachement automatique)
+        // tant que l'utilisateur n'a pas refait une action iCloud ici.
+        if isReceptionPaused {
+            if !loggedPausedPull {
+                log("pullChanges skipped: reception paused after \"Disable iCloud sync\" (until Sync to iCloud / Resync on this device)")
+                loggedPausedPull = true
+            }
+            return
+        }
+        loggedPausedPull = false
         log("pullChanges() called, accountState=\(accountState)")
         await refreshAccountStatus()
         guard accountState == .available else {
@@ -832,6 +857,38 @@ actor CloudSync {
         } catch {
             log("pullChanges failed: \(error.localizedDescription) — \(error)")
         }
+    }
+
+    // MARK: - Pause de réception après « Disable iCloud sync »
+
+    /// Clé App Group : réception iCloud en pause sur cet appareil.
+    /// Posée par « Disable iCloud sync » (`resetState`), levée par la
+    /// prochaine action iCloud de l'utilisateur sur cet appareil
+    /// (« Sync to iCloud » d'un dossier, « Resync iCloud » via le menu
+    /// ou le pull-to-refresh des dossiers). Persistée : survit aux
+    /// redémarrages de l'app.
+    private static let receptionPausedKey = "cloudReceptionPausedAfterDisable"
+    /// Pour ne logger qu'une fois le saut des pulls pendant la pause
+    /// (le timer pull toutes les 10 s).
+    private var loggedPausedPull = false
+
+    nonisolated var isReceptionPaused: Bool {
+        UserDefaults(suiteName: appGroup)?.bool(forKey: Self.receptionPausedKey) ?? false
+    }
+
+    private func pauseReceptionAfterDisable() {
+        defaults?.set(true, forKey: Self.receptionPausedKey)
+        ghostFolderCandidates = []
+        loggedPausedPull = false
+        writeDownloadCount(0)
+        log("reception paused: folders re-pushed by other devices will not be received until Sync to iCloud / Resync on this device")
+    }
+
+    private func resumeReceptionIfPaused(reason: String) {
+        guard isReceptionPaused else { return }
+        defaults?.removeObject(forKey: Self.receptionPausedKey)
+        loggedPausedPull = false
+        log("reception resumed by \(reason)")
     }
 
     // MARK: - Dossiers fantômes
@@ -1966,7 +2023,7 @@ actor CloudSync {
     /// inchangé.
     @discardableResult
     private func recomputeDownloadCount() async -> Int? {
-        guard accountState == .available else {
+        guard accountState == .available, !isReceptionPaused else {
             writeDownloadCount(0)
             return 0
         }

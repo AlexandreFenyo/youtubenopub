@@ -1,604 +1,6 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "Completed" : {
-      "comment" : "Subtitle of the end popup of a long action (the title is the action name).",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "اكتمل"
-          }
-        },
-        "bn" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "সম্পন্ন"
-          }
-        },
-        "ca" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Completat"
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dokončeno"
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fuldført"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Abgeschlossen"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ολοκληρώθηκε"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Completed"
-          }
-        },
-        "en-AU" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Completed"
-          }
-        },
-        "en-CA" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Completed"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Completed"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Completado"
-          }
-        },
-        "es-MX" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Completado"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Valmis"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Terminé"
-          }
-        },
-        "fr-CA" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Terminé"
-          }
-        },
-        "gu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "પૂર્ણ થયું"
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "הושלם"
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "पूरा हुआ"
-          }
-        },
-        "hr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dovršeno"
-          }
-        },
-        "hu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Kész"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selesai"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Completato"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "完了"
-          }
-        },
-        "kn" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ಪೂರ್ಣಗೊಂಡಿದೆ"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "완료됨"
-          }
-        },
-        "ml" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "പൂർത്തിയായി"
-          }
-        },
-        "mr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "पूर्ण झाले"
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Selesai"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fullført"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Voltooid"
-          }
-        },
-        "or" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ସମ୍ପୂର୍ଣ୍ଣ ହେଲା"
-          }
-        },
-        "pa" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ਪੂਰਾ ਹੋਇਆ"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zakończono"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Concluído"
-          }
-        },
-        "ro" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Finalizat"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Завершено"
-          }
-        },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dokončené"
-          }
-        },
-        "sl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Končano"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Klart"
-          }
-        },
-        "ta" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "முடிந்தது"
-          }
-        },
-        "te" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "పూర్తయింది"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เสร็จสิ้น"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tamamlandı"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Завершено"
-          }
-        },
-        "ur" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "مکمل ہو گیا"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đã hoàn tất"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已完成"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "已完成"
-          }
-        }
-      }
-    },
-    "In progress…" : {
-      "comment" : "Subtitle of the start popup of a long action (the title is the action name).",
-      "localizations" : {
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "قيد التنفيذ…"
-          }
-        },
-        "bn" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "চলছে…"
-          }
-        },
-        "ca" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "En curs…"
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Probíhá…"
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "I gang…"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wird ausgeführt …"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Σε εξέλιξη…"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In progress…"
-          }
-        },
-        "en-AU" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In progress…"
-          }
-        },
-        "en-CA" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In progress…"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In progress…"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "En curso…"
-          }
-        },
-        "es-MX" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "En curso…"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Käynnissä…"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "En cours…"
-          }
-        },
-        "fr-CA" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "En cours…"
-          }
-        },
-        "gu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ચાલુ છે…"
-          }
-        },
-        "he" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "בתהליך…"
-          }
-        },
-        "hi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "जारी है…"
-          }
-        },
-        "hr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "U tijeku…"
-          }
-        },
-        "hu" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Folyamatban…"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sedang berlangsung…"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In corso…"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "実行中…"
-          }
-        },
-        "kn" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ಪ್ರಗತಿಯಲ್ಲಿದೆ…"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "진행 중…"
-          }
-        },
-        "ml" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "പുരോഗമിക്കുന്നു…"
-          }
-        },
-        "mr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "सुरू आहे…"
-          }
-        },
-        "ms" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sedang berjalan…"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pågår …"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bezig…"
-          }
-        },
-        "or" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ଚାଲିଛି…"
-          }
-        },
-        "pa" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ਜਾਰੀ ਹੈ…"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "W toku…"
-          }
-        },
-        "pt" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Em curso…"
-          }
-        },
-        "ro" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "În curs…"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Выполняется…"
-          }
-        },
-        "sk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Prebieha…"
-          }
-        },
-        "sl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "V teku …"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Pågår …"
-          }
-        },
-        "ta" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "நடைபெறுகிறது…"
-          }
-        },
-        "te" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "జరుగుతోంది…"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "กำลังดำเนินการ…"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Devam ediyor…"
-          }
-        },
-        "uk" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Виконується…"
-          }
-        },
-        "ur" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "جاری ہے…"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Đang thực hiện…"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "正在进行…"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "進行中…"
-          }
-        }
-      }
-    },
     "· %@" : {
       "comment" : "A label displaying the size of a file in a list of items. The argument is the size of the file.",
       "isCommentAutoGenerated" : true,
@@ -9767,6 +9169,306 @@
         }
       }
     },
+    "Completed" : {
+      "comment" : "Subtitle of the end popup of a long action (the title is the action name).",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اكتمل"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "সম্পন্ন"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Completat"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dokončeno"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fuldført"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abgeschlossen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ολοκληρώθηκε"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Completed"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Completed"
+          }
+        },
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Completed"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Completed"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Completado"
+          }
+        },
+        "es-MX" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Completado"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Valmis"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminé"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Terminé"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "પૂર્ણ થયું"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הושלם"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "पूरा हुआ"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dovršeno"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kész"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selesai"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Completato"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "完了"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ಪೂರ್ಣಗೊಂಡಿದೆ"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "완료됨"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "പൂർത്തിയായി"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "पूर्ण झाले"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selesai"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fullført"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voltooid"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ସମ୍ପୂର୍ଣ୍ଣ ହେଲା"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ਪੂਰਾ ਹੋਇਆ"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zakończono"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Concluído"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finalizat"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Завершено"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dokončené"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Končano"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klart"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "முடிந்தது"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "పూర్తయింది"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เสร็จสิ้น"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tamamlandı"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Завершено"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مکمل ہو گیا"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đã hoàn tất"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已完成"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已完成"
+          }
+        }
+      }
+    },
     "Copy" : {
       "extractionState" : "stale",
       "localizations" : {
@@ -16878,295 +16580,295 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تصبح جميع المجلدات على هذا الجهاز محلية فقط، وتُحذف جميع بيانات التطبيق المخزنة في iCloud. تُحفظ العناصر والملفات على هذا الجهاز. تحتفظ أجهزتك الأخرى ببياناتها المحلية، ولكن إذا كانت لا تزال تُزامن، فقد تعيد رفع مجلداتها إلى iCloud."
+            "value" : "تصبح جميع المجلدات على هذا الجهاز محلية فقط، وتُحذف جميع بيانات التطبيق المخزنة في iCloud. تُحفظ العناصر والملفات على هذا الجهاز. تحتفظ أجهزتك الأخرى ببياناتها المحلية، ولكن إذا كانت لا تزال تُزامن، فقد تعيد رفع مجلداتها إلى iCloud. لن يتلقى هذا الجهاز أي شيء من iCloud إلى أن تقوم بمزامنة مجلد أو إعادة مزامنة iCloud عليه."
           }
         },
         "bn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "এই ডিভাইসের সব ফোল্ডার শুধু স্থানীয় হয়ে যাবে এবং iCloud-এ সংরক্ষিত অ্যাপের সব ডেটা মুছে ফেলা হবে। এই ডিভাইসের আইটেম ও ফাইল রাখা হবে। আপনার অন্য ডিভাইসগুলো তাদের স্থানীয় ডেটা রাখবে, তবে সেগুলো এখনও সিঙ্ক করলে তাদের ফোল্ডার আবার iCloud-এ আপলোড করতে পারে।"
+            "value" : "এই ডিভাইসের সব ফোল্ডার শুধু স্থানীয় হয়ে যাবে এবং iCloud-এ সংরক্ষিত অ্যাপের সব ডেটা মুছে ফেলা হবে। এই ডিভাইসের আইটেম ও ফাইল রাখা হবে। আপনার অন্য ডিভাইসগুলো তাদের স্থানীয় ডেটা রাখবে, তবে সেগুলো এখনও সিঙ্ক করলে তাদের ফোল্ডার আবার iCloud-এ আপলোড করতে পারে। এই ডিভাইসে কোনো ফোল্ডার সিঙ্ক বা iCloud পুনঃসিঙ্ক না করা পর্যন্ত এটি iCloud থেকে কিছুই পাবে না।"
           }
         },
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Totes les carpetes d'aquest dispositiu passen a ser només locals i s'eliminen totes les dades de l'app desades a l'iCloud. Es conserven els elements i els fitxers d'aquest dispositiu. Els altres dispositius conserven les seves dades locals, però si encara sincronitzen, poden tornar a pujar les seves carpetes a l'iCloud."
+            "value" : "Totes les carpetes d'aquest dispositiu passen a ser només locals i s'eliminen totes les dades de l'app desades a l'iCloud. Es conserven els elements i els fitxers d'aquest dispositiu. Els altres dispositius conserven les seves dades locals, però si encara sincronitzen, poden tornar a pujar les seves carpetes a l'iCloud. Aquest dispositiu no rebrà res de l'iCloud fins que no hi sincronitzis una carpeta o hi tornis a sincronitzar l'iCloud."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Všechny složky v tomto zařízení budou pouze místní a všechna data aplikace uložená na iCloudu budou smazána. Položky a soubory v tomto zařízení zůstanou zachovány. Vaše ostatní zařízení si ponechají svá místní data, ale pokud stále synchronizují, mohou své složky znovu nahrát na iCloud."
+            "value" : "Všechny složky v tomto zařízení budou pouze místní a všechna data aplikace uložená na iCloudu budou smazána. Položky a soubory v tomto zařízení zůstanou zachovány. Vaše ostatní zařízení si ponechají svá místní data, ale pokud stále synchronizují, mohou své složky znovu nahrát na iCloud. Toto zařízení nebude z iCloudu nic přijímat, dokud v něm nezačnete synchronizovat složku nebo znovu nesynchronizujete iCloud."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle mapper på denne enhed bliver kun lokale, og alle appens data i iCloud slettes. Emner og filer på denne enhed bevares. Dine andre enheder beholder deres lokale data, men hvis de stadig synkroniserer, kan de uploade deres mapper til iCloud igen."
+            "value" : "Alle mapper på denne enhed bliver kun lokale, og alle appens data i iCloud slettes. Emner og filer på denne enhed bevares. Dine andre enheder beholder deres lokale data, men hvis de stadig synkroniserer, kan de uploade deres mapper til iCloud igen. Denne enhed modtager intet fra iCloud, før du synkroniserer en mappe eller ressynkroniserer iCloud på den."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle Ordner auf diesem Gerät werden nur noch lokal gespeichert, und alle in iCloud gespeicherten Daten der App werden gelöscht. Objekte und Dateien auf diesem Gerät bleiben erhalten. Deine anderen Geräte behalten ihre lokalen Daten, können ihre Ordner aber erneut in iCloud hochladen, falls sie noch synchronisieren."
+            "value" : "Alle Ordner auf diesem Gerät werden nur noch lokal gespeichert, und alle in iCloud gespeicherten Daten der App werden gelöscht. Objekte und Dateien auf diesem Gerät bleiben erhalten. Deine anderen Geräte behalten ihre lokalen Daten, können ihre Ordner aber erneut in iCloud hochladen, falls sie noch synchronisieren. Dieses Gerät empfängt nichts aus iCloud, bis du darauf einen Ordner synchronisierst oder iCloud neu synchronisierst."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Όλοι οι φάκελοι σε αυτήν τη συσκευή γίνονται μόνο τοπικοί και διαγράφονται όλα τα δεδομένα της εφαρμογής που είναι αποθηκευμένα στο iCloud. Τα στοιχεία και τα αρχεία σε αυτήν τη συσκευή διατηρούνται. Οι άλλες συσκευές σας διατηρούν τα τοπικά τους δεδομένα, αλλά αν συνεχίζουν να συγχρονίζουν, μπορεί να ανεβάσουν ξανά τους φακέλους τους στο iCloud."
+            "value" : "Όλοι οι φάκελοι σε αυτήν τη συσκευή γίνονται μόνο τοπικοί και διαγράφονται όλα τα δεδομένα της εφαρμογής που είναι αποθηκευμένα στο iCloud. Τα στοιχεία και τα αρχεία σε αυτήν τη συσκευή διατηρούνται. Οι άλλες συσκευές σας διατηρούν τα τοπικά τους δεδομένα, αλλά αν συνεχίζουν να συγχρονίζουν, μπορεί να ανεβάσουν ξανά τους φακέλους τους στο iCloud. Αυτή η συσκευή δεν θα λαμβάνει τίποτα από το iCloud μέχρι να συγχρονίσετε έναν φάκελο ή να επανασυγχρονίσετε το iCloud σε αυτήν."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "All folders on this device become local-only and all the app's data stored in iCloud is deleted. Items and files on this device are kept. Your other devices keep their local data, but if they still sync, they may upload their folders to iCloud again."
+            "value" : "All folders on this device become local-only and all the app's data stored in iCloud is deleted. Items and files on this device are kept. Your other devices keep their local data, but if they still sync, they may upload their folders to iCloud again. This device will not receive anything from iCloud until you sync a folder or resync iCloud on it."
           }
         },
         "en-AU" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "All folders on this device become local-only and all the app's data stored in iCloud is deleted. Items and files on this device are kept. Your other devices keep their local data, but if they still sync, they may upload their folders to iCloud again."
+            "value" : "All folders on this device become local-only and all the app's data stored in iCloud is deleted. Items and files on this device are kept. Your other devices keep their local data, but if they still sync, they may upload their folders to iCloud again. This device will not receive anything from iCloud until you sync a folder or resync iCloud on it."
           }
         },
         "en-CA" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "All folders on this device become local-only and all the app's data stored in iCloud is deleted. Items and files on this device are kept. Your other devices keep their local data, but if they still sync, they may upload their folders to iCloud again."
+            "value" : "All folders on this device become local-only and all the app's data stored in iCloud is deleted. Items and files on this device are kept. Your other devices keep their local data, but if they still sync, they may upload their folders to iCloud again. This device will not receive anything from iCloud until you sync a folder or resync iCloud on it."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "All folders on this device become local-only and all the app's data stored in iCloud is deleted. Items and files on this device are kept. Your other devices keep their local data, but if they still sync, they may upload their folders to iCloud again."
+            "value" : "All folders on this device become local-only and all the app's data stored in iCloud is deleted. Items and files on this device are kept. Your other devices keep their local data, but if they still sync, they may upload their folders to iCloud again. This device will not receive anything from iCloud until you sync a folder or resync iCloud on it."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todas las carpetas de este dispositivo pasan a ser solo locales y se eliminan todos los datos de la app guardados en iCloud. Se conservan los elementos y archivos de este dispositivo. Tus otros dispositivos conservan sus datos locales, pero si siguen sincronizando, pueden volver a subir sus carpetas a iCloud."
+            "value" : "Todas las carpetas de este dispositivo pasan a ser solo locales y se eliminan todos los datos de la app guardados en iCloud. Se conservan los elementos y archivos de este dispositivo. Tus otros dispositivos conservan sus datos locales, pero si siguen sincronizando, pueden volver a subir sus carpetas a iCloud. Este dispositivo no recibirá nada de iCloud hasta que sincronices una carpeta o vuelvas a sincronizar iCloud en él."
           }
         },
         "es-MX" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todas las carpetas de este dispositivo pasan a ser solo locales y se eliminan todos los datos de la app guardados en iCloud. Se conservan los elementos y archivos de este dispositivo. Tus otros dispositivos conservan sus datos locales, pero si siguen sincronizando, pueden volver a subir sus carpetas a iCloud."
+            "value" : "Todas las carpetas de este dispositivo pasan a ser solo locales y se eliminan todos los datos de la app guardados en iCloud. Se conservan los elementos y archivos de este dispositivo. Tus otros dispositivos conservan sus datos locales, pero si siguen sincronizando, pueden volver a subir sus carpetas a iCloud. Este dispositivo no recibirá nada de iCloud hasta que sincronices una carpeta o vuelvas a sincronizar iCloud en él."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kaikista tämän laitteen kansioista tulee vain paikallisia, ja kaikki apin iCloudiin tallennetut tiedot poistetaan. Tämän laitteen kohteet ja tiedostot säilyvät. Muut laitteesi säilyttävät paikalliset tietonsa, mutta jos ne synkronoivat yhä, ne voivat ladata kansionsa uudelleen iCloudiin."
+            "value" : "Kaikista tämän laitteen kansioista tulee vain paikallisia, ja kaikki apin iCloudiin tallennetut tiedot poistetaan. Tämän laitteen kohteet ja tiedostot säilyvät. Muut laitteesi säilyttävät paikalliset tietonsa, mutta jos ne synkronoivat yhä, ne voivat ladata kansionsa uudelleen iCloudiin. Tämä laite ei vastaanota mitään iCloudista, ennen kuin synkronoit siinä kansion tai synkronoit iCloudin uudelleen."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tous les dossiers de cet appareil deviennent uniquement locaux et toutes les données de l'app stockées dans iCloud sont supprimées. Les éléments et fichiers de cet appareil sont conservés. Vos autres appareils gardent leurs données locales, mais s'ils synchronisent encore, ils peuvent renvoyer leurs dossiers vers iCloud."
+            "value" : "Tous les dossiers de cet appareil deviennent uniquement locaux et toutes les données de l'app stockées dans iCloud sont supprimées. Les éléments et fichiers de cet appareil sont conservés. Vos autres appareils gardent leurs données locales, mais s'ils synchronisent encore, ils peuvent renvoyer leurs dossiers vers iCloud. Cet appareil ne recevra plus rien d'iCloud tant que vous n'y aurez pas synchronisé un dossier ou resynchronisé iCloud."
           }
         },
         "fr-CA" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tous les dossiers de cet appareil deviennent uniquement locaux et toutes les données de l'app stockées dans iCloud sont supprimées. Les éléments et fichiers de cet appareil sont conservés. Vos autres appareils gardent leurs données locales, mais s'ils synchronisent encore, ils peuvent renvoyer leurs dossiers vers iCloud."
+            "value" : "Tous les dossiers de cet appareil deviennent uniquement locaux et toutes les données de l'app stockées dans iCloud sont supprimées. Les éléments et fichiers de cet appareil sont conservés. Vos autres appareils gardent leurs données locales, mais s'ils synchronisent encore, ils peuvent renvoyer leurs dossiers vers iCloud. Cet appareil ne recevra plus rien d'iCloud tant que vous n'y aurez pas synchronisé un dossier ou resynchronisé iCloud."
           }
         },
         "gu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "આ ઉપકરણ પરના બધા ફોલ્ડર ફક્ત સ્થાનિક બની જશે અને iCloud માં સંગ્રહિત એપનો બધો ડેટા કાઢી નાખવામાં આવશે. આ ઉપકરણ પરની આઇટમ અને ફાઇલો રાખવામાં આવશે. તમારા અન્ય ઉપકરણો તેમનો સ્થાનિક ડેટા રાખશે, પરંતુ જો તે હજુ સિંક કરતા હોય, તો તેઓ તેમના ફોલ્ડર ફરીથી iCloud પર અપલોડ કરી શકે છે."
+            "value" : "આ ઉપકરણ પરના બધા ફોલ્ડર ફક્ત સ્થાનિક બની જશે અને iCloud માં સંગ્રહિત એપનો બધો ડેટા કાઢી નાખવામાં આવશે. આ ઉપકરણ પરની આઇટમ અને ફાઇલો રાખવામાં આવશે. તમારા અન્ય ઉપકરણો તેમનો સ્થાનિક ડેટા રાખશે, પરંતુ જો તે હજુ સિંક કરતા હોય, તો તેઓ તેમના ફોલ્ડર ફરીથી iCloud પર અપલોડ કરી શકે છે. તમે આ ઉપકરણ પર કોઈ ફોલ્ડર સિંક કરો અથવા iCloud ફરી સિંક કરો ત્યાં સુધી તેને iCloud માંથી કંઈ મળશે નહીં."
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "כל התיקיות במכשיר זה הופכות למקומיות בלבד וכל נתוני היישום השמורים ב‑iCloud נמחקים. הפריטים והקבצים במכשיר זה נשמרים. המכשירים האחרים שלך שומרים את הנתונים המקומיים שלהם, אך אם הם עדיין מסנכרנים, הם עשויים להעלות שוב את התיקיות שלהם ל‑iCloud."
+            "value" : "כל התיקיות במכשיר זה הופכות למקומיות בלבד וכל נתוני היישום השמורים ב‑iCloud נמחקים. הפריטים והקבצים במכשיר זה נשמרים. המכשירים האחרים שלך שומרים את הנתונים המקומיים שלהם, אך אם הם עדיין מסנכרנים, הם עשויים להעלות שוב את התיקיות שלהם ל‑iCloud. מכשיר זה לא יקבל דבר מ‑iCloud עד שתסנכרן/י בו תיקייה או תסנכרן/י מחדש את iCloud."
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "इस डिवाइस के सभी फ़ोल्डर केवल लोकल हो जाएंगे और iCloud में सहेजा गया ऐप का सारा डेटा हटा दिया जाएगा। इस डिवाइस के आइटम और फ़ाइलें रखी जाएंगी। आपके अन्य डिवाइस अपना लोकल डेटा रखेंगे, लेकिन अगर वे अभी भी सिंक कर रहे हैं, तो वे अपने फ़ोल्डर फिर से iCloud पर अपलोड कर सकते हैं।"
+            "value" : "इस डिवाइस के सभी फ़ोल्डर केवल लोकल हो जाएंगे और iCloud में सहेजा गया ऐप का सारा डेटा हटा दिया जाएगा। इस डिवाइस के आइटम और फ़ाइलें रखी जाएंगी। आपके अन्य डिवाइस अपना लोकल डेटा रखेंगे, लेकिन अगर वे अभी भी सिंक कर रहे हैं, तो वे अपने फ़ोल्डर फिर से iCloud पर अपलोड कर सकते हैं। जब तक आप इस डिवाइस पर कोई फ़ोल्डर सिंक या iCloud फिर से सिंक नहीं करते, इसे iCloud से कुछ भी नहीं मिलेगा।"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sve mape na ovom uređaju postaju samo lokalne, a svi podaci aplikacije pohranjeni na iCloudu bit će izbrisani. Stavke i datoteke na ovom uređaju se zadržavaju. Vaši ostali uređaji zadržavaju svoje lokalne podatke, ali ako još uvijek sinkroniziraju, mogu ponovno prenijeti svoje mape na iCloud."
+            "value" : "Sve mape na ovom uređaju postaju samo lokalne, a svi podaci aplikacije pohranjeni na iCloudu bit će izbrisani. Stavke i datoteke na ovom uređaju se zadržavaju. Vaši ostali uređaji zadržavaju svoje lokalne podatke, ali ako još uvijek sinkroniziraju, mogu ponovno prenijeti svoje mape na iCloud. Ovaj uređaj neće primati ništa s iClouda dok na njemu ne sinkronizirate mapu ili ponovno ne sinkronizirate iCloud."
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Az eszköz összes mappája csak helyi lesz, és az app iCloudban tárolt összes adata törlődik. Az eszközön lévő elemek és fájlok megmaradnak. A többi eszközöd megtartja a helyi adatait, de ha még szinkronizálnak, újra feltölthetik mappáikat az iCloudba."
+            "value" : "Az eszköz összes mappája csak helyi lesz, és az app iCloudban tárolt összes adata törlődik. Az eszközön lévő elemek és fájlok megmaradnak. A többi eszközöd megtartja a helyi adatait, de ha még szinkronizálnak, újra feltölthetik mappáikat az iCloudba. Ez az eszköz semmit sem kap az iCloudból, amíg nem szinkronizálsz rajta egy mappát, vagy nem szinkronizálod újra az iCloudot."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Semua folder di perangkat ini menjadi lokal saja dan semua data app yang disimpan di iCloud akan dihapus. Item dan file di perangkat ini tetap disimpan. Perangkat Anda yang lain tetap menyimpan data lokalnya, tetapi jika masih menyinkronkan, perangkat tersebut dapat mengunggah foldernya lagi ke iCloud."
+            "value" : "Semua folder di perangkat ini menjadi lokal saja dan semua data app yang disimpan di iCloud akan dihapus. Item dan file di perangkat ini tetap disimpan. Perangkat Anda yang lain tetap menyimpan data lokalnya, tetapi jika masih menyinkronkan, perangkat tersebut dapat mengunggah foldernya lagi ke iCloud. Perangkat ini tidak akan menerima apa pun dari iCloud hingga Anda menyinkronkan folder atau menyinkronkan ulang iCloud di perangkat ini."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tutte le cartelle su questo dispositivo diventano solo locali e tutti i dati dell'app archiviati su iCloud vengono eliminati. Gli elementi e i file su questo dispositivo vengono conservati. Gli altri tuoi dispositivi mantengono i loro dati locali, ma se sincronizzano ancora potrebbero caricare di nuovo le loro cartelle su iCloud."
+            "value" : "Tutte le cartelle su questo dispositivo diventano solo locali e tutti i dati dell'app archiviati su iCloud vengono eliminati. Gli elementi e i file su questo dispositivo vengono conservati. Gli altri tuoi dispositivi mantengono i loro dati locali, ma se sincronizzano ancora potrebbero caricare di nuovo le loro cartelle su iCloud. Questo dispositivo non riceverà nulla da iCloud finché non sincronizzi una cartella o risincronizzi iCloud su di esso."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "このデバイスのすべてのフォルダがローカルのみになり、iCloudに保存されているアプリのデータはすべて削除されます。このデバイス上の項目とファイルは保持されます。他のデバイスはローカルデータを保持しますが、まだ同期している場合はフォルダを再びiCloudにアップロードすることがあります。"
+            "value" : "このデバイスのすべてのフォルダがローカルのみになり、iCloudに保存されているアプリのデータはすべて削除されます。このデバイス上の項目とファイルは保持されます。他のデバイスはローカルデータを保持しますが、まだ同期している場合はフォルダを再びiCloudにアップロードすることがあります。このデバイスでフォルダを同期するかiCloudを再同期するまで、iCloudから何も受信しません。"
           }
         },
         "kn" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ಈ ಸಾಧನದಲ್ಲಿನ ಎಲ್ಲಾ ಫೋಲ್ಡರ್‌ಗಳು ಸ್ಥಳೀಯ ಮಾತ್ರವಾಗುತ್ತವೆ ಮತ್ತು iCloud ನಲ್ಲಿ ಸಂಗ್ರಹಿಸಲಾದ ಆ್ಯಪ್‌ನ ಎಲ್ಲಾ ಡೇಟಾವನ್ನು ಅಳಿಸಲಾಗುತ್ತದೆ. ಈ ಸಾಧನದಲ್ಲಿನ ಐಟಂಗಳು ಮತ್ತು ಫೈಲ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗುತ್ತದೆ. ನಿಮ್ಮ ಇತರ ಸಾಧನಗಳು ತಮ್ಮ ಸ್ಥಳೀಯ ಡೇಟಾವನ್ನು ಉಳಿಸಿಕೊಳ್ಳುತ್ತವೆ, ಆದರೆ ಅವು ಇನ್ನೂ ಸಿಂಕ್ ಮಾಡುತ್ತಿದ್ದರೆ, ತಮ್ಮ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಮತ್ತೆ iCloud ಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಬಹುದು."
+            "value" : "ಈ ಸಾಧನದಲ್ಲಿನ ಎಲ್ಲಾ ಫೋಲ್ಡರ್‌ಗಳು ಸ್ಥಳೀಯ ಮಾತ್ರವಾಗುತ್ತವೆ ಮತ್ತು iCloud ನಲ್ಲಿ ಸಂಗ್ರಹಿಸಲಾದ ಆ್ಯಪ್‌ನ ಎಲ್ಲಾ ಡೇಟಾವನ್ನು ಅಳಿಸಲಾಗುತ್ತದೆ. ಈ ಸಾಧನದಲ್ಲಿನ ಐಟಂಗಳು ಮತ್ತು ಫೈಲ್‌ಗಳನ್ನು ಉಳಿಸಲಾಗುತ್ತದೆ. ನಿಮ್ಮ ಇತರ ಸಾಧನಗಳು ತಮ್ಮ ಸ್ಥಳೀಯ ಡೇಟಾವನ್ನು ಉಳಿಸಿಕೊಳ್ಳುತ್ತವೆ, ಆದರೆ ಅವು ಇನ್ನೂ ಸಿಂಕ್ ಮಾಡುತ್ತಿದ್ದರೆ, ತಮ್ಮ ಫೋಲ್ಡರ್‌ಗಳನ್ನು ಮತ್ತೆ iCloud ಗೆ ಅಪ್‌ಲೋಡ್ ಮಾಡಬಹುದು. ಈ ಸಾಧನದಲ್ಲಿ ನೀವು ಫೋಲ್ಡರ್ ಸಿಂಕ್ ಮಾಡುವವರೆಗೆ ಅಥವಾ iCloud ಅನ್ನು ಮರುಸಿಂಕ್ ಮಾಡುವವರೆಗೆ ಇದು iCloud ನಿಂದ ಏನನ್ನೂ ಸ್ವೀಕರಿಸುವುದಿಲ್ಲ."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 기기의 모든 폴더가 로컬 전용이 되고 iCloud에 저장된 앱 데이터가 모두 삭제됩니다. 이 기기의 항목과 파일은 유지됩니다. 다른 기기는 로컬 데이터를 유지하지만, 아직 동기화 중이라면 폴더를 다시 iCloud에 업로드할 수 있습니다."
+            "value" : "이 기기의 모든 폴더가 로컬 전용이 되고 iCloud에 저장된 앱 데이터가 모두 삭제됩니다. 이 기기의 항목과 파일은 유지됩니다. 다른 기기는 로컬 데이터를 유지하지만, 아직 동기화 중이라면 폴더를 다시 iCloud에 업로드할 수 있습니다. 이 기기에서 폴더를 동기화하거나 iCloud를 다시 동기화할 때까지 iCloud에서 아무것도 받지 않습니다."
           }
         },
         "ml" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ഈ ഉപകരണത്തിലെ എല്ലാ ഫോൾഡറുകളും ലോക്കൽ മാത്രമാകും, iCloud-ൽ സംഭരിച്ച ആപ്പിന്റെ എല്ലാ ഡാറ്റയും ഇല്ലാതാക്കും. ഈ ഉപകരണത്തിലെ ഇനങ്ങളും ഫയലുകളും നിലനിർത്തും. നിങ്ങളുടെ മറ്റ് ഉപകരണങ്ങൾ അവയുടെ ലോക്കൽ ഡാറ്റ നിലനിർത്തും, എന്നാൽ അവ ഇപ്പോഴും സിങ്ക് ചെയ്യുന്നുണ്ടെങ്കിൽ, അവയുടെ ഫോൾഡറുകൾ വീണ്ടും iCloud-ലേക്ക് അപ്‌ലോഡ് ചെയ്തേക്കാം."
+            "value" : "ഈ ഉപകരണത്തിലെ എല്ലാ ഫോൾഡറുകളും ലോക്കൽ മാത്രമാകും, iCloud-ൽ സംഭരിച്ച ആപ്പിന്റെ എല്ലാ ഡാറ്റയും ഇല്ലാതാക്കും. ഈ ഉപകരണത്തിലെ ഇനങ്ങളും ഫയലുകളും നിലനിർത്തും. നിങ്ങളുടെ മറ്റ് ഉപകരണങ്ങൾ അവയുടെ ലോക്കൽ ഡാറ്റ നിലനിർത്തും, എന്നാൽ അവ ഇപ്പോഴും സിങ്ക് ചെയ്യുന്നുണ്ടെങ്കിൽ, അവയുടെ ഫോൾഡറുകൾ വീണ്ടും iCloud-ലേക്ക് അപ്‌ലോഡ് ചെയ്തേക്കാം. ഈ ഉപകരണത്തിൽ ഒരു ഫോൾഡർ സിങ്ക് ചെയ്യുകയോ iCloud വീണ്ടും സിങ്ക് ചെയ്യുകയോ ചെയ്യുന്നതുവരെ ഇതിന് iCloud-ൽ നിന്ന് ഒന്നും ലഭിക്കില്ല."
           }
         },
         "mr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "या डिव्हाइसवरील सर्व फोल्डर फक्त स्थानिक होतील आणि iCloud मध्ये साठवलेला अ‍ॅपचा सर्व डेटा हटवला जाईल. या डिव्हाइसवरील आयटम आणि फाइल्स ठेवल्या जातील. तुमची इतर डिव्हाइस त्यांचा स्थानिक डेटा ठेवतील, पण ती अजूनही सिंक करत असल्यास, ती त्यांचे फोल्डर पुन्हा iCloud वर अपलोड करू शकतात."
+            "value" : "या डिव्हाइसवरील सर्व फोल्डर फक्त स्थानिक होतील आणि iCloud मध्ये साठवलेला अ‍ॅपचा सर्व डेटा हटवला जाईल. या डिव्हाइसवरील आयटम आणि फाइल्स ठेवल्या जातील. तुमची इतर डिव्हाइस त्यांचा स्थानिक डेटा ठेवतील, पण ती अजूनही सिंक करत असल्यास, ती त्यांचे फोल्डर पुन्हा iCloud वर अपलोड करू शकतात. तुम्ही या डिव्हाइसवर फोल्डर सिंक करेपर्यंत किंवा iCloud पुन्हा सिंक करेपर्यंत त्याला iCloud वरून काहीही मिळणार नाही."
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Semua folder pada peranti ini menjadi setempat sahaja dan semua data apl yang disimpan dalam iCloud akan dipadamkan. Item dan fail pada peranti ini dikekalkan. Peranti anda yang lain mengekalkan data setempatnya, tetapi jika masih menyelaras, peranti itu mungkin memuat naik foldernya ke iCloud semula."
+            "value" : "Semua folder pada peranti ini menjadi setempat sahaja dan semua data apl yang disimpan dalam iCloud akan dipadamkan. Item dan fail pada peranti ini dikekalkan. Peranti anda yang lain mengekalkan data setempatnya, tetapi jika masih menyelaras, peranti itu mungkin memuat naik foldernya ke iCloud semula. Peranti ini tidak akan menerima apa-apa daripada iCloud sehingga anda menyelaraskan folder atau menyelaraskan semula iCloud padanya."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle mapper på denne enheten blir bare lokale, og alle appens data lagret i iCloud slettes. Objekter og filer på denne enheten beholdes. De andre enhetene dine beholder sine lokale data, men hvis de fortsatt synkroniserer, kan de laste opp mappene sine til iCloud igjen."
+            "value" : "Alle mapper på denne enheten blir bare lokale, og alle appens data lagret i iCloud slettes. Objekter og filer på denne enheten beholdes. De andre enhetene dine beholder sine lokale data, men hvis de fortsatt synkroniserer, kan de laste opp mappene sine til iCloud igjen. Denne enheten mottar ingenting fra iCloud før du synkroniserer en mappe eller synkroniserer iCloud på nytt på den."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alle mappen op dit apparaat worden alleen lokaal en alle gegevens van de app in iCloud worden verwijderd. Onderdelen en bestanden op dit apparaat blijven behouden. Je andere apparaten behouden hun lokale gegevens, maar als ze nog synchroniseren, kunnen ze hun mappen opnieuw naar iCloud uploaden."
+            "value" : "Alle mappen op dit apparaat worden alleen lokaal en alle gegevens van de app in iCloud worden verwijderd. Onderdelen en bestanden op dit apparaat blijven behouden. Je andere apparaten behouden hun lokale gegevens, maar als ze nog synchroniseren, kunnen ze hun mappen opnieuw naar iCloud uploaden. Dit apparaat ontvangt niets van iCloud totdat je er een map synchroniseert of iCloud opnieuw synchroniseert."
           }
         },
         "or" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ଏହି ଡିଭାଇସର ସମସ୍ତ ଫୋଲ୍ଡର କେବଳ ସ୍ଥାନୀୟ ହୋଇଯିବ ଏବଂ iCloud ରେ ସଂରକ୍ଷିତ ଆପର ସମସ୍ତ ଡାଟା ଡିଲିଟ୍ ହେବ। ଏହି ଡିଭାଇସର ଆଇଟମ ଓ ଫାଇଲ ରଖାଯିବ। ଆପଣଙ୍କ ଅନ୍ୟ ଡିଭାଇସଗୁଡ଼ିକ ସେମାନଙ୍କ ସ୍ଥାନୀୟ ଡାଟା ରଖିବେ, କିନ୍ତୁ ଯଦି ସେମାନେ ଏବେ ବି ସିଙ୍କ କରୁଛନ୍ତି, ତେବେ ସେମାନଙ୍କ ଫୋଲ୍ଡର ପୁଣି iCloud କୁ ଅପଲୋଡ୍ କରିପାରନ୍ତି।"
+            "value" : "ଏହି ଡିଭାଇସର ସମସ୍ତ ଫୋଲ୍ଡର କେବଳ ସ୍ଥାନୀୟ ହୋଇଯିବ ଏବଂ iCloud ରେ ସଂରକ୍ଷିତ ଆପର ସମସ୍ତ ଡାଟା ଡିଲିଟ୍ ହେବ। ଏହି ଡିଭାଇସର ଆଇଟମ ଓ ଫାଇଲ ରଖାଯିବ। ଆପଣଙ୍କ ଅନ୍ୟ ଡିଭାଇସଗୁଡ଼ିକ ସେମାନଙ୍କ ସ୍ଥାନୀୟ ଡାଟା ରଖିବେ, କିନ୍ତୁ ଯଦି ସେମାନେ ଏବେ ବି ସିଙ୍କ କରୁଛନ୍ତି, ତେବେ ସେମାନଙ୍କ ଫୋଲ୍ଡର ପୁଣି iCloud କୁ ଅପଲୋଡ୍ କରିପାରନ୍ତି। ଆପଣ ଏହି ଡିଭାଇସରେ ଏକ ଫୋଲ୍ଡର ସିଙ୍କ କିମ୍ବା iCloud ପୁଣି ସିଙ୍କ ନକରିବା ପର୍ଯ୍ୟନ୍ତ ଏହା iCloud ରୁ କିଛି ପାଇବ ନାହିଁ।"
           }
         },
         "pa" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ਇਸ ਡਿਵਾਈਸ ਦੇ ਸਾਰੇ ਫੋਲਡਰ ਸਿਰਫ਼ ਲੋਕਲ ਹੋ ਜਾਣਗੇ ਅਤੇ iCloud ਵਿੱਚ ਸਟੋਰ ਕੀਤਾ ਐਪ ਦਾ ਸਾਰਾ ਡਾਟਾ ਮਿਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ। ਇਸ ਡਿਵਾਈਸ ਦੀਆਂ ਆਈਟਮਾਂ ਅਤੇ ਫ਼ਾਈਲਾਂ ਰੱਖੀਆਂ ਜਾਣਗੀਆਂ। ਤੁਹਾਡੀਆਂ ਹੋਰ ਡਿਵਾਈਸਾਂ ਆਪਣਾ ਲੋਕਲ ਡਾਟਾ ਰੱਖਣਗੀਆਂ, ਪਰ ਜੇ ਉਹ ਅਜੇ ਵੀ ਸਿੰਕ ਕਰ ਰਹੀਆਂ ਹਨ, ਤਾਂ ਉਹ ਆਪਣੇ ਫੋਲਡਰ ਮੁੜ iCloud 'ਤੇ ਅੱਪਲੋਡ ਕਰ ਸਕਦੀਆਂ ਹਨ।"
+            "value" : "ਇਸ ਡਿਵਾਈਸ ਦੇ ਸਾਰੇ ਫੋਲਡਰ ਸਿਰਫ਼ ਲੋਕਲ ਹੋ ਜਾਣਗੇ ਅਤੇ iCloud ਵਿੱਚ ਸਟੋਰ ਕੀਤਾ ਐਪ ਦਾ ਸਾਰਾ ਡਾਟਾ ਮਿਟਾ ਦਿੱਤਾ ਜਾਵੇਗਾ। ਇਸ ਡਿਵਾਈਸ ਦੀਆਂ ਆਈਟਮਾਂ ਅਤੇ ਫ਼ਾਈਲਾਂ ਰੱਖੀਆਂ ਜਾਣਗੀਆਂ। ਤੁਹਾਡੀਆਂ ਹੋਰ ਡਿਵਾਈਸਾਂ ਆਪਣਾ ਲੋਕਲ ਡਾਟਾ ਰੱਖਣਗੀਆਂ, ਪਰ ਜੇ ਉਹ ਅਜੇ ਵੀ ਸਿੰਕ ਕਰ ਰਹੀਆਂ ਹਨ, ਤਾਂ ਉਹ ਆਪਣੇ ਫੋਲਡਰ ਮੁੜ iCloud 'ਤੇ ਅੱਪਲੋਡ ਕਰ ਸਕਦੀਆਂ ਹਨ। ਜਦੋਂ ਤੱਕ ਤੁਸੀਂ ਇਸ ਡਿਵਾਈਸ 'ਤੇ ਕੋਈ ਫੋਲਡਰ ਸਿੰਕ ਜਾਂ iCloud ਮੁੜ ਸਿੰਕ ਨਹੀਂ ਕਰਦੇ, ਇਸ ਨੂੰ iCloud ਤੋਂ ਕੁਝ ਨਹੀਂ ਮਿਲੇਗਾ।"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wszystkie foldery na tym urządzeniu staną się tylko lokalne, a wszystkie dane aplikacji przechowywane w iCloud zostaną usunięte. Elementy i pliki na tym urządzeniu zostaną zachowane. Twoje pozostałe urządzenia zachowają swoje dane lokalne, ale jeśli nadal synchronizują, mogą ponownie przesłać swoje foldery do iCloud."
+            "value" : "Wszystkie foldery na tym urządzeniu staną się tylko lokalne, a wszystkie dane aplikacji przechowywane w iCloud zostaną usunięte. Elementy i pliki na tym urządzeniu zostaną zachowane. Twoje pozostałe urządzenia zachowają swoje dane lokalne, ale jeśli nadal synchronizują, mogą ponownie przesłać swoje foldery do iCloud. To urządzenie nie będzie niczego odbierać z iCloud, dopóki nie zsynchronizujesz na nim folderu lub ponownie nie zsynchronizujesz iCloud."
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todas as pastas deste dispositivo passam a ser apenas locais e todos os dados da app armazenados no iCloud são apagados. Os itens e ficheiros deste dispositivo são mantidos. Os seus outros dispositivos mantêm os dados locais, mas, se ainda sincronizarem, podem voltar a carregar as respetivas pastas para o iCloud."
+            "value" : "Todas as pastas deste dispositivo passam a ser apenas locais e todos os dados da app armazenados no iCloud são apagados. Os itens e ficheiros deste dispositivo são mantidos. Os seus outros dispositivos mantêm os dados locais, mas, se ainda sincronizarem, podem voltar a carregar as respetivas pastas para o iCloud. Este dispositivo não receberá nada do iCloud até sincronizar uma pasta ou voltar a sincronizar o iCloud nele."
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toate dosarele de pe acest dispozitiv devin doar locale și toate datele aplicației stocate în iCloud sunt șterse. Elementele și fișierele de pe acest dispozitiv sunt păstrate. Celelalte dispozitive își păstrează datele locale, dar dacă încă sincronizează, își pot încărca din nou dosarele în iCloud."
+            "value" : "Toate dosarele de pe acest dispozitiv devin doar locale și toate datele aplicației stocate în iCloud sunt șterse. Elementele și fișierele de pe acest dispozitiv sunt păstrate. Celelalte dispozitive își păstrează datele locale, dar dacă încă sincronizează, își pot încărca din nou dosarele în iCloud. Acest dispozitiv nu va primi nimic din iCloud până când nu sincronizezi un dosar sau resincronizezi iCloud pe el."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Все папки на этом устройстве станут только локальными, а все данные приложения в iCloud будут удалены. Элементы и файлы на этом устройстве сохранятся. Другие ваши устройства сохранят свои локальные данные, но если они всё ещё синхронизируются, они могут снова загрузить свои папки в iCloud."
+            "value" : "Все папки на этом устройстве станут только локальными, а все данные приложения в iCloud будут удалены. Элементы и файлы на этом устройстве сохранятся. Другие ваши устройства сохранят свои локальные данные, но если они всё ещё синхронизируются, они могут снова загрузить свои папки в iCloud. Это устройство ничего не будет получать из iCloud, пока вы не синхронизируете на нём папку или не выполните повторную синхронизацию iCloud."
           }
         },
         "sk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Všetky priečinky v tomto zariadení budú iba lokálne a všetky dáta aplikácie uložené v iCloude budú vymazané. Položky a súbory v tomto zariadení zostanú zachované. Vaše ostatné zariadenia si ponechajú svoje lokálne dáta, ale ak stále synchronizujú, môžu svoje priečinky znova nahrať do iCloudu."
+            "value" : "Všetky priečinky v tomto zariadení budú iba lokálne a všetky dáta aplikácie uložené v iCloude budú vymazané. Položky a súbory v tomto zariadení zostanú zachované. Vaše ostatné zariadenia si ponechajú svoje lokálne dáta, ale ak stále synchronizujú, môžu svoje priečinky znova nahrať do iCloudu. Toto zariadenie nebude z iCloudu nič prijímať, kým v ňom nezačnete synchronizovať priečinok alebo znova nesynchronizujete iCloud."
           }
         },
         "sl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vse mape v tej napravi postanejo samo lokalne, vsi podatki aplikacije, shranjeni v iCloudu, pa bodo izbrisani. Elementi in datoteke v tej napravi se ohranijo. Vaše druge naprave ohranijo svoje lokalne podatke, a če še sinhronizirajo, lahko svoje mape znova naložijo v iCloud."
+            "value" : "Vse mape v tej napravi postanejo samo lokalne, vsi podatki aplikacije, shranjeni v iCloudu, pa bodo izbrisani. Elementi in datoteke v tej napravi se ohranijo. Vaše druge naprave ohranijo svoje lokalne podatke, a če še sinhronizirajo, lahko svoje mape znova naložijo v iCloud. Ta naprava ne bo prejemala ničesar iz iClouda, dokler v njej ne sinhronizirate mape ali znova ne sinhronizirate iClouda."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alla mappar på den här enheten blir endast lokala och alla appens data som lagras i iCloud raderas. Objekt och filer på den här enheten behålls. Dina andra enheter behåller sina lokala data, men om de fortfarande synkroniserar kan de ladda upp sina mappar till iCloud igen."
+            "value" : "Alla mappar på den här enheten blir endast lokala och alla appens data som lagras i iCloud raderas. Objekt och filer på den här enheten behålls. Dina andra enheter behåller sina lokala data, men om de fortfarande synkroniserar kan de ladda upp sina mappar till iCloud igen. Den här enheten tar inte emot något från iCloud förrän du synkroniserar en mapp eller synkroniserar om iCloud på den."
           }
         },
         "ta" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "இந்தச் சாதனத்தில் உள்ள எல்லா கோப்புறைகளும் உள்ளூர் மட்டுமாக மாறும், iCloud இல் சேமிக்கப்பட்ட ஆப்ஸின் எல்லா தரவும் நீக்கப்படும். இந்தச் சாதனத்தில் உள்ள உருப்படிகளும் கோப்புகளும் வைக்கப்படும். உங்கள் பிற சாதனங்கள் அவற்றின் உள்ளூர் தரவை வைத்திருக்கும், ஆனால் அவை இன்னும் ஒத்திசைத்தால், அவற்றின் கோப்புறைகளை மீண்டும் iCloud இல் பதிவேற்றக்கூடும்."
+            "value" : "இந்தச் சாதனத்தில் உள்ள எல்லா கோப்புறைகளும் உள்ளூர் மட்டுமாக மாறும், iCloud இல் சேமிக்கப்பட்ட ஆப்ஸின் எல்லா தரவும் நீக்கப்படும். இந்தச் சாதனத்தில் உள்ள உருப்படிகளும் கோப்புகளும் வைக்கப்படும். உங்கள் பிற சாதனங்கள் அவற்றின் உள்ளூர் தரவை வைத்திருக்கும், ஆனால் அவை இன்னும் ஒத்திசைத்தால், அவற்றின் கோப்புறைகளை மீண்டும் iCloud இல் பதிவேற்றக்கூடும். இந்தச் சாதனத்தில் ஒரு கோப்புறையை ஒத்திசைக்கும் வரை அல்லது iCloud ஐ மீண்டும் ஒத்திசைக்கும் வரை இது iCloud இலிருந்து எதையும் பெறாது."
           }
         },
         "te" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ఈ పరికరంలోని అన్ని ఫోల్డర్‌లు స్థానికం మాత్రమే అవుతాయి మరియు iCloudలో నిల్వ చేసిన యాప్ డేటా అంతా తొలగించబడుతుంది. ఈ పరికరంలోని అంశాలు మరియు ఫైల్‌లు ఉంచబడతాయి. మీ ఇతర పరికరాలు వాటి స్థానిక డేటాను ఉంచుకుంటాయి, కానీ అవి ఇంకా సింక్ చేస్తుంటే, తమ ఫోల్డర్‌లను మళ్లీ iCloudకి అప్‌లోడ్ చేయవచ్చు."
+            "value" : "ఈ పరికరంలోని అన్ని ఫోల్డర్‌లు స్థానికం మాత్రమే అవుతాయి మరియు iCloudలో నిల్వ చేసిన యాప్ డేటా అంతా తొలగించబడుతుంది. ఈ పరికరంలోని అంశాలు మరియు ఫైల్‌లు ఉంచబడతాయి. మీ ఇతర పరికరాలు వాటి స్థానిక డేటాను ఉంచుకుంటాయి, కానీ అవి ఇంకా సింక్ చేస్తుంటే, తమ ఫోల్డర్‌లను మళ్లీ iCloudకి అప్‌లోడ్ చేయవచ్చు. మీరు ఈ పరికరంలో ఫోల్డర్‌ను సింక్ చేసే వరకు లేదా iCloudను మళ్లీ సింక్ చేసే వరకు ఇది iCloud నుండి ఏమీ స్వీకరించదు."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "โฟลเดอร์ทั้งหมดในอุปกรณ์นี้จะกลายเป็นแบบภายในเครื่องเท่านั้น และข้อมูลทั้งหมดของแอปที่จัดเก็บใน iCloud จะถูกลบ รายการและไฟล์ในอุปกรณ์นี้จะยังคงอยู่ อุปกรณ์อื่นของคุณจะเก็บข้อมูลภายในเครื่องไว้ แต่หากยังซิงค์อยู่ อาจอัปโหลดโฟลเดอร์ของตนไปยัง iCloud อีกครั้ง"
+            "value" : "โฟลเดอร์ทั้งหมดในอุปกรณ์นี้จะกลายเป็นแบบภายในเครื่องเท่านั้น และข้อมูลทั้งหมดของแอปที่จัดเก็บใน iCloud จะถูกลบ รายการและไฟล์ในอุปกรณ์นี้จะยังคงอยู่ อุปกรณ์อื่นของคุณจะเก็บข้อมูลภายในเครื่องไว้ แต่หากยังซิงค์อยู่ อาจอัปโหลดโฟลเดอร์ของตนไปยัง iCloud อีกครั้ง อุปกรณ์นี้จะไม่ได้รับสิ่งใดจาก iCloud จนกว่าคุณจะซิงค์โฟลเดอร์หรือซิงค์ iCloud ใหม่บนอุปกรณ์นี้"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu cihazdaki tüm klasörler yalnızca yerel olur ve uygulamanın iCloud'da depolanan tüm verileri silinir. Bu cihazdaki öğeler ve dosyalar korunur. Diğer cihazlarınız yerel verilerini korur, ancak hâlâ eşitleme yapıyorlarsa klasörlerini yeniden iCloud'a yükleyebilirler."
+            "value" : "Bu cihazdaki tüm klasörler yalnızca yerel olur ve uygulamanın iCloud'da depolanan tüm verileri silinir. Bu cihazdaki öğeler ve dosyalar korunur. Diğer cihazlarınız yerel verilerini korur, ancak hâlâ eşitleme yapıyorlarsa klasörlerini yeniden iCloud'a yükleyebilirler. Bu cihazda bir klasörü eşitleyene veya iCloud'u yeniden eşitleyene kadar cihaz iCloud'dan hiçbir şey almaz."
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Усі папки на цьому пристрої стануть лише локальними, а всі дані програми в iCloud буде видалено. Елементи й файли на цьому пристрої збережуться. Інші ваші пристрої збережуть свої локальні дані, але якщо вони досі синхронізуються, то можуть знову завантажити свої папки в iCloud."
+            "value" : "Усі папки на цьому пристрої стануть лише локальними, а всі дані програми в iCloud буде видалено. Елементи й файли на цьому пристрої збережуться. Інші ваші пристрої збережуть свої локальні дані, але якщо вони досі синхронізуються, то можуть знову завантажити свої папки в iCloud. Цей пристрій нічого не отримуватиме з iCloud, доки ви не синхронізуєте на ньому папку або не повторите синхронізацію iCloud."
           }
         },
         "ur" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "اس ڈیوائس کے تمام فولڈرز صرف مقامی ہو جائیں گے اور iCloud میں محفوظ ایپ کا تمام ڈیٹا حذف کر دیا جائے گا۔ اس ڈیوائس کے آئٹمز اور فائلیں رکھی جائیں گی۔ آپ کی دیگر ڈیوائسز اپنا مقامی ڈیٹا رکھیں گی، لیکن اگر وہ اب بھی سنک کر رہی ہیں تو وہ اپنے فولڈرز دوبارہ iCloud پر اپ لوڈ کر سکتی ہیں۔"
+            "value" : "اس ڈیوائس کے تمام فولڈرز صرف مقامی ہو جائیں گے اور iCloud میں محفوظ ایپ کا تمام ڈیٹا حذف کر دیا جائے گا۔ اس ڈیوائس کے آئٹمز اور فائلیں رکھی جائیں گی۔ آپ کی دیگر ڈیوائسز اپنا مقامی ڈیٹا رکھیں گی، لیکن اگر وہ اب بھی سنک کر رہی ہیں تو وہ اپنے فولڈرز دوبارہ iCloud پر اپ لوڈ کر سکتی ہیں۔ جب تک آپ اس ڈیوائس پر کوئی فولڈر سنک یا iCloud دوبارہ سنک نہیں کرتے، اسے iCloud سے کچھ موصول نہیں ہوگا۔"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tất cả thư mục trên thiết bị này sẽ chỉ còn cục bộ và toàn bộ dữ liệu của ứng dụng lưu trên iCloud sẽ bị xóa. Các mục và tệp trên thiết bị này được giữ lại. Các thiết bị khác của bạn vẫn giữ dữ liệu cục bộ, nhưng nếu vẫn đồng bộ, chúng có thể tải thư mục của mình lên iCloud lần nữa."
+            "value" : "Tất cả thư mục trên thiết bị này sẽ chỉ còn cục bộ và toàn bộ dữ liệu của ứng dụng lưu trên iCloud sẽ bị xóa. Các mục và tệp trên thiết bị này được giữ lại. Các thiết bị khác của bạn vẫn giữ dữ liệu cục bộ, nhưng nếu vẫn đồng bộ, chúng có thể tải thư mục của mình lên iCloud lần nữa. Thiết bị này sẽ không nhận gì từ iCloud cho đến khi bạn đồng bộ một thư mục hoặc đồng bộ lại iCloud trên thiết bị."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此设备上的所有文件夹将变为仅本地，存储在 iCloud 中的所有 App 数据将被删除。此设备上的项目和文件会保留。你的其他设备会保留其本地数据，但如果它们仍在同步，可能会再次将其文件夹上传到 iCloud。"
+            "value" : "此设备上的所有文件夹将变为仅本地，存储在 iCloud 中的所有 App 数据将被删除。此设备上的项目和文件会保留。你的其他设备会保留其本地数据，但如果它们仍在同步，可能会再次将其文件夹上传到 iCloud。在此设备上同步文件夹或重新同步 iCloud 之前，它不会从 iCloud 接收任何内容。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此裝置上的所有資料夾將變為僅限本機，儲存在 iCloud 中的所有 App 資料將被刪除。此裝置上的項目和檔案會保留。你的其他裝置會保留其本機資料，但若仍在同步，可能會再次將其資料夾上傳到 iCloud。"
+            "value" : "此裝置上的所有資料夾將變為僅限本機，儲存在 iCloud 中的所有 App 資料將被刪除。此裝置上的項目和檔案會保留。你的其他裝置會保留其本機資料，但若仍在同步，可能會再次將其資料夾上傳到 iCloud。在此裝置上同步資料夾或重新同步 iCloud 之前，它不會從 iCloud 接收任何內容。"
           }
         }
       }
@@ -23360,6 +23062,306 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "圖示儲存成功！"
+          }
+        }
+      }
+    },
+    "In progress…" : {
+      "comment" : "Subtitle of the start popup of a long action (the title is the action name).",
+      "extractionState" : "stale",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قيد التنفيذ…"
+          }
+        },
+        "bn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "চলছে…"
+          }
+        },
+        "ca" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En curs…"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Probíhá…"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "I gang…"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wird ausgeführt …"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Σε εξέλιξη…"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In progress…"
+          }
+        },
+        "en-AU" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In progress…"
+          }
+        },
+        "en-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In progress…"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In progress…"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En curso…"
+          }
+        },
+        "es-MX" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En curso…"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Käynnissä…"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En cours…"
+          }
+        },
+        "fr-CA" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En cours…"
+          }
+        },
+        "gu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ચાલુ છે…"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בתהליך…"
+          }
+        },
+        "hi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "जारी है…"
+          }
+        },
+        "hr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "U tijeku…"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Folyamatban…"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sedang berlangsung…"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "In corso…"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "実行中…"
+          }
+        },
+        "kn" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ಪ್ರಗತಿಯಲ್ಲಿದೆ…"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "진행 중…"
+          }
+        },
+        "ml" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "പുരോഗമിക്കുന്നു…"
+          }
+        },
+        "mr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "सुरू आहे…"
+          }
+        },
+        "ms" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sedang berjalan…"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pågår …"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bezig…"
+          }
+        },
+        "or" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ଚାଲିଛି…"
+          }
+        },
+        "pa" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ਜਾਰੀ ਹੈ…"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "W toku…"
+          }
+        },
+        "pt" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Em curso…"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "În curs…"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выполняется…"
+          }
+        },
+        "sk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prebieha…"
+          }
+        },
+        "sl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "V teku …"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pågår …"
+          }
+        },
+        "ta" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "நடைபெறுகிறது…"
+          }
+        },
+        "te" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "జరుగుతోంది…"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "กำลังดำเนินการ…"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Devam ediyor…"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Виконується…"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "جاری ہے…"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đang thực hiện…"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "正在进行…"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "進行中…"
           }
         }
       }
