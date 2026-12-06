@@ -324,6 +324,14 @@ enum StoreKeys {
 /// drag-to-reorder de la sidebar. `iCloudSynced` est false par défaut :
 /// un dossier reste local-only tant que l'utilisateur ne demande pas
 /// explicitement la sync via le menu contextuel.
+/// Action longue en cours, affichée dans le panneau du bas.
+struct RunningAction: Identifiable {
+    let id: UUID
+    let title: LocalizedStringKey
+    let icon: String
+    let startedAt: Date
+}
+
 struct Folder: Codable, Hashable, Identifiable {
     var name: String
     var iCloudSynced: Bool
@@ -375,6 +383,7 @@ struct ContentView: View {
     /// déclencher `CloudSync.resyncReconcile()`, qui peut écrire et
     /// supprimer dans iCloud.
     @State private var showResyncConfirm = false
+    @State private var showDisableSyncConfirm = false
     /// État du bouton diagnostic « Inventory iCloud » : grisé pendant
     /// l'exécution (full-fetch zone, peut prendre quelques secondes).
     @State private var isInventoryingCloud = false
@@ -413,6 +422,13 @@ struct ContentView: View {
     /// Incrémenté à chaque affichage : le masquage différé ne cache
     /// l'overlay que s'il n'a pas été réaffiché entre-temps.
     @State private var refreshAnnouncementToken: Int = 0
+    /// Actions longues en cours (popup de début affiché, popup de fin
+    /// pas encore) : listées dans le panneau du bas, plus récente en
+    /// premier.
+    @State private var runningActions: [RunningAction] = []
+    /// Entrée du panneau pour le refresh des aperçus / dates URL en
+    /// cours (menu ou pull-to-refresh).
+    @State private var refreshActionID: UUID? = nil
     /// Surveille la fin d'un refresh des aperçus / dates URL pour
     /// réafficher l'overlay avec « Refresh complete » (cf.
     /// `watchRefreshCompletion`).
@@ -444,6 +460,7 @@ struct ContentView: View {
     @State private var showNewFolderAlert = false
     @State private var newFolderName = ""
     @State private var folderToDelete: String? = nil
+    @State private var folderToStopSync: String? = nil
 
     @State private var fetchingDateIDs: Set<String> = []
     @State private var refreshTask: Task<Void, Never>? = nil
@@ -686,6 +703,14 @@ struct ContentView: View {
             NavigationStack {
                 detail
             }
+            // iPad : panneau en bas du contenu du dossier.
+            .overlay(alignment: .bottom) {
+                if hSizeClass != .compact { runningActionsPanel }
+            }
+        }
+        // iPhone : panneau en bas de l'écran (quel que soit l'écran).
+        .overlay(alignment: .bottom) {
+            if hSizeClass == .compact { runningActionsPanel }
         }
         .preferredColorScheme(colorScheme)
         .fullScreenCover(item: $safariFullScreenURL) { url in
@@ -723,7 +748,11 @@ struct ContentView: View {
                 updateItemNote(id: item.id, to: newNote)
             }
         }
-        .sheet(isPresented: $showDebugLogs) { DebugLogsView() }
+        .sheet(isPresented: $showDebugLogs) {
+            // Overlay répété dans la feuille : les popups de début/fin
+            // d'« Inventory iCloud » s'affichent au-dessus des logs.
+            DebugLogsView().overlay(alignment: .top) { refreshOverlay }
+        }
         .fullScreenCover(isPresented: $showPreviewsSheet) {
             PreviewsSheet(items: currentItems) { selected in
                 showPreviewsSheet = false
@@ -759,6 +788,22 @@ struct ContentView: View {
             Button("Cancel", role: .cancel) { }
         } message: { _ in
             Text("Deleting this folder also deletes every item it contains.")
+        }
+        // Confirmation de « Stop iCloud sync » sur un folder : explique
+        // l'effet (copie iCloud supprimée, copies locales conservées
+        // partout) et permet d'annuler.
+        .alert(
+            "Stop iCloud sync — confirm",
+            isPresented: Binding(
+                get: { folderToStopSync != nil },
+                set: { if !$0 { folderToStopSync = nil } }
+            ),
+            presenting: folderToStopSync
+        ) { name in
+            Button("Cancel", role: .cancel) { }
+            Button("Stop iCloud sync", role: .destructive) { stopICloudSync(forFolder: name) }
+        } message: { _ in
+            Text("Stop iCloud sync — body")
         }
         .onAppear {
             loadFolders()
@@ -963,6 +1008,18 @@ struct ContentView: View {
         } message: {
             Text("Resync iCloud — body")
         }
+        // Confirmation de « Disable iCloud sync » : explique l'effet
+        // (zone iCloud supprimée, folders repassés en local-only) et
+        // permet d'annuler.
+        .alert(
+            "Disable iCloud sync — confirm",
+            isPresented: $showDisableSyncConfirm
+        ) {
+            Button("Cancel", role: .cancel) { }
+            Button("Disable iCloud sync", role: .destructive) { resetICloudSyncState() }
+        } message: {
+            Text("Disable iCloud sync — body")
+        }
         .modifier(PurgeResultAlert(isPresented: $showPurgeResult, message: purgeResultMessage))
         .modifier(BrokenItemsResultAlert(isPresented: $showBrokenResult, message: brokenResultMessage))
         // Alerte (et non confirmationDialog) : présentée en bulle depuis
@@ -988,7 +1045,11 @@ struct ContentView: View {
             Button("Paste all") {
                 let urls = pendingPasteURLs
                 pendingPasteURLs = []
+                let actionID = announceActionStart("Paste URL from clipboard", systemImage: "doc.on.clipboard")
                 insertPastedURLs(urls)
+                // Fin : quand titres, aperçus et dates des URL collées
+                // ont fini d'être récupérés.
+                announceActionEnd(actionID, "Paste URL from clipboard") { !hasAnyActiveRefresh }
             }
         } message: {
             Text("\(pendingPasteURLs.count) URLs were found in the clipboard.")
@@ -1183,9 +1244,9 @@ struct ContentView: View {
                         if folder.name != StoreKeys.defaultFolder {
                             if folder.iCloudSynced {
                                 Button {
-                                    stopICloudSync(forFolder: folder.name)
+                                    folderToStopSync = folder.name
                                 } label: {
-                                    Label("Stop iCloud sync", systemImage: "icloud.slash")
+                                    Label("Stop iCloud sync…", systemImage: "icloud.slash")
                                 }
                             } else {
                                 Button {
@@ -1677,6 +1738,8 @@ struct ContentView: View {
                 let snapSettings = currentBackupSettings()
                 let group = appGroup
                 isBackingUp = true
+                // Début : popup ; fin : la feuille de partage s'ouvre.
+                let actionID = announceActionStart("Backup app data", systemImage: "square.and.arrow.up")
                 Task.detached(priority: .userInitiated) {
                     let url = Self.buildBackupArchive(items: snapItems,
                                                       folderNames: snapFolderNames,
@@ -1684,10 +1747,12 @@ struct ContentView: View {
                                                       appGroup: group)
                     await MainActor.run {
                         isBackingUp = false
-                        if let url {
-                            backupShareURL = url
-                        } else {
-                            importErrorMessage = String(localized: "Backup failed.")
+                        finishAction(actionID) {
+                            if let url {
+                                backupShareURL = url
+                            } else {
+                                importErrorMessage = String(localized: "Backup failed.")
+                            }
                         }
                     }
                 }
@@ -1746,17 +1811,14 @@ struct ContentView: View {
             }
             Divider()
             // Base CloudKit lue par ce binaire (cf.
-            // `CloudSync.environmentInfo`). Toujours affichée en
-            // Development, pour qu'une build de test soit reconnaissable
-            // au premier coup d'œil ; en Production seulement quand les
-            // Debug Logs sont activés (donc invisible pour les
-            // utilisateurs ordinaires).
-            if CloudSync.environmentInfo.environment == .development || debugLogsEnabled {
+            // `CloudSync.environmentInfo`). Affichée uniquement hors
+            // Production : son absence suffit à savoir qu'on est en
+            // Production.
+            if CloudSync.environmentInfo.environment != .production {
                 Label {
                     Text(verbatim: "iCloud: \(CloudSync.environmentInfo.environment.rawValue)")
                 } icon: {
-                    Image(systemName: CloudSync.environmentInfo.environment == .development
-                          ? "hammer" : "icloud")
+                    Image(systemName: "hammer")
                 }
             }
             // « Resync iCloud » : remède utilisateur en cas
@@ -1786,9 +1848,9 @@ struct ContentView: View {
             // juste sous « Resync iCloud ».
             if debugLogsEnabled {
                 Button(role: .destructive) {
-                    resetICloudSyncState()
+                    showDisableSyncConfirm = true
                 } label: {
-                    Label("Disable iCloud sync", systemImage: "icloud.slash.fill")
+                    Label("Disable iCloud sync…", systemImage: "icloud.slash.fill")
                 }
             }
             // Nettoyage des fichiers locaux (binaires + previews) qui ne
@@ -2356,6 +2418,12 @@ struct ContentView: View {
     /// refresh (« Stop refreshing » annule la surveillance).
     private func watchRefreshCompletion() {
         refreshCompletionWatch?.cancel()
+        // Entrée du panneau des tâches en cours (une seule à la fois).
+        if refreshActionID == nil {
+            refreshActionID = announceActionStart("Refresh previews and URL dates",
+                                                  systemImage: "arrow.clockwise",
+                                                  popup: false)
+        }
         refreshCompletionWatch = Task { @MainActor in
             // Laisse l'annonce de départ s'afficher puis disparaître
             // (1,6 s + fondu), et les retry* enregistrer leurs tâches.
@@ -2364,10 +2432,121 @@ struct ContentView: View {
                 try? await Task.sleep(for: .milliseconds(500))
             }
             guard !Task.isCancelled else { return }
+            if let id = refreshActionID {
+                refreshActionID = nil
+                finishAction(id)
+            }
             showRefreshAnnouncement(titleKey: "Refresh complete",
                                     subtitleKey: nil,
                                     systemImage: "checkmark.circle")
             refreshCompletionWatch = nil
+        }
+    }
+
+    // MARK: - Popups de début / fin des actions longues
+
+    /// Durée minimale d'affichage du popup de début avant le popup de
+    /// fin (ou l'alerte de bilan), pour qu'il soit lisible même quand
+    /// l'action est rapide.
+    private static let minStartDisplay: TimeInterval = 1.2
+
+    /// Popup de début d'une action longue (« <action> — In progress… »)
+    /// et ajout de l'action au panneau des tâches en cours. Retourne
+    /// l'identifiant à passer à `finishAction` / `announceActionEnd`.
+    /// `popup: false` : pas de popup (un autre overlay l'a déjà fait).
+    @discardableResult
+    private func announceActionStart(_ title: LocalizedStringKey,
+                                     systemImage: String,
+                                     popup: Bool = true) -> UUID {
+        let action = RunningAction(id: UUID(), title: title, icon: systemImage, startedAt: Date())
+        withAnimation(.spring(duration: 0.3)) {
+            runningActions.append(action)
+        }
+        if popup {
+            showRefreshAnnouncement(titleKey: title,
+                                    subtitleKey: "In progress…",
+                                    systemImage: systemImage)
+        }
+        return action.id
+    }
+
+    /// Fin d'une action : la retire du panneau puis exécute `body`
+    /// (popup de fin, alerte de bilan, feuille de partage…), une fois
+    /// le popup de début resté visible au moins `minStartDisplay`.
+    private func finishAction(_ id: UUID, then body: @escaping () -> Void = {}) {
+        let startedAt = runningActions.first(where: { $0.id == id })?.startedAt ?? .distantPast
+        let delay = max(0, Self.minStartDisplay - Date().timeIntervalSince(startedAt))
+        DispatchQueue.main.asyncAfter(deadline: .now() + delay) {
+            withAnimation(.spring(duration: 0.3)) {
+                runningActions.removeAll { $0.id == id }
+            }
+            body()
+        }
+    }
+
+    /// Popup de fin d'une action longue : « <action> — Completed ».
+    private func announceActionEnd(_ id: UUID, _ title: LocalizedStringKey) {
+        finishAction(id) {
+            showRefreshAnnouncement(titleKey: title,
+                                    subtitleKey: "Completed",
+                                    systemImage: "checkmark.circle")
+        }
+    }
+
+    /// Popup de fin différé : attend que `isDone` devienne vrai (travail
+    /// asynchrone lancé par l'action : aperçus, IA…).
+    private func announceActionEnd(_ id: UUID, _ title: LocalizedStringKey,
+                                   when isDone: @escaping @MainActor () -> Bool) {
+        Task { @MainActor in
+            // Laisse aux tâches lancées le temps de s'enregistrer.
+            try? await Task.sleep(for: .seconds(1))
+            while !isDone() {
+                try? await Task.sleep(for: .milliseconds(500))
+            }
+            announceActionEnd(id, title)
+        }
+    }
+
+    /// Hauteur d'une ligne du panneau des tâches en cours.
+    private static let runningRowHeight: CGFloat = 40
+
+    /// Panneau des tâches en cours, en bas de l'écran (iPhone) ou du
+    /// contenu du dossier (iPad). Plus récente en premier ; hauteur
+    /// adaptée au nombre d'entrées jusqu'à 3, défilement au-delà.
+    @ViewBuilder
+    private var runningActionsPanel: some View {
+        if !runningActions.isEmpty {
+            let rows = Array(runningActions.reversed())
+            let visible = min(rows.count, 3)
+            ScrollView {
+                VStack(spacing: 0) {
+                    ForEach(Array(rows.enumerated()), id: \.element.id) { index, action in
+                        if index > 0 { Divider() }
+                        HStack(spacing: 10) {
+                            ProgressView()
+                                .controlSize(.small)
+                            Text(action.title)
+                                .lineLimit(1)
+                                .truncationMode(.tail)
+                            Spacer(minLength: 0)
+                        }
+                        .font(.subheadline)
+                        .padding(.horizontal, 14)
+                        .frame(height: Self.runningRowHeight)
+                    }
+                }
+            }
+            .scrollDisabled(rows.count <= 3)
+            .scrollIndicators(rows.count > 3 ? .visible : .hidden)
+            .frame(height: CGFloat(visible) * Self.runningRowHeight)
+            .frame(maxWidth: 500)
+            .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 14))
+            .overlay(RoundedRectangle(cornerRadius: 14).stroke(Color.primary.opacity(0.08)))
+            .shadow(radius: 8)
+            .padding(.horizontal, 16)
+            .padding(.bottom, 8)
+            .transition(.move(edge: .bottom).combined(with: .opacity))
+            .animation(.spring(duration: 0.3), value: rows.count)
         }
     }
 
@@ -2835,7 +3014,11 @@ struct ContentView: View {
             folders[i].iCloudSynced = false
         }
         saveFolders()
-        Task { await CloudSync.shared.resetState() }
+        let actionID = announceActionStart("Disable iCloud sync", systemImage: "icloud.slash.fill")
+        Task {
+            await CloudSync.shared.resetState()
+            await MainActor.run { announceActionEnd(actionID, "Disable iCloud sync") }
+        }
     }
 
     /// Lance `resyncReconcile` côté CloudSync. Marque `isResyncing`
@@ -2844,14 +3027,20 @@ struct ContentView: View {
     /// cours. À la fin, recharge `folders` + `items` depuis l'App
     /// Group UserDefaults : la resync a pu ajouter des folders
     /// importés du cloud ou mettre à jour des items.
-    private func runResyncReconcile() {
+    /// `announce` : popups de début/fin (désactivés quand la resync
+    /// suit une restauration, qui a déjà les siens).
+    private func runResyncReconcile(announce: Bool = true) {
         guard !isResyncing else { return }
         isResyncing = true
+        let actionID = announce
+            ? announceActionStart("Resync iCloud", systemImage: "arrow.triangle.2.circlepath.icloud")
+            : nil
         Task {
             await CloudSync.shared.resyncReconcile()
             await MainActor.run {
                 reloadFoldersAndItemsFromAppGroup()
                 isResyncing = false
+                if let actionID { announceActionEnd(actionID, "Resync iCloud") }
             }
         }
     }
@@ -2867,12 +3056,15 @@ struct ContentView: View {
         if !debugLogsEnabled { debugLogsEnabled = true }
         isInventoryingCloud = true
         showDebugLogs = true
+        // Popups affichés au-dessus de la feuille Logs (cf. `.sheet`).
+        let actionID = announceActionStart("Inventory iCloud", systemImage: "list.bullet.indent")
         Task {
             await CloudSync.shared.inventoryCloud()
             await MainActor.run {
                 // La feuille Logs, si ouverte, verra le fichier grossir
                 // et se rafraîchira d'elle-même.
                 isInventoryingCloud = false
+                announceActionEnd(actionID, "Inventory iCloud")
             }
         }
     }
@@ -2889,7 +3081,6 @@ struct ContentView: View {
             showPurgeResult = true
             return
         }
-        let fm = FileManager.default
         // Fichiers référencés par les métadonnées locales (tous folders).
         var usedBinaryPaths = Set<String>()
         var usedPreviewNames = Set<String>()
@@ -2899,37 +3090,49 @@ struct ContentView: View {
             }
             if let p = it.previewPath, !p.isEmpty { usedPreviewNames.insert(p) }
         }
+        let actionID = announceActionStart("Purge unused local files", systemImage: "trash.slash")
 
-        var deletedCount = 0
-        var freedBytes: Int64 = 0
-        func sweep(_ dir: URL, isReferenced: (URL) -> Bool) {
-            guard let files = try? fm.contentsOfDirectory(
-                at: dir, includingPropertiesForKeys: [.fileSizeKey]) else { return }
-            for f in files where !isReferenced(f) {
-                let size = (try? f.resourceValues(forKeys: [.fileSizeKey]).fileSize) ?? 0
-                if (try? fm.removeItem(at: f)) != nil {
-                    deletedCount += 1
-                    freedBytes += Int64(size)
+        // Parcours et suppression HORS thread principal ; le popup de
+        // bilan sert de popup de fin.
+        Task.detached(priority: .userInitiated) {
+            let fm = FileManager.default
+            var deletedCount = 0
+            var freedBytes: Int64 = 0
+            func sweep(_ dir: URL, isReferenced: (URL) -> Bool) {
+                guard let files = try? fm.contentsOfDirectory(
+                    at: dir, includingPropertiesForKeys: [.fileSizeKey]) else { return }
+                for f in files where !isReferenced(f) {
+                    let size = (try? f.resourceValues(forKeys: [.fileSizeKey]).fileSize) ?? 0
+                    if (try? fm.removeItem(at: f)) != nil {
+                        deletedCount += 1
+                        freedBytes += Int64(size)
+                    }
+                }
+            }
+            sweep(container.appendingPathComponent("SharedFiles", isDirectory: true)) { f in
+                usedBinaryPaths.contains(f.standardizedFileURL.path)
+            }
+            sweep(container.appendingPathComponent("previews", isDirectory: true)) { f in
+                usedPreviewNames.contains(f.lastPathComponent)
+            }
+
+            let message: String
+            if deletedCount == 0 {
+                message = String(localized: "No unused files found. Nothing was deleted.")
+            } else {
+                let bf = ByteCountFormatter()
+                bf.allowedUnits = [.useKB, .useMB, .useGB]
+                bf.countStyle = .file
+                let freed = bf.string(fromByteCount: freedBytes)
+                message = String(localized: "Deleted \(deletedCount) unused file(s), freed \(freed).")
+            }
+            await MainActor.run {
+                finishAction(actionID) {
+                    purgeResultMessage = message
+                    showPurgeResult = true
                 }
             }
         }
-        sweep(container.appendingPathComponent("SharedFiles", isDirectory: true)) { f in
-            usedBinaryPaths.contains(f.standardizedFileURL.path)
-        }
-        sweep(container.appendingPathComponent("previews", isDirectory: true)) { f in
-            usedPreviewNames.contains(f.lastPathComponent)
-        }
-
-        if deletedCount == 0 {
-            purgeResultMessage = String(localized: "No unused files found. Nothing was deleted.")
-        } else {
-            let bf = ByteCountFormatter()
-            bf.allowedUnits = [.useKB, .useMB, .useGB]
-            bf.countStyle = .file
-            let freed = bf.string(fromByteCount: freedBytes)
-            purgeResultMessage = String(localized: "Deleted \(deletedCount) unused file(s), freed \(freed).")
-        }
-        showPurgeResult = true
     }
 
     /// Supprime les objets « cassés » : ceux dont `url` pointe vers un
@@ -2942,20 +3145,35 @@ struct ContentView: View {
     /// suppression à iCloud si le dossier est synchronisé). Affiche dans
     /// un popup le nombre d'objets supprimés.
     private func removeBrokenItems() {
-        let fm = FileManager.default
         // « Cassé » = item à fichier local (file://) dont le binaire est
         // manquant ou vide. Les URL/textes (pas de fichier) sont ignorés.
-        func isBroken(_ item: SharedItem) -> Bool {
-            guard let u = URL(string: item.url), u.isFileURL else { return false }
-            guard let attrs = try? fm.attributesOfItem(atPath: u.path),
-                  let n = attrs[.size] as? NSNumber else { return true }   // fichier manquant
-            return n.int64Value == 0                                       // fichier vide
+        // Les vérifications disque se font HORS thread principal ; la
+        // suppression est appliquée ensuite sur le main.
+        let snapshot = items
+        let actionID = announceActionStart("Remove broken items", systemImage: "trash.slash.fill")
+        Task.detached(priority: .userInitiated) {
+            let fm = FileManager.default
+            let brokenIDs = Set(snapshot.filter { item in
+                guard let u = URL(string: item.url), u.isFileURL else { return false }
+                guard let attrs = try? fm.attributesOfItem(atPath: u.path),
+                      let n = attrs[.size] as? NSNumber else { return true }   // fichier manquant
+                return n.int64Value == 0                                       // fichier vide
+            }.map(\.id))
+            await MainActor.run {
+                deleteBrokenItems(ids: brokenIDs, actionID: actionID)
+            }
         }
+    }
 
-        let broken = items.filter(isBroken)
+    /// Suite de `removeBrokenItems` (sur le main) : supprime les items
+    /// cassés trouvés et affiche le bilan (popup de fin).
+    private func deleteBrokenItems(ids: Set<String>, actionID: UUID) {
+        let broken = items.filter { ids.contains($0.id) }
         guard !broken.isEmpty else {
-            brokenResultMessage = String(localized: "No broken items found. Nothing was deleted.")
-            showBrokenResult = true
+            finishAction(actionID) {
+                brokenResultMessage = String(localized: "No broken items found. Nothing was deleted.")
+                showBrokenResult = true
+            }
             return
         }
         let brokenIDs = Set(broken.map(\.id))
@@ -2968,8 +3186,11 @@ struct ContentView: View {
         Spotlight.deindex(Array(brokenIDs))
         saveItems()   // persiste + propage la suppression à iCloud (dossiers synced)
 
-        brokenResultMessage = String(localized: "Deleted \(broken.count) broken item(s) with missing data.")
-        showBrokenResult = true
+        let message = String(localized: "Deleted \(broken.count) broken item(s) with missing data.")
+        finishAction(actionID) {
+            brokenResultMessage = message
+            showBrokenResult = true
+        }
     }
 
     /// Relit `folders` + `items` depuis l'App Group UserDefaults.
@@ -3012,8 +3233,10 @@ struct ContentView: View {
         folders[idx].iCloudSynced = false
         let itemIDs = items.filter { $0.folder == name }.map(\.id)
         saveFolders()
+        let actionID = announceActionStart("Stop iCloud sync", systemImage: "icloud.slash")
         Task {
             await CloudSync.shared.stopSync(folderName: name, itemIDs: itemIDs)
+            await MainActor.run { announceActionEnd(actionID, "Stop iCloud sync") }
         }
     }
 
@@ -3253,6 +3476,7 @@ struct ContentView: View {
         if kind == "audio" {
             // Transcription audio (Apple Speech, on-device, pas de cap).
             guard UserDefaults.standard.bool(forKey: "describeImagesEnabled") else { return }
+            announceRegenerate(id: items[idx].id)
             startAudioTranscription(for: items[idx])
         } else if kind == "photo" || kind == "video" {
             // Description IA cloud ou Apple Vision — respect du toggle
@@ -3265,8 +3489,15 @@ struct ContentView: View {
                 .trimmingCharacters(in: .whitespacesAndNewlines)
             if provider != "apple" && apiKey.isEmpty { return }
             if aiCallsCapped(items[idx], provider: provider) { return }
+            announceRegenerate(id: items[idx].id)
             startAIDescribe(item: items[idx], provider: provider, apiKey: apiKey, customModel: customModel)
         }
+    }
+
+    /// Popups de début/fin de « Regenerate AI text » pour un item.
+    private func announceRegenerate(id: String) {
+        let actionID = announceActionStart("Regenerate AI text", systemImage: "sparkles")
+        announceActionEnd(actionID, "Regenerate AI text") { !describingIDs.contains(id) }
     }
 
     /// Vide les aperçus des items URL actuellement affichés. NE
@@ -3442,6 +3673,7 @@ struct ContentView: View {
         let needKey = (provider != "apple")
         if needKey && apiKey.isEmpty { return }
 
+        let actionID = announceActionStart("Refresh AI text", systemImage: "sparkles")
         for it in items where ids.contains(it.id) && !describingIDs.contains(it.id) {
             let kind = it.effectiveKind
             if kind == "audio" {
@@ -3451,6 +3683,9 @@ struct ContentView: View {
                 startAIDescribe(item: it, provider: provider, apiKey: apiKey, customModel: customModel)
             }
         }
+        // Fin : plus aucun de ces items en cours de description /
+        // transcription.
+        announceActionEnd(actionID, "Refresh AI text") { describingIDs.isDisjoint(with: ids) }
     }
 
     private func clearAITextForCurrent() {
@@ -4312,6 +4547,9 @@ struct ContentView: View {
         let isArchive = (url.pathExtension.lowercased() == "aar")
             || ((try? url.resourceValues(forKeys: [.contentTypeKey]).contentType)?
                     .conforms(to: .appleArchive) ?? false)
+        // Popup de début pendant la lecture / l'extraction de la
+        // sauvegarde ; l'alerte « Restore data? » suit.
+        let actionID = announceActionStart("Restore app data", systemImage: "square.and.arrow.down")
         if isArchive {
             // Extraction du paquet HORS thread principal (copies de
             // fichiers, mémoire faible mais potentiellement volumineux).
@@ -4324,10 +4562,16 @@ struct ContentView: View {
                     try Self.extractArchive(url, to: staging)
                     let mdata = try Data(contentsOf: staging.appendingPathComponent("manifest.json"))
                     let manifest = try JSONDecoder().decode(BackupManifest.self, from: mdata)
-                    await MainActor.run { pendingRestore = .archive(manifest: manifest, stagingDir: staging) }
+                    await MainActor.run {
+                        finishAction(actionID) {
+                            pendingRestore = .archive(manifest: manifest, stagingDir: staging)
+                        }
+                    }
                 } catch {
                     try? FileManager.default.removeItem(at: staging)
-                    await MainActor.run { importErrorMessage = error.localizedDescription }
+                    await MainActor.run {
+                        finishAction(actionID) { importErrorMessage = error.localizedDescription }
+                    }
                 }
             }
         } else {
@@ -4337,9 +4581,9 @@ struct ContentView: View {
             do {
                 let data = try Data(contentsOf: url)
                 let bundle = try JSONDecoder().decode(BackupBundle.self, from: data)
-                pendingRestore = .legacy(bundle)
+                finishAction(actionID) { pendingRestore = .legacy(bundle) }
             } catch {
-                importErrorMessage = error.localizedDescription
+                finishAction(actionID) { importErrorMessage = error.localizedDescription }
             }
         }
     }
@@ -4358,10 +4602,16 @@ struct ContentView: View {
     private func applyRestore(_ restore: PendingRestore, mode: RestoreMode) {
         switch restore {
         case .legacy(let bundle):
-            applyBackup(bundle, mode: mode)
+            // Format legacy, traité sur le main : on laisse d'abord le
+            // popup de début s'afficher.
+            let actionID = announceActionStart("Restore app data", systemImage: "square.and.arrow.down")
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
+                applyBackup(bundle, mode: mode)
+                announceActionEnd(actionID, "Restore app data")
+            }
         case .archive(let manifest, let staging):
+            // Asynchrone : supprime lui-même le staging à la fin.
             applyArchiveBackup(manifest, stagingDir: staging, mode: mode)
-            try? FileManager.default.removeItem(at: staging)
         }
     }
 
@@ -4437,7 +4687,7 @@ struct ContentView: View {
             // après un REPLACE puisque tout repart `iCloudSynced=false`,
             // mais reste utile pour aligner les états après que
             // l'utilisateur ait réactivé la sync sur un folder).
-            runResyncReconcile()
+            runResyncReconcile(announce: false)
             return
         }
 
@@ -4465,71 +4715,82 @@ struct ContentView: View {
         // le REPLACE — convergence locale ↔ cloud (import des folders/
         // items cloud manquants, cleanup orphelins, re-push idempotent
         // des folders synced).
-        runResyncReconcile()
+        runResyncReconcile(announce: false)
     }
 
     /// Restauration depuis une sauvegarde **paquet** (`.aar` déjà
     /// extraite dans `stagingDir`). Mêmes règles que `applyBackup` mais
     /// les binaires/aperçus sont COPIÉS depuis le staging (mémoire faible)
     /// au lieu d'être décodés depuis du base64.
+    /// Restauration d'une sauvegarde paquet. Les copies de fichiers
+    /// (wipe en mode replace, binaires, aperçus) se font HORS thread
+    /// principal pour ne pas figer l'UI ; l'état (folders, items,
+    /// réglages) est appliqué ensuite sur le main. Popups de début et
+    /// de fin.
     private func applyArchiveBackup(_ manifest: BackupManifest, stagingDir: URL, mode: RestoreMode) {
         guard let containerURL = FileManager.default.containerURL(forSecurityApplicationGroupIdentifier: appGroup) else {
             importErrorMessage = String(localized: "App Group container unavailable.")
+            try? FileManager.default.removeItem(at: stagingDir)
             return
         }
         let dir = containerURL.appendingPathComponent("SharedFiles", isDirectory: true)
-        try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
+        let previewDir = containerURL.appendingPathComponent("previews", isDirectory: true)
+        let group = appGroup
+        let actionID = announceActionStart("Restore app data", systemImage: "square.and.arrow.down")
 
-        if mode == .replace {
-            // Wipe complet (cf. applyBackup) puis restauration.
-            try? FileManager.default.removeItem(at: dir)
-            try? FileManager.default.createDirectory(at: dir, withIntermediateDirectories: true)
-            let previewDir = containerURL.appendingPathComponent("previews", isDirectory: true)
-            try? FileManager.default.removeItem(at: previewDir)
-            try? FileManager.default.createDirectory(at: previewDir, withIntermediateDirectories: true)
-
-            applyRestoredSettings(manifest.settings)
-
-            var newNames = manifest.folders
-            if !newNames.contains(StoreKeys.defaultFolder) {
-                newNames.insert(StoreKeys.defaultFolder, at: 0)
+        Task.detached(priority: .userInitiated) {
+            let fm = FileManager.default
+            if mode == .replace {
+                // Wipe complet (cf. applyBackup) puis restauration.
+                try? fm.removeItem(at: dir)
+                try? fm.removeItem(at: previewDir)
+                try? fm.createDirectory(at: previewDir, withIntermediateDirectories: true)
             }
-            folders = newNames.enumerated().map { idx, name in
-                Folder(name: name, iCloudSynced: false, sortIndex: Double(idx))
-            }
-            saveFolders()
+            try? fm.createDirectory(at: dir, withIntermediateDirectories: true)
+            let restored = Self.restoreItemsFromArchive(manifest.items,
+                                                        fileNames: manifest.fileNames,
+                                                        stagingDir: stagingDir,
+                                                        into: dir,
+                                                        regenerateIDs: mode == .merge,
+                                                        appGroup: group)
+            try? fm.removeItem(at: stagingDir)
 
-            items = restoreItemsFromArchive(manifest.items,
-                                            fileNames: manifest.fileNames,
-                                            stagingDir: stagingDir,
-                                            into: dir,
-                                            regenerateIDs: false)
-            saveItems()
+            await MainActor.run {
+                if mode == .replace {
+                    applyRestoredSettings(manifest.settings)
 
-            if folders.contains(where: { $0.name == manifest.settings.selectedFolder }) {
-                selectedFolder = manifest.settings.selectedFolder
-            } else {
-                selectedFolder = StoreKeys.defaultFolder
+                    var newNames = manifest.folders
+                    if !newNames.contains(StoreKeys.defaultFolder) {
+                        newNames.insert(StoreKeys.defaultFolder, at: 0)
+                    }
+                    folders = newNames.enumerated().map { idx, name in
+                        Folder(name: name, iCloudSynced: false, sortIndex: Double(idx))
+                    }
+                    saveFolders()
+
+                    items = restored
+                    saveItems()
+
+                    if folders.contains(where: { $0.name == manifest.settings.selectedFolder }) {
+                        selectedFolder = manifest.settings.selectedFolder
+                    } else {
+                        selectedFolder = StoreKeys.defaultFolder
+                    }
+                    UserDefaults(suiteName: group)?.set(selectedFolder, forKey: StoreKeys.selectedFolder)
+                } else {
+                    // MERGE
+                    for f in manifest.folders where !folders.contains(where: { $0.name == f }) {
+                        let nextIndex = (folders.map(\.sortIndex).max() ?? 0) + 1
+                        folders.append(Folder(name: f, iCloudSynced: false, sortIndex: nextIndex))
+                    }
+                    saveFolders()
+                    items.append(contentsOf: restored)
+                    saveItems()
+                }
+                runResyncReconcile(announce: false)
+                announceActionEnd(actionID, "Restore app data")
             }
-            UserDefaults(suiteName: appGroup)?.set(selectedFolder, forKey: StoreKeys.selectedFolder)
-            runResyncReconcile()
-            return
         }
-
-        // MERGE
-        for f in manifest.folders where !folders.contains(where: { $0.name == f }) {
-            let nextIndex = (folders.map(\.sortIndex).max() ?? 0) + 1
-            folders.append(Folder(name: f, iCloudSynced: false, sortIndex: nextIndex))
-        }
-        saveFolders()
-        let merged = restoreItemsFromArchive(manifest.items,
-                                             fileNames: manifest.fileNames,
-                                             stagingDir: stagingDir,
-                                             into: dir,
-                                             regenerateIDs: true)
-        items.append(contentsOf: merged)
-        saveItems()
-        runResyncReconcile()
     }
 
     /// Applique les réglages d'une sauvegarde (commun legacy/paquet, mode
@@ -4551,11 +4812,13 @@ struct ContentView: View {
     /// Variante de `restoreItems` lisant les binaires/aperçus depuis le
     /// staging d'une archive (`files/<id>`, `previews/<id>.png`) par COPIE
     /// (mémoire faible) au lieu de base64.
-    private func restoreItemsFromArchive(_ source: [SharedItem],
+    /// `static` : appelée hors thread principal (copies de fichiers).
+    nonisolated private static func restoreItemsFromArchive(_ source: [SharedItem],
                                          fileNames: [String: String],
                                          stagingDir: URL,
                                          into dir: URL,
-                                         regenerateIDs: Bool) -> [SharedItem] {
+                                         regenerateIDs: Bool,
+                                         appGroup: String) -> [SharedItem] {
         var result = source
         let now = Int(Date().timeIntervalSince1970 * 1000)
         let fm = FileManager.default
@@ -5428,9 +5691,13 @@ struct ContentView: View {
         showRefreshAnnouncement(subtitleKey: "Resynchronizing with iCloud")
         guard !isResyncing else { return }
         isResyncing = true
+        let actionID = announceActionStart("Resync iCloud",
+                                           systemImage: "arrow.triangle.2.circlepath.icloud",
+                                           popup: false)
         await CloudSync.shared.resyncReconcile()
         reloadFoldersAndItemsFromAppGroup()
         isResyncing = false
+        announceActionEnd(actionID, "Resync iCloud")
     }
 
     /// Handler pour le pull-to-refresh de la liste. Se comporte comme le
@@ -5441,6 +5708,11 @@ struct ContentView: View {
     private func pullToRefreshDates() async {
         autoTriggersPaused = false
         showRefreshAnnouncement()
+        if refreshActionID == nil {
+            refreshActionID = announceActionStart("Refresh previews and URL dates",
+                                                  systemImage: "arrow.clockwise",
+                                                  popup: false)
+        }
         // Réaffiche l'overlay avec « Refresh complete » quand tout le
         // travail lancé ci-dessous sera terminé.
         defer { watchRefreshCompletion() }
@@ -5552,6 +5824,12 @@ struct ContentView: View {
             // Arrêt volontaire : pas d'annonce « Refresh complete ».
             refreshCompletionWatch?.cancel()
             refreshCompletionWatch = nil
+            if let id = refreshActionID {
+                refreshActionID = nil
+                withAnimation(.spring(duration: 0.3)) {
+                    runningActions.removeAll { $0.id == id }
+                }
+            }
             refreshTask?.cancel()
             refreshTask = nil
             // Stop refreshing → annule TOUTES les tâches en vol, peu
