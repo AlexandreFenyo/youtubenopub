@@ -56,6 +56,80 @@ actor CloudSync {
 
     private init() {}
 
+    // MARK: - CloudKit environment (Development / Production)
+
+    /// Base CloudKit lue par ce binaire. Il n'existe pas d'API publique
+    /// pour l'obtenir : la valeur est fixée à la signature par
+    /// l'entitlement `com.apple.developer.icloud-container-environment`.
+    ///
+    /// Cet entitlement vaut `$(CLOUDKIT_ENV)` (réglage de build :
+    /// Development en Debug, Production en Release, cf. project.yml), et
+    /// la même valeur est recopiée dans l'Info.plist sous la clé
+    /// `CloudKitEnvironment` : c'est la source prioritaire. Elle permet de
+    /// lancer depuis Xcode « comme en prod » tout en gardant un
+    /// indicateur juste.
+    ///
+    /// Exceptions et repli :
+    ///   - pas de `embedded.mobileprovision` → build re-signé par Apple
+    ///     (App Store, ou TestFlight si le reçu est `sandboxReceipt`)
+    ///     → toujours Production, l'export Apple l'impose ;
+    ///   - clé absente ou non substituée → déduction depuis la signature :
+    ///     simulateur ou `get-task-allow = true` → Development, sinon
+    ///     valeur `icloud-container-environment` du profil si unique,
+    ///     sinon Production.
+    enum CloudKitEnvironment: String {
+        case development = "Development"
+        case production = "Production"
+    }
+
+    struct EnvironmentInfo {
+        let environment: CloudKitEnvironment
+        /// Origine du binaire : « Simulator », « Xcode », « TestFlight »,
+        /// « App Store », « Ad Hoc ».
+        let source: String
+        var summary: String { "\(environment.rawValue) (\(source))" }
+    }
+
+    static let environmentInfo: EnvironmentInfo = detectEnvironment()
+
+    private static func detectEnvironment() -> EnvironmentInfo {
+        let fromInfoPlist = (Bundle.main.object(forInfoDictionaryKey: "CloudKitEnvironment") as? String)
+            .flatMap(CloudKitEnvironment.init(rawValue:))
+
+        #if targetEnvironment(simulator)
+        // Les builds simulateur n'embarquent jamais de profil.
+        return EnvironmentInfo(environment: fromInfoPlist ?? .development, source: "Simulator")
+        #else
+        guard let path = Bundle.main.path(forResource: "embedded", ofType: "mobileprovision"),
+              let raw = try? Data(contentsOf: URL(fileURLWithPath: path)) else {
+            let isTestFlight = Bundle.main.appStoreReceiptURL?.lastPathComponent == "sandboxReceipt"
+            return EnvironmentInfo(environment: .production,
+                                   source: isTestFlight ? "TestFlight" : "App Store")
+        }
+        // Le profil est un plist enveloppé dans une signature CMS : on
+        // extrait la portion XML entre `<?xml` et `</plist>`.
+        let entitlements: [String: Any] = {
+            guard let start = raw.range(of: Data("<?xml".utf8)),
+                  let end = raw.range(of: Data("</plist>".utf8), in: start.lowerBound..<raw.endIndex)
+            else { return [:] }
+            let xml = raw.subdata(in: start.lowerBound..<end.upperBound)
+            let plist = try? PropertyListSerialization.propertyList(from: xml, format: nil)
+            return ((plist as? [String: Any])?["Entitlements"] as? [String: Any]) ?? [:]
+        }()
+        if entitlements["get-task-allow"] as? Bool == true {
+            return EnvironmentInfo(environment: fromInfoPlist ?? .development, source: "Xcode")
+        }
+        let key = "com.apple.developer.icloud-container-environment"
+        let declared: String? = {
+            if let s = entitlements[key] as? String { return s }
+            if let arr = entitlements[key] as? [String], arr.count == 1 { return arr[0] }
+            return nil
+        }()
+        let fromProfile: CloudKitEnvironment = declared == "Development" ? .development : .production
+        return EnvironmentInfo(environment: fromInfoPlist ?? fromProfile, source: "Ad Hoc")
+        #endif
+    }
+
     // MARK: - Account state
 
     enum AccountState { case unknown, unavailable, available }
@@ -64,6 +138,7 @@ actor CloudSync {
     /// À appeler au lancement de l'app. Met à jour `accountState`
     /// à partir du `CKAccountStatus`.
     func refreshAccountStatus() async {
+        log("CloudKit environment = \(Self.environmentInfo.summary), container \(containerID)")
         do {
             let status = try await container.accountStatus()
             switch status {

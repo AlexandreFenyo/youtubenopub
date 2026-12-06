@@ -1,4 +1,21 @@
 name: ShareManager
+
+# Base CloudKit lue par le binaire, injectée dans les .entitlements
+# (com.apple.developer.icloud-container-environment) et dans l'Info.plist
+# (clé CloudKitEnvironment, lue par CloudSync.environmentInfo).
+# Pour lancer depuis Xcode « comme en prod », passer Debug à Production
+# ou lancer le schéma en Release. Les exports TestFlight / App Store
+# forcent de toute façon Production.
+settings:
+  base:
+    # Équipe de signature (sinon perdue à chaque `xcodegen generate`).
+    DEVELOPMENT_TEAM: JHZ84Y8364
+  configs:
+    Debug:
+      CLOUDKIT_ENV: Development
+    Release:
+      CLOUDKIT_ENV: Production
+
 options:
   bundleIdPrefix: net.fenyo.apple
   deploymentTarget:
@@ -62,6 +79,22 @@ targets:
     deploymentTarget: "17.6"
     sources:
       - path: ShareManager
+        # Fichiers présents dans le dossier mais qui ne doivent PAS être
+        # embarqués dans le bundle (retirés du .pbxproj par 6bf8c22,
+        # 60 Mo → ~3 Mo). Sans ces excludes, `xcodegen generate` les
+        # réintroduirait, dont Sharedemo.json (59 Mo).
+        excludes:
+          - "Sharedemo.json"
+          - "AppIcon.png"
+          - "generate_icon.py"
+          - "VISUAL_FLOW.txt"
+          - "ADVANCED_SOURCE_DETECTION.md"
+          - "DATA_EXPLORATION_GUIDE.md"
+          - "EXPLORATION_COMPLETE_SUMMARY.md"
+          - "README_ICON.md"
+          - "README_SOURCE_DETECTION.md"
+          - "SOURCE_APP_DETECTION.md"
+          - "SOURCE_DETECTION_SUMMARY.md"
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: net.fenyo.apple.sharemanager

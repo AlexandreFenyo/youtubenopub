@@ -1710,6 +1710,20 @@ struct ContentView: View {
                 }
             }
             Divider()
+            // Base CloudKit lue par ce binaire : Development quand l'app
+            // est lancée depuis Xcode, Production pour TestFlight / App
+            // Store (cf. `CloudSync.environmentInfo`). Toujours affichée
+            // en Development pour qu'une build de test soit reconnaissable
+            // au premier coup d'œil ; en Production, seulement quand les
+            // Debug Logs sont activés (sans intérêt pour l'utilisateur).
+            if CloudSync.environmentInfo.environment == .development || debugLogsEnabled {
+                Label {
+                    Text(verbatim: "iCloud: \(CloudSync.environmentInfo.summary)")
+                } icon: {
+                    Image(systemName: CloudSync.environmentInfo.environment == .development
+                          ? "hammer" : "icloud")
+                }
+            }
             // « Resync iCloud » : remède utilisateur en cas
             // d'incohérence local/cloud (token corrompu, items
             // orphelins, folder absent d'un côté, etc.). Toujours
