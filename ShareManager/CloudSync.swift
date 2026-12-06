@@ -180,6 +180,8 @@ actor CloudSync {
     /// pousse le Folder record + tous ses items (avec assets), et
     /// installe la subscription de notifications.
     func startSync(folder: Folder, items: [SharedItem]) async {
+        activePushCount += 1
+        defer { activePushCount -= 1 }
         log("startSync(\(folder.name)) called, accountState=\(accountState)")
         await refreshAccountStatus()
         guard accountState == .available else {
@@ -435,6 +437,8 @@ actor CloudSync {
     /// + assets, compter quelques secondes ; au-delà, plusieurs
     /// dizaines de secondes.
     func resyncReconcile() async {
+        activePushCount += 1
+        defer { activePushCount -= 1 }
         log("resyncReconcile: starting")
 
         // Étape 1 : pre-checks.
@@ -625,6 +629,16 @@ actor CloudSync {
     private var lastPushedItemHashes: [String: Int] = [:]
     private var lastPushedFolderNames: Set<String> = []
     private var pendingPushTask: Task<Void, Never>? = nil
+    /// Nombre d'envois en cours (startSync, flushPush, resync, re-push
+    /// de dossiers fantômes) : la détection des dossiers fantômes est
+    /// suspendue pendant un envoi (un dossier en cours d'envoi est
+    /// légitimement absent du serveur).
+    private var activePushCount = 0
+    /// Date du dernier `snapshotChanged` (envoi debouncé programmé).
+    private var lastPushScheduledAt: Date = .distantPast
+    /// Dossiers synced localement trouvés absents du serveur au pull
+    /// précédent (cf. `detectAndRepushGhostFolders`).
+    private var ghostFolderCandidates: Set<String> = []
 
     /// Appelé après chaque mutation côté UI (saveItems / saveFolders /
     /// startICloudSync / etc.). On capture l'état courant, et on
@@ -637,12 +651,13 @@ actor CloudSync {
         // mutation — avant même le push debouncé et sans dépendre de la
         // sonde réseau (qui pourrait rater une opération rapide).
         writeUploadCount(localPendingUploadCount(folders: folders, items: items))
+        lastPushScheduledAt = Date()
         pendingPushTask?.cancel()
         pendingPushTask = Task { [weak self] in
             try? await Task.sleep(nanoseconds: 1_000_000_000) // 1 s de fenêtre de coalescing
             guard let self else { return }
             if Task.isCancelled { return }
-            await self.flushPush(folders: folders, items: items)
+            await self.flushPush()
         }
     }
 
@@ -663,11 +678,21 @@ actor CloudSync {
     /// Effectue le push réel : diff vs `lastPushed*`, construit un
     /// `CKModifyRecordsOperation` avec les records à mettre à jour et
     /// les ids à supprimer.
-    private func flushPush(folders: [Folder], items: [SharedItem]) async {
+    ///
+    /// L'état comparé est RELU dans l'App Group au moment de l'envoi, et
+    /// non pris dans le snapshot passé à `snapshotChanged` : ces
+    /// snapshots arrivent via des `Task` non ordonnées, et un snapshot
+    /// périmé arrivé en dernier faisait ré-envoyer un dossier dont on
+    /// venait d'arrêter la sync, ou supprimer du cloud un dossier
+    /// qu'on venait de synchroniser.
+    private func flushPush() async {
         guard accountState == .available else {
             log("flushPush aborted: accountState=\(accountState)")
             return
         }
+        activePushCount += 1
+        defer { activePushCount -= 1 }
+        let (folders, items) = readLocalFoldersAndItems()
 
         let syncedFolders = folders.filter { $0.iCloudSynced }
         let syncedFolderNames = Set(syncedFolders.map(\.name))
@@ -801,10 +826,88 @@ actor CloudSync {
             try? await ensureSubscription()
             log("pullChanges fetching zone changes (token=\(savedZoneChangeToken() == nil ? "nil" : "present"))")
             try await fetchZoneChanges()
+            await detectAndRepushGhostFolders()
             await refreshTransferCounts()
             log("pullChanges ✅ done")
         } catch {
             log("pullChanges failed: \(error.localizedDescription) — \(error)")
+        }
+    }
+
+    // MARK: - Dossiers fantômes
+
+    /// Détecte les dossiers « fantômes » : synced sur cet appareil mais
+    /// absents du serveur, sans qu'aucune suppression n'ait été reçue.
+    /// Cas typique : un autre appareil a fait « Disable iCloud sync »
+    /// (zone supprimée puis recréée vide) — aucun événement de
+    /// suppression n'arrive, le fetch incrémental répond « rien de
+    /// nouveau », et cet appareil croyait ses dossiers déjà envoyés,
+    /// donc ne les renvoyait jamais.
+    ///
+    /// Appelée à chaque pull, APRÈS application des changements reçus :
+    /// un « Stop iCloud sync » fait ailleurs a donc déjà repassé le
+    /// dossier en local ici, et n'est pas pris pour un fantôme. Par
+    /// prudence, un dossier n'est traité que s'il est absent à DEUX
+    /// pulls consécutifs, et jamais pendant un envoi en cours (un
+    /// dossier en cours d'envoi est légitimement absent du serveur).
+    /// Traitement : ré-envoi du dossier et de ses items.
+    private func detectAndRepushGhostFolders() async {
+        func pushBusy() -> Bool {
+            activePushCount > 0 || Date().timeIntervalSince(lastPushScheduledAt) < 5
+        }
+        guard !pushBusy() else { ghostFolderCandidates = []; return }
+        let localSynced = Set(readLocalFoldersAndItems().folders
+            .filter { $0.iCloudSynced }.map(\.name))
+        guard !localSynced.isEmpty else { ghostFolderCandidates = []; return }
+
+        let serverFolders: Set<String>
+        do {
+            serverFolders = try await fetchServerItemIndex().folderNames
+        } catch {
+            log("ghostFolders: index fetch failed: \(error.localizedDescription)")
+            return
+        }
+        // Un envoi a pu démarrer pendant la requête.
+        guard !pushBusy() else { ghostFolderCandidates = []; return }
+
+        let missing = localSynced.subtracting(serverFolders)
+        let confirmed = missing.intersection(ghostFolderCandidates)
+        ghostFolderCandidates = missing.subtracting(confirmed)
+        if !ghostFolderCandidates.isEmpty {
+            log("ghostFolders: synced locally but missing on server (will re-check next pull): \(ghostFolderCandidates.sorted())")
+        }
+        guard !confirmed.isEmpty else { return }
+
+        // Relit l'état local (un pull ou l'UI a pu le modifier).
+        let (folders, items) = readLocalFoldersAndItems()
+        let toPush = folders.filter { $0.iCloudSynced && confirmed.contains($0.name) }
+        guard !toPush.isEmpty else { return }
+        log("ghostFolders: \(toPush.map(\.name).sorted()) missing on server at two consecutive pulls — re-pushing")
+
+        var records: [CKRecord] = []
+        var hashes: [String: Int] = [:]
+        var sigs = loadPushedSignatures()
+        for f in toPush {
+            let fr = buildFolderRecord(f)
+            records.append(fr)
+            for item in items where item.folder == f.name {
+                records.append(buildItemRecord(item, folderRecordID: fr.recordID))
+                hashes[item.id] = item.hashValue
+                sigs[item.id] = itemSignature(item)
+            }
+        }
+        activePushCount += 1
+        defer { activePushCount -= 1 }
+        do {
+            try await ensureZone()
+            try await saveRecordsForceOverwrite(records)
+            for (id, h) in hashes { lastPushedItemHashes[id] = h }
+            for f in toPush { lastPushedFolderNames.insert(f.name) }
+            savePushedSignatures(sigs)
+            saveZoneChangeToken(nil)
+            log("ghostFolders: ✅ re-pushed \(toPush.count) folder(s), \(hashes.count) item(s)")
+        } catch {
+            log("ghostFolders: re-push failed: \(error.localizedDescription)")
         }
     }
 
